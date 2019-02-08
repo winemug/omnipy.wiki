@@ -66,6 +66,13 @@ If you're running your own server, you can install "mosquitto", which works well
 
 ## Raspberry Pi
 
-## RileyLink
+The raspberry pi is hosting the omnipy software.
 
-## Omnipod
+In MQTT mode, the raspberry pi is connected to the internet and omnipy keeps a persistent connection to the MQTT server to listen for incoming requests.
+
+In local mode, raspberry pi is running a local web server (flask) to listen for incoming requests.
+
+omnipy verifies the current state of the pod before executing a command, to ensure that only allowed actions in that current state can be performed. It then translates the requests to the radio message/packet format understood by Omnipod and sends these over BLE to the RileyLink. The pod responds with further radio messages, which are relayed back to omnipy via RileyLink. These are then translated as responses and transmitted either to MQTT or back to the calling HTTP client.
+
+## RileyLink
+RileyLink listens for commands over a BLE connection and performs sending and receiving of data over specified frequencies and encoding.
