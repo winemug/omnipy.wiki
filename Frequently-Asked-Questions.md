@@ -7,6 +7,9 @@
 ### What can't you do with omnipy? ###
 ...
 
+### Will this make the pods last shorter/longer? ###
+...
+
 ### If this is incomplete and not well designed..
 _Why is it public?_<br/>
 ...
