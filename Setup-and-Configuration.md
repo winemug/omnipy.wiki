@@ -10,6 +10,13 @@ These are tasks related to making the project less about me and more about every
 # Setup
 There are several components that needs to be set up, before you can start omnipy. Difficulty varies with experience
 
+## Networking
+In order to use omnipy, Android APS and the raspberry pi need to be on the same local area network. (Assuming you are not using the *currently undocumented* MQTT option)
+
+There are quite a few options to network these two devices, here are some of them and the particular challenges:
+
+
+
 ## Android Setup
 ### Android OS & Software
 Android users unfortunately don't have much say when it comes to preinstalled software on their phones, but it is advised to not install any software other than what's required for omnipy on your android phone or tablet.
@@ -18,10 +25,6 @@ If you have the experience and possibility to root your device, it _may_ prove b
 
 ### Android APS
 tbd
-
-### Connection to Raspberry Pi
-
-In order to use omnipy, Android APS and the raspberry pi need to be on the same local area network. (Assuming you are not using the *currently undocumented* MQTT option)
 
 ## Raspberry Pi Setup
 tbd
