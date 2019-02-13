@@ -28,12 +28,18 @@ omnipy initially was not built around RileyLink and AndroidAPS. Instead it was u
 
 As a prototype it provides a test environment for me to carry out experiments to help my main two projects [OmniCore](https://github.com/winemug/OmniCore) and [OmniESP](https://github.com/winemug/OmniESP) where I'm working on a user-friendly artificial pancreas system, with ironically as few components and dependencies as possible. 
 
-### Will this make the pods last shorter/longer? ###
-...
+### Will this make the pods last longer? ###
+No. Currently it's not possible to extend the lifetime of the pods beyond the built-in maximum 80 hours limit after the first activation (that is when you hear the beep whilst filling in insulin)
+
+### Will this make the pods die out early? ###
+Unlikely. Other Omnipod related development projects (e.g. Loop on iOS) have reported facing issues that were traced to battery depletion and as a result a shorter life-span. Artificial stress testing and limited live tests with omnipy could not reproduce these issues. Having said that, there is space for improvement on the hardware radio (RileyLink) that would further reduce the battery consumption of the pods and this is still under investigation.
+
+### Will this make the pods die less or more frequently? ###
+Unlikely. An insulin pump is a complex system with a dangerous task at hand. While all pump manufacturers aim to make their devices as safe as possible, there are many things that can still go wrong and have to be dealt with. In case of Omnipod, Insulet has (wisely) chosen to not deal with them. So instead, the pods are programmed to [die](https://www.google.com/search?q=omnipod+scream+of+death) at the slightest hint of a problem. Regardless if it's on your arm or sitting on the table; whether it's connected to an APS or to the PDM.
 
 ### If this is incomplete and not well designed..
 _Why is it public?_<br/>
-...
+Because our lives improved so much with this, why shouldn't others?
 
 _Why not fix it / make it better?_<br/>
-...
+I find it difficult to continue in the current platform, as I am probably not proficient enough in Python. Whilst it makes writing code easier and faster, the devil in the details makes it an overall productivity-nightmare *for me*. Hence the reason I'm carrying out another development project with the same purpose [in another platform](https://github.com/winemug/OmniCore) which has progressed almost to the same point as omnipy and will support more systems with less hardware.
