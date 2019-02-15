@@ -2,7 +2,7 @@
 
 The RileyLink comes with a [compact antenna](https://linxtechnologies.com/wp/wp-content/uploads/ant-916-jjb-tt.pdf) that is tuned to a center frequency of 916MHz.
 
-While it does work with Omnipod, it provides a limited range very similar to the PDM, though for different reasons. The he antenna component in RileyLink was meant for communication over the frequencies used by the Medtronic pumps, but not for the OmniPod, which communicates over the [433 MHz band.](https://en.wikipedia.org/wiki/LPD433)
+While it does work with Omnipod, it provides a limited range very similar to the PDM, though for different reasons. The antenna component in RileyLink is meant for communication over the frequencies used by the Medtronic pumps, but not for the OmniPod, which communicates over the [433 MHz band.](https://en.wikipedia.org/wiki/LPD433)
 
 (PDM's poor reception is however intentional by design)
 
