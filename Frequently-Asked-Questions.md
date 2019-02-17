@@ -21,7 +21,7 @@ You can set well calculated temporary basal rates as a workaround
 Same workaround with the extended bolus. The basal rate remains the same throughout pod's lifetime as defined in the profile that was active on the PDM during pod activation.
 
 ### Why do I need a raspberry pi, can't the phone connect directly to the RileyLink?
-Yes it can, if you write the software for it.
+Yes it can, if you write the [software](https://github.com/winemug/OmniCore) for it.
 
 omnipy initially was not built around RileyLink and AndroidAPS. Instead it was using a USB radio to communicate with the OmniPod. This was at a time when I was experimenting with the protocol and wasn't utilizing any artificial pancreas system. Therefore neither an android device was needed nor the RileyLink. I have then added AndroidAPS to create a proof of concept. It became useful so I switched from the USB radio to RileyLink as the USB radio implementation was unstable.
 
