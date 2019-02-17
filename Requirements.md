@@ -12,7 +12,7 @@ Omnipod DASH is NOT compatible with this implementation
 
 The RileyLink should be running with firmware v2.2 or above.
 
-It is my understanding that new orders are shipped with newest firmware, please check with the supplier about the firmware you are getting. If you already have a RileyLink and not sure which firmware version you have, you can use (this tool - link to be added) to check the firmware version.
+It is my understanding that new orders are shipped with newest firmware, please check with the supplier about the firmware you are getting. The setup procedure for omnipy will let you verify the firmware version of your device.
 
 ### CC-Debugger (optional)
 
