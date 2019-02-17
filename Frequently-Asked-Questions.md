@@ -7,13 +7,12 @@ It's a REST enabled HTTP API that allows the user to communicate with the Omnipo
 * Cancelling bolus delivery
 * Setting a temporary basal rate
 * Cancelling a temporary basal rate
+* Acknowledge various pod alerts
+* Deactivate a pod
 
 ### What are the limitations? ###
 * You cannot activate a pod<br/>
 You need to activate a pod with the PDM as usual. Once the activation is complete and pod is attached and running, you can let omnipy take over.
-
-* You cannot deactivate a pod<br/>
-Just take the pod off. If you can't take it off right away, you can still stop insulin delivery via a temp basal setting of 0U/h.
 
 * You cannot give an extended bolus<br/>
 You can set well calculated temporary basal rates as a workaround
