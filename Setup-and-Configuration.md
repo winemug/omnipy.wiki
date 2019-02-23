@@ -16,10 +16,7 @@ Your android device will come with a preinstalled Android operating system and y
 
 Android users unfortunately don't have much say when it comes to preinstalled software on their phones, but it is advised to not install any software other than AndroidAPS on your device. If you have the experience and possibility to root your device, it _may_ prove beneficial to do it, if you can eliminate the possibility of your phone's OS to interfere with the operation of AndroidAPS software and the phone's general management of connectivity options / battery optimizations. Be aware there is a real danger that you may lose some hardware functionality, due to many custom roms providing some sort of compatible device drivers, but not the actual ones from the manufacturer. If you exactly know what you're doing, then please go ahead. Otherwise stay away from experimenting on a device which is going to host a critical application for your well-being.
 
-## Step 2: Install Android APS
-tbd
-
-## Step 3: Enable bluetooth tethering on Android
+## Step 2: Enable bluetooth tethering on Android
 
 All android devices have support for creating a local network with the purpose of sharing the phone's internet connection. An actual internet connection is normally not needed to enable this feature.
 
@@ -29,11 +26,32 @@ Note that on some devices this function is called a "Hotspot" or elements of it 
 
 If you don't have the bluetooth option, or feeling adventurous, see the last section in this document for alternative configuration options.
 
-## Step 4: Install Debian OS on the Raspberry Pi
-tbd
+## Step 3: Install Raspbian on the Raspberry Pi
+### Download
 
-## Step 5: Install omnipy on the Raspberry Pi
-tbd
+Download the "Raspbian lite" operating system as a zip file from [this link](https://downloads.raspberrypi.org/raspbian_lite_latest)
+
+### Extract the image from the zip file and write to SD-Card
+
+### Modify the contents of the SD-Card for wireless networking
+
+## Step 4: Install omnipy on the Raspberry Pi
+### Find the IP address of your raspberry pi and connect to it
+### Install omnipy
+Once at the command prompt, type the following to clone this repository to your pi:
+```
+cd
+sudo apt install git -y
+git clone https://github.com/winemug/omnipy.git
+```
+And then type the following to start installation:<br/>
+```bash omnipy/scripts/pi-setup.sh```
+
+
+
+## Step 5: Install Android APS
+-to be described-
+
 
 ## Various Notes
 ### Networking
