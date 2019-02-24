@@ -168,12 +168,9 @@ Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-beacon.servic
 
 **Setup completed.**
 ```
-.........
 
+Omnipy is now installed and the service is running. Upon restart everything should start automatically including the bluetooth network connection. As a last step though, you should reboot your raspberry pi to finish installation of some of the packages that were upgraded. Type in the following to restart your raspberry pi:
 
-
-
-Now reboot your raspberry pi to finish installation:
 ```sudo reboot```
 
 ## Step 5: Install Android APS
