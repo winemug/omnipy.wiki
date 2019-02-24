@@ -1,12 +1,3 @@
-# WARNING WORK IN PROGRESS
-
-Do not attempt to setup the software right now, unless you can read & understand the code and able to make necessary configuration changes. Please follow the progress on these two projects:
-
-[omnipy project](https://github.com/winemug/omnipy/projects/1)<br/>
-[AndroidAPS Omnipod project](https://github.com/winemug/AndroidAPS/projects/1)<br/>
-
-These are tasks related to making the project less about me and more about everyone, so please stick with me until they are complete. Many thanks for your patience!
-
 # Setup
 In order to run omnipy, you need to set up two devices and install a variety of software on the two of them. Here are the 5 steps to get omnipy up and running with AndroidAPS:
  
@@ -47,7 +38,41 @@ git clone https://github.com/winemug/omnipy.git
 And then type the following to start installation:<br/>
 ```bash omnipy/scripts/pi-setup.sh```
 
+```
+Welcome to omnipy installation script
+This script will aid you in configuring your raspberry pi to run omnipy
 
+Press Enter to continue...
+```
+After you press Enter, the script will run through a set of steps for updating your system and installing necessary components. No user input is necessary for the first 7 steps. Sample output below:
+
+```
+Step 1/10: Updating package repositories
+Get:1 http://archive.raspberrypi.org/debian stretch InRelease [25.4 kB]
+Get:2 http://raspbian.raspberrypi.org/raspbian stretch InRelease [15.0 kB]
+Get:3 http://archive.raspberrypi.org/debian stretch/main armhf Packages [212 kB]     
+---- more text ----
+
+Step 2/10: Upgrading existing packages
+Reading package lists... Done
+Building dependency tree   
+---- followed by a lot more text ----
+
+Step 3/10: Updating omnipy
+No local changes to save
+Already up-to-date.
+
+Step 4/10: Installing dependencies
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+---- followed by more text ----
+
+
+```
+
+Now reboot your raspberry pi to finish installation:
+```sudo reboot```
 
 ## Step 5: Install Android APS
 -to be described-
