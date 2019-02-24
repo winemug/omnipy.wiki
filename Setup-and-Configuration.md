@@ -28,6 +28,8 @@ Download the "Raspbian lite" operating system as a zip file from [this link](htt
 
 ## Step 4: Install omnipy on the Raspberry Pi
 ### Find the IP address of your raspberry pi and connect to it
+In the previous step you have configured your raspberry pi to connect to your wireless network.
+
 ### Install omnipy
 Once at the command prompt, type the following to clone this repository to your pi:
 ```
@@ -44,32 +46,73 @@ This script will aid you in configuring your raspberry pi to run omnipy
 
 Press Enter to continue...
 ```
-After you press Enter, the script will run through a set of steps for updating your system and installing necessary components. No user input is necessary for the first 7 steps. Sample output below:
+After you press Enter, the script will run through a set of steps for updating your system and installing necessary components. No user input is necessary for the first 7 steps and on a raspberry pi zero this will take about **15 minutes**. Sample output below:
 
 ```
-Step 1/10: Updating package repositories
+**Step 1/10: Updating package repositories**
 Get:1 http://archive.raspberrypi.org/debian stretch InRelease [25.4 kB]
 Get:2 http://raspbian.raspberrypi.org/raspbian stretch InRelease [15.0 kB]
 Get:3 http://archive.raspberrypi.org/debian stretch/main armhf Packages [212 kB]     
 ---- more text ----
 
-Step 2/10: Upgrading existing packages
+**Step 2/10: Upgrading existing packages**
 Reading package lists... Done
 Building dependency tree   
 ---- followed by a lot more text ----
 
-Step 3/10: Updating omnipy
+**Step 3/10: Updating omnipy**
 No local changes to save
 Already up-to-date.
 
-Step 4/10: Installing dependencies
+**Step 4/10: Installing dependencies**
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
 ---- followed by more text ----
 
+**Step 5/10: Configuring and installing bluepy**
+Cloning into 'bluepy'...
+---- more and more text ----
+
+**Step 6/10: Enabling bluetooth management for users**
+---- some more text ----
+```
+Next step will require you to set-up a password for the HTTP API. The password is not stored on the raspberry pi, so it's not possible to retrieve it. You can however reset the password by running the setup script again.
 
 ```
+Step 7/10: Omnipy HTTP API Password configuration
+Enter new password (min. 8 characters): 
+Repeat password: 
+Password has been set.
+```
+
+The next step is for testing connection to your RileyLink as well as verifying firmware version, make sure you have the RileyLink turned on (blue / green lights flash upon start-up) before answering the question with Yes. Sample output:
+
+```
+Step 8/10: RileyLink test
+
+This step will test if your RileyLink device is connectable and has the
+correct firmware version installed.
+
+Do you want to test the Rileylink now? (y/n) y
+
+connecting to RL..
+Connected. Verifying radio settings..
+{'mac_address': '88:6b:0f:44:fc:1b', 'battery_level': 82}
+All looks good.
+```
+
+**Note**: The battery level always reports 82, either a bug in my RileyLink or a bug in general.
+
+In the next step, we will set up a Bluetooth Personal Area Network (PAN) in order to have the raspberry pi connect to the android device:
+
+```
+Step 9/10: Setting up bluetooth personal area network
+
+Do you want to set up a bluetooth personal area network? (y/n) 
+```
+
+
 
 Now reboot your raspberry pi to finish installation:
 ```sudo reboot```
