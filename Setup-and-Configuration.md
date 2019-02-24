@@ -111,6 +111,65 @@ Step 9/10: Setting up bluetooth personal area network
 
 Do you want to set up a bluetooth personal area network? (y/n) 
 ```
+After answering the question with Y, you will get a similar output to the one below:
+
+```
+Removing existing bluetooth devices
+hci0 Set Powered complete, settings: powered bondable ssp br/edr le secure-conn 
+
+Activating bluetooth pairing mode
+hci0 Set Connectable complete, settings: powered connectable bondable ssp br/edr le secure-conn 
+hci0 Set Discoverable complete, settings: powered connectable discoverable bondable ssp br/edr le secure-conn 
+hci0 Set Bondable complete, settings: powered connectable discoverable bondable ssp br/edr le secure-conn 
+bt-agent: no process found
+Agent registered
+Default agent requested
+Bluetooth device is now discoverable
+
+Open bluetooth settings on your phone to search for and pair with this device
+If you have already paired it on your phone, please unpair it first, then pair again
+
+Waiting for connection..........
+```
+
+Now go to your android device, open **Bluetooth Settings** and make sure Bluetooth is **turned on**. In this document I will refer to my Samsung Galaxy S7 running Lineage OS. How the screens look, text reads is different across most Android devices but the concept is the same.
+
+Enable Bluetooth
+---img---
+
+Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "Raspbian":
+---img---
+
+Once you've paired your Raspberry Pi, the setup script will display the relevant information such as:
+
+```
+Paired with Samsung Galaxy S7 (34:8A:7B:9C:F7:23).
+
+Please enable bluetooth tethering on your phone if it's not already enabled
+Waiting for connection.
+```
+
+Now you should open on your android device **Connection Settings** or **Network Settings** and then click on **Mobile Hotspot** or **Tethering** in the settings and enable **Bluetooth Tethering**, e.g:
+
+---img---
+
+After you have enabled bluetooth tethering on your phone, the raspberry pi will connect to your phone via bluetooth and setup will confirm this with an output similar to below:
+
+```
+Connection test succeeeded. IP address: 192.168.44.162
+```
+
+Then the last step will happen automatically
+
+```
+**Step 10/10: Creating and starting omnipy services**
+Created symlink /etc/systemd/system/multi-user.target.wants/omnipy.service → /etc/systemd/system/omnipy.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-beacon.service → /etc/systemd/system/omnipy-beacon.service.
+
+**Setup completed.**
+```
+.........
+
 
 
 
