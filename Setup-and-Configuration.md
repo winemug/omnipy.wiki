@@ -157,6 +157,7 @@ After you have enabled bluetooth tethering on your phone, the raspberry pi will 
 
 ```
 Connection test succeeeded. IP address: 192.168.44.162
+Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-pan.service → /etc/systemd/system/omnipy-pan.service.
 ```
 
 Then the last step will happen automatically
@@ -174,7 +175,7 @@ Omnipy is now installed and the service is running. Upon restart everything shou
 ```sudo reboot```
 
 ## Step 5: Install Android APS
--to be described-
+
 
 
 ## Various Notes
