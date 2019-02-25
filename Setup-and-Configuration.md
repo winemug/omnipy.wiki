@@ -126,7 +126,6 @@ Waiting for connection..........
 
 Now go to your android device, open **Bluetooth Settings** and make sure Bluetooth is **turned on**. In this document I will refer to my Samsung Galaxy S7 running Lineage OS. How the screens look, text reads is different across most Android devices but the concept is the same.
 
-Enable Bluetooth
 ![Enable Bluetooth](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt1.png)
 
 Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "raspberrypi":
@@ -141,10 +140,10 @@ Paired with Samsung Galaxy S7 (34:8A:7B:9C:F7:23).
 Please enable bluetooth tethering on your phone if it's not already enabled
 Waiting for connection.
 ```
+![Connection Settings](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt3.png)
 
 Now you should open on your android device **Connection Settings** or **Network Settings** and then click on **Mobile Hotspot** or **Tethering** in the settings and enable **Bluetooth Tethering**, e.g:
 
-![Connection Settings](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt3.png)
 ![Bluetooth Tethering](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt4.png)
 
 After you have enabled bluetooth tethering on your phone, the raspberry pi will connect to your phone via bluetooth and setup will confirm this with an output similar to below:
