@@ -20,6 +20,9 @@ You can set well calculated temporary basal rates as a workaround
 * You cannot change the programmed basal rate<br/>
 Same workaround with the extended bolus. The basal rate remains the same throughout pod's lifetime as defined in the profile that was active on the PDM during pod activation.
 
+### Can I use the PDM and omnipy at the same time?
+Absolutely not. The PDM will detect the interference and will beep annoyingly until it's reset. It may also cause the pod to shut down.
+
 ### Why do I need a raspberry pi, can't the phone connect directly to the RileyLink?
 Yes it can, if you write the [software](https://github.com/winemug/OmniCore) for it.
 
@@ -42,6 +45,9 @@ Unlikely. Other Omnipod related development projects (e.g. Loop on iOS) have rep
 
 ### Will this make the pods die less or more frequently? ###
 Unlikely. An insulin pump is a complex system with a dangerous task at hand. While all pump manufacturers aim to make their devices as safe as possible, there are many things that can still go wrong and have to be dealt with. In case of Omnipod, Insulet has (wisely) chosen to not deal with them. So instead, the pods are programmed to [die](https://www.google.com/search?q=omnipod+scream+of+death) at the slightest hint of a problem. Regardless if it's on your arm or sitting on the table; whether it's connected to an APS or to the PDM.
+
+### Can I activate a deactivated/expired pod with this?
+No you cannot. Once the pod shuts down, the firmware does not allow it to come back up. You can however read the status and error messages (if any) for a while even after it's 'dead'. Therefore I highly suggest to dispose of the pods, because there is a very real probability that they may infer with the operation of new pods if they are in close range.
 
 ### If this is incomplete and not well designed..
 _Why is it public?_<br/>
