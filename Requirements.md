@@ -8,15 +8,17 @@ Original Omnipod and a PDM (Personal Diabetes Manager)
 
 Omnipod DASH is NOT compatible with this implementation
 
-## RileyLink
+## RileyLink or RileyLink433
 
 The RileyLink should be running with firmware v2.2 or above.
 
 It is my understanding that new orders are shipped with newest firmware, please check with the supplier about the firmware you are getting. The setup procedure for omnipy will let you verify the firmware version of your device.
 
+See also: [Increasing Radio Range](Increasing-Radio-Range) if you don't have the 433MHz version.
+
 ### CC-Debugger (optional)
 
-If your firmware is out of date, you can use the [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) to update the firmware (instructions - link to be added). I can also do this for you; but consider the shipment time and costs as I'm located in Switzerland and customs can be expensive.
+If your firmware is out of date, you can use the [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) to update the firmware. You can find more information on how to do this on the [RileyLink](https://github.com/ps2/rileylink/tree/master/firmware) repository.
 
 ## A Raspberry Pi 3 Model b or b+ or a Raspberry Pi Zero W
 
