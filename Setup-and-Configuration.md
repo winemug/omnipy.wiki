@@ -128,11 +128,11 @@ Now go to your android device, open **Bluetooth Settings** and make sure Bluetoo
 
 ![Enable Bluetooth](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt1.png)
 
-Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "raspberrypi":
+Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "**raspberrypi**":
 
-![Pair new device](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt1.png)
+![Pair new device](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt2.png)
 
-Once you've paired your Raspberry Pi, the setup script will display the relevant information such as:
+Click on the name of your raspberry pi and the pairing should complete within a couple of seconds. Once that's done, the setup script will display the relevant information such as:
 
 ```
 Paired with Samsung Galaxy S7 (34:8A:7B:9C:F7:23).
@@ -140,20 +140,21 @@ Paired with Samsung Galaxy S7 (34:8A:7B:9C:F7:23).
 Please enable bluetooth tethering on your phone if it's not already enabled
 Waiting for connection.
 ```
+Now you should open on your android device **Connection Settings** or **Network Settings**
+
 ![Connection Settings](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt3.png)
 
-Now you should open on your android device **Connection Settings** or **Network Settings** and then click on **Mobile Hotspot** or **Tethering** in the settings and enable **Bluetooth Tethering**, e.g:
+then click on **Mobile Hotspot** or **Tethering** in the settings and enable **Bluetooth Tethering**, e.g:
 
 ![Bluetooth Tethering](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt4.png)
 
 After you have enabled bluetooth tethering on your phone, the raspberry pi will connect to your phone via bluetooth and setup will confirm this with an output similar to below:
 
 ```
-Connection test succeeeded. IP address: 192.168.44.162
-Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-pan.service → /etc/systemd/system/omnipy-pan.service.
+**Connection test succeeeded. IP address: 192.168.44.162**
 ```
 
-Then the last step will happen automatically
+And the last step will set up the omnipy service, without requiring user interaction.
 
 ```
 **Step 10/10: Creating and starting omnipy services**
@@ -163,7 +164,7 @@ Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-beacon.servic
 **Setup completed.**
 ```
 
-Omnipy is now installed and the service is running. Upon restart everything should start automatically including the bluetooth network connection. As a last step though, you should reboot your raspberry pi to finish installation of some of the packages that were upgraded. Type in the following to restart your raspberry pi:
+Omnipy is now installed and the service is running. Upon restart everything should start automatically including the bluetooth network connection. As a final step though, you should **restart** your raspberry pi to finish installation of some of the packages that were upgraded. Type in the following to restart your raspberry pi:
 
 ```sudo reboot```
 
