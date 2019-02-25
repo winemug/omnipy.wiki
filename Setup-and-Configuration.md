@@ -1,5 +1,5 @@
 # Setup
-In order to run omnipy, you need to set up two devices and install a variety of software on the two of them. Here are the 5 steps to get omnipy up and running with AndroidAPS:
+In order to run omnipy, you need to set up two devices and install a variety of software on the two of them. Here are the 4 steps to get omnipy up and running with AndroidAPS:
  
 ## Step 1: Android - Get a clean device
 
