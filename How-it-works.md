@@ -1,4 +1,7 @@
 # Working structure
+
+Warning: Incomplete documentation - Partially describing outdated features of omnipy
+
 ## Android - Raspberry Pi direct communication
 
 to_be_described
