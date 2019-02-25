@@ -15,12 +15,16 @@ Android users unfortunately don't have much say when it comes to preinstalled so
 Download the "Raspbian lite" operating system as a zip file from [this link](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
 ### Extract the image from the zip file and write to SD-Card
+--- to be described ---
 
 ### Modify the contents of the SD-Card for wireless networking
+--- to be described ---
 
 ## Step 3: Install omnipy on the Raspberry Pi
+
 ### Find the IP address of your raspberry pi and connect to it
 In the previous step you have configured your raspberry pi to connect to your wireless network.
+--- to be described ---
 
 ### Install omnipy
 Once at the command prompt, type the following to clone this repository to your pi:
