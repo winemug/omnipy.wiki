@@ -3,21 +3,13 @@ In order to run omnipy, you need to set up two devices and install a variety of 
  
 ## Step 1: Android - Get a clean device
 
+![Cleandroid](https://raw.githubusercontent.com/winemug/omnipy/master/img/droidapps.jpg)
+
 Your android device will come with a preinstalled Android operating system and you only need to install the (yet) unofficial AndroidAPS version that has built-in support for omnipy.
 
 Android users unfortunately don't have much say when it comes to preinstalled software on their phones, but it is advised to not install any software other than AndroidAPS on your device. If you have the experience and possibility to root your device, it _may_ prove beneficial to do it, if you can eliminate the possibility of your phone's OS to interfere with the operation of AndroidAPS software and the phone's general management of connectivity options / battery optimizations. Be aware there is a real danger that you may lose some hardware functionality, due to many custom roms providing some sort of compatible device drivers, but not the actual ones from the manufacturer. If you exactly know what you're doing, then please go ahead. Otherwise stay away from experimenting on a device which is going to host a critical application for your well-being.
 
-## Step 2: Enable bluetooth tethering on Android
-
-All android devices have support for creating a local network with the purpose of sharing the phone's internet connection. An actual internet connection is normally not needed to enable this feature.
-
-For omnipy to work, you need to **enable bluetooth tethering** on android and let the raspberry pi connect to your android via bluetooth. The omnipy setup script will run you through the necessary steps to establish a bluetooth PAN (Personal Area Network) connection.
-
-Note that on some devices this function is called a "Hotspot" or elements of it may be part of a hotspot configuration, where you can optionally enable Bluetooth tethering. 
-
-If you don't have the bluetooth option, or feeling adventurous, see the last section in this document for alternative configuration options.
-
-## Step 3: Install Raspbian on the Raspberry Pi
+## Step 2: Install Raspbian on the Raspberry Pi
 ### Download
 
 Download the "Raspbian lite" operating system as a zip file from [this link](https://downloads.raspberrypi.org/raspbian_lite_latest)
@@ -26,7 +18,7 @@ Download the "Raspbian lite" operating system as a zip file from [this link](htt
 
 ### Modify the contents of the SD-Card for wireless networking
 
-## Step 4: Install omnipy on the Raspberry Pi
+## Step 3: Install omnipy on the Raspberry Pi
 ### Find the IP address of your raspberry pi and connect to it
 In the previous step you have configured your raspberry pi to connect to your wireless network.
 
@@ -135,10 +127,11 @@ Waiting for connection..........
 Now go to your android device, open **Bluetooth Settings** and make sure Bluetooth is **turned on**. In this document I will refer to my Samsung Galaxy S7 running Lineage OS. How the screens look, text reads is different across most Android devices but the concept is the same.
 
 Enable Bluetooth
----img---
+![Enable Bluetooth](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt1.png)
 
-Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "Raspbian":
----img---
+Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "raspberrypi":
+
+![Pair new device](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt1.png)
 
 Once you've paired your Raspberry Pi, the setup script will display the relevant information such as:
 
@@ -151,7 +144,8 @@ Waiting for connection.
 
 Now you should open on your android device **Connection Settings** or **Network Settings** and then click on **Mobile Hotspot** or **Tethering** in the settings and enable **Bluetooth Tethering**, e.g:
 
----img---
+![Connection Settings](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt3.png)
+![Bluetooth Tethering](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt4.png)
 
 After you have enabled bluetooth tethering on your phone, the raspberry pi will connect to your phone via bluetooth and setup will confirm this with an output similar to below:
 
@@ -174,9 +168,9 @@ Omnipy is now installed and the service is running. Upon restart everything shou
 
 ```sudo reboot```
 
-## Step 5: Install Android APS
+## Step 4: Install Android APS
 
-
+----- to be described -----
 
 ## Various Notes
 ### Networking
