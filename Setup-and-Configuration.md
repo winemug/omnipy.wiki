@@ -20,13 +20,19 @@ Download the "Raspbian lite" operating system as a zip file from [this link](htt
 ### Modify the contents of the SD-Card for wireless networking
 --- to be described ---
 
-## Step 3: Install omnipy on the Raspberry Pi
+### Boot from the SD-card
+Insert the SD-Card you have prepared into the Raspberry Pi, attach the power cable and let your raspberry pi boot the operating system.
+
+Note: On Pi Zero, the green light will flash seemingly random during sd-card access, if your light does not come on or stays lit green; then there is something wrong with either your Raspberry Pi or with the sd-card you have prepared.
 
 ### Find the IP address of your raspberry pi and connect to it
-In the previous step you have configured your raspberry pi to connect to your wireless network.
---- to be described ---
+We have configured the raspberry pi to connect to the wireless network and enable ssh access. Once the pi has booted, you should be able to connect to it remotely via ssh. In order to do that, you have to first find the **ip address** of your raspberry pi.
 
-### Install omnipy
+### Configure and secure your raspberry pi
+
+## Step 3: Install omnipy on the Raspberry Pi
+### Installing omnipy
+
 Once at the command prompt, type the following to clone this repository to your pi:
 ```
 cd
