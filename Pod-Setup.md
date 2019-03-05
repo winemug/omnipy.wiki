@@ -14,7 +14,7 @@ That's straightforward. Just use the pdm that is not controlling the "live-pod" 
 
 3) You have a running pod on you and want to use it for testing: Take the pod out but don't deactivate it! Follow the omnipy registration procedure below for this pod. After it's done deregister the pod from the pdm as described in option 1. And activate and attach your new live-pod afterwards.
 
-#Registering a pod in omnipy
+# Registering a pod in omnipy
 
 Login to your raspberry pi with ssh and then change to the omnipy installation directory via:
 
