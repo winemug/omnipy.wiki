@@ -198,3 +198,5 @@ Omnipy is now installed and the service is running. Upon restart everything shou
 
 ```sudo reboot```
 
+
+Optional: once the complete configuration done, it can be usefull to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - to be described
