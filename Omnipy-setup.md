@@ -128,7 +128,7 @@ Connected. Verifying radio settings..
 All looks good.
 ```
 
-**Note**: The battery level always reports 82, either a bug in my RileyLink or a bug in general.
+**Note**: The battery level always reports a fixed value (eg 82 or 79) because in practice the RileyLink does not monitor battery levels.
 
 In the next step, we will set up a Bluetooth Personal Area Network (PAN) in order to have the raspberry pi connect to the android device:
 
