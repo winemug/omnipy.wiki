@@ -35,7 +35,8 @@ Once it hears a status request from the pdm it will show something like:
         "address": 521046514
     },
     "success": true
-}```
+}
+```
 
 Note down the radio address returned by readpdm - 521046514 here.
 
@@ -101,7 +102,8 @@ this should take a few seconds and then print a large text a bit like this:
         "totalInsulin": 10.8,
         "utcOffset": 0
     },
-    "success": true```
+    "success": true
+```
 
 At this point the pod is all set up and you should be able to control things from AndroidAPS.
 
@@ -112,7 +114,8 @@ You may find it helpful to monitor the log files during AndroidAPS connection - 
 You'll be able to spot any errors:
 
 - References like this are all fine:
-```2019-03-06 22:09:20,850 - OMNIPY - DEBUG - SENDING PACKET EXP RESPONSE: Pkt PDM Addr: 0x1f11da79 Addr2: 0x1f11da79 Seq: 0x0d Body: b'18030e0100'```
+```2019-03-06 22:09:20,850 - OMNIPY - DEBUG - SENDING PACKET EXP RESPONSE: Pkt PDM Addr: 0x1f11da79 Addr2: 0x1f11da79 Seq: 0x0d Body: b'18030e0100'
+```
 
 - References like this indicate that the RileyLink can't reach the pod 
 ```"Exceeded retry count while send and receive"```
