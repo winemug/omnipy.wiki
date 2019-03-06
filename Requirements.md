@@ -37,6 +37,7 @@ This is needed for the raspberry pi. If you opt for the Pi Zero, a slim charger 
 ### Micro SD Card
 
 At least 4gb. Better if you opt for a high speed card and more capacity.
+It is recommended to use a high class (class 10) and a high quality card.
 
 ### Micro SD Reader/Writer
 
