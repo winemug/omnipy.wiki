@@ -120,7 +120,7 @@ You'll be able to spot any errors:
 
 - References like this indicate that the RileyLink can't reach the pod 
 ```"Exceeded retry count while send and receive"```
-In this case you might want to replace your antenna (see link below)
+In this case you might want to replace your antenna (see link below on increasing radio range)
 
 When you want to stop a pod (after 3 days) type 
 ```./omni.py deactivate```
