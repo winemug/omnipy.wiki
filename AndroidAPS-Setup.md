@@ -12,11 +12,13 @@ Android users unfortunately don't have much say when it comes to preinstalled so
 
 Download and install [Android Studio](https://developer.android.com/studio) on your computer.
 
-Clone the [AndroidAPS for omnipy](https://github.com/winemug/AndroidAPS) repository on your computer and launch Android Studio.
+Follow the steps at https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html
 
------ to be described -----
+BUT instead of using the repository
+https://github.com/MilosKozak/AndroidAPS instead use 
+https://github.com/winemug/AndroidAPS
 
-Create a signed APK file and transfer it to your android device
+Follow the steps in the AndroidAPS docs to create a signed APK file and transfer it to your android device
 
 ## Step 3: Install Android APS and configure omnipy
 
@@ -39,5 +41,5 @@ Click the back key to return to the pump selection screen. Now you can click **R
 ![Pump Setup Finished](https://raw.githubusercontent.com/winemug/omnipy/master/img/aaps3.png)
 
 
-Continue with the setup --- descr
+Continue with the setup
 
