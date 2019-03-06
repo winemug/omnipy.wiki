@@ -3,9 +3,28 @@
 
 Download the "Raspbian lite" operating system as a zip file from [this link](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
-Extract the image from the zip file and write to SD-Card --- to be described ---
+Extract the image from the zip file and write to SD-Card 
+You can use Etcher, or the program of your choice.  Details can be found here:
+https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+
 
 Modify the contents of the SD-Card for wireless networking --- to be described ---
+1)  Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
+      The boot partition of your disk should be visible when you open file explorer (windows)
+2)  create the wpa_supplicant.conf file in the boot partition.
+      You can create this in a text editor and then copy it to the boot partition
+
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=US //«your_ISO-3166-1_two-letter_country_code»
+
+network={
+    ssid="«your_SSID»"
+    psk="«your_PSK_password»"
+    key_mgmt=WPA-PSK
+}`
+
+
 
 Insert the SD-Card you have prepared into the Raspberry Pi, attach the power cable and let your raspberry pi boot the operating system.
 
@@ -13,7 +32,15 @@ Note: On Pi Zero, the green light will flash seemingly random during sd-card acc
 
 Once the pi has booted, you should be able to connect to it remotely via ssh. In order to do that, you have to first find the **ip address** of your raspberry pi. --- describe ---
 
+  This can be done by logging into your router and looking at the DHCP table.  The Raspberry Pi should show up with the name RasberryPi.  Depending on your router, you can also set a permanent IP address for a Pi by using the MAC address that should be shown on your router.  
+  Alternate version - you may be able to SSH into you pi with IP address of raspberrypi.local
+    To do this, this should be the only pi on your network, and you need to have Itunes and Bonjour installed on a Windows machine.   
+
 Use ssh client to connect to the raspberry pi --- describe ---
+A common windows based program to SSH is PUTTY
+  [PUTTY information](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+In puttty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.  If putty is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'raspberry'
+
 
 Change password for user pi.
 Optionally run raspbi-config to configure timezone, locale, sd-card allocation etc
