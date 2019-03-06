@@ -114,7 +114,8 @@ You may find it helpful to monitor the log files during AndroidAPS connection - 
 You'll be able to spot any errors:
 
 - References like this are all fine:
-```2019-03-06 22:09:20,850 - OMNIPY - DEBUG - SENDING PACKET EXP RESPONSE: Pkt PDM Addr: 0x1f11da79 Addr2: 0x1f11da79 Seq: 0x0d Body: b'18030e0100'
+```
+2019-03-06 22:09:20,850 - OMNIPY - DEBUG - SENDING PACKET EXP RESPONSE: Pkt PDM Addr: 0x1f11da79 Addr2: 0x1f11da79 Seq: 0x0d Body: b'18030e0100'
 ```
 
 - References like this indicate that the RileyLink can't reach the pod 
