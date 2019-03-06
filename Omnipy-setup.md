@@ -198,9 +198,12 @@ Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-beacon.servic
 **Setup completed.**
 ```
 
-Omnipy is now installed and the service is running. Upon restart everything should start automatically including the bluetooth network connection. As a final step though, you should **restart** your raspberry pi to finish installation of some of the packages that were upgraded. Type in the following to restart your raspberry pi:
+Omnipy is now installed and the service is running. Upon restart everything should start automatically including the bluetooth network connection, although some phones may turn off the tethering if the pi goes out of bluetooth range - turn it back on if need be. 
+
+As a final step though, you should **restart** your raspberry pi to finish installation of some of the packages that were upgraded. Type in the following to restart your raspberry pi:
 
 ```sudo reboot```
 
 
-Optional: once the complete configuration done, it can be usefull to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - to be described
+Optional: once the complete configuration done, it can be useful to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - follow the instructions at 
+https://eltechs.com/raspberry-pi-backup/
