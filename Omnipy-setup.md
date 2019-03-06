@@ -68,7 +68,11 @@ This script will aid you in configuring your raspberry pi to run omnipy
 
 Press Enter to continue...
 ```
-After you press Enter, the script will run through a set of steps for updating your system and installing necessary components. No user input is necessary for the first 6 steps and on a raspberry pi zero this will take about **15 to 20 minutes**. Sample output below:
+After you press Enter, the script will run through a set of steps for updating your system and installing necessary components. No user input is necessary for the first 6 steps and on a raspberry pi zero this will take anything from 15 minutes to several hours depending on what needs updating on your pi, and your internet speed. 
+
+When this is running, watch for any errors or repositories which fail to download. (If you do spot any, then stop the script with CTRL-C and start it again).
+
+Sample output below:
 
 ```
 **Step 1/10: Updating package repositories**
