@@ -12,9 +12,10 @@ Modify the contents of the SD-Card for wireless networking --- to be described -
 1)  Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
       The boot partition of your disk should be visible when you open file explorer (windows)
 2)  create the wpa_supplicant.conf file in the boot partition.
-      You can create this in a text editor and then copy it to the boot partition
+      You can create this in a text editor and then copy it to the boot partition  
 
-`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 country=US //«your_ISO-3166-1_two-letter_country_code»
 
@@ -22,7 +23,9 @@ network={
     ssid="«your_SSID»"
     psk="«your_PSK_password»"
     key_mgmt=WPA-PSK
-}`
+}
+```
+
 
 
 
