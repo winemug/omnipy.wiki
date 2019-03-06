@@ -33,11 +33,12 @@ Insert the SD-Card you have prepared into the Raspberry Pi, attach the power cab
 
 Note: On Pi Zero, the green light will flash seemingly random during sd-card access, if your light does not come on or stays lit green; then there is something wrong with either your Raspberry Pi or with the sd-card you have prepared.
 
-Once the pi has booted, you should be able to connect to it remotely via ssh. In order to do that, you have to first find the **ip address** of your raspberry pi. You can for instance also use [Fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing), an Android application, that discovers all devices connected to the same network as the phone.--- describe ---
+Once the pi has booted, you should be able to connect to it remotely via ssh. In order to do that, you have to first find the **ip address** of your raspberry pi. --- describe ---
 
   This can be done by logging into your router and looking at the DHCP table.  The Raspberry Pi should show up with the name RasberryPi.  Depending on your router, you can also set a permanent IP address for a Pi by using the MAC address that should be shown on your router.  
   Alternate version - you may be able to SSH into you pi with IP address of raspberrypi.local
     To do this, this should be the only pi on your network, and you need to have Itunes and Bonjour installed on a Windows machine.   
+You can also use [Fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing), an Android application, that discovers all devices connected to the same network as the phone.
 
 Use ssh client to connect to the raspberry pi --- describe ---
 A common windows based program to SSH is PUTTY
