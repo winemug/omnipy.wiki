@@ -84,4 +84,4 @@ This will install code to safely shut down the pi if the battery is running out.
 
 22. Done! You charge via the mini usb charge socket into the RileyLink - red LED on RileyLink. That charges the battery which is shared with the pi. I've found that 4200mah battery happily lasts a day.
 
-23. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save c600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
+23. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save 400-600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
