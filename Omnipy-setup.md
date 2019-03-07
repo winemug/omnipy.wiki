@@ -207,3 +207,13 @@ As a final step though, you should **restart** your raspberry pi to finish insta
 
 Optional: once the complete configuration done, it can be useful to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - follow the instructions at 
 https://eltechs.com/raspberry-pi-backup/
+
+
+### Post set up
+
+Updating your repository on the Raspberry pi:
+once logged into the Pi through SSH type the following commands
+```
+cd omnipy
+git pull-f
+```
