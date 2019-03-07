@@ -62,7 +62,7 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 
 16. Drop the setup into a [business card] box. It should be quite a tight fit - certainly left to right - this is important as you need to be able to push against something when you insert the charging cable into the RileyLink. 
 
-17. With a craft knife, lightly mark out the location of the USB charging socket (the one on the RileyLink, not the pi) onto the case. Remove all the circuitry then cut out a hole for the charging. Reinsert the setup  and make an assessment of the height. Then use a craft knife to trim the box to height. Repeat the process (hole for charging & trim for height) with the lid.
+17. With a craft knife, lightly mark out the location of the USB charging socket (the one on the RileyLink, not the pi) onto the case. Remove all the circuitry then cut out a hole for the charging. Reinsert the setup  and make an assessment of the height. Then use a craft knife to trim the box to height. Repeat the process (hole for charging & trim for height) with the lid. Mine ended up about 20mm thick, giving a pocketable overall size of 100x65x20mm.
 
 18. I cut some random other bits of plastic to size to fill gaps / stop things rattling around, then fitted them in place with sticky tabs.
 
