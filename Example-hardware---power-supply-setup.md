@@ -4,7 +4,7 @@ To make use of the setup, as well as wearing the pod, you (or your child) will n
 - Android phone with Android APS
 - (Ideal but not essential) a Wear watch
 
-###Typical setup###
+## Typical setup
 
 A typical setup is to use a power bank (5000mah is plenty for a day) kept in some kind of case together with pi, RileyLink and perhaps the phone. Example:
 
@@ -14,11 +14,11 @@ Inside:
 
 [[https://omnicore-pdm.slack.com/files/UGLERMJ3H/FGMN0RUR0/img_20190225_154037.resized.jpg]]
 
-###Pocket-able setup###
+## Pocket-able setup
 
 A compact pocketable setup can be built as follows. Note that this needs soldering & basic electronics skills.
 
-==Parts list==
+### Parts list
 - Raspberry pi zero - widely available
 - Micro SD card for pi - at least 8gb - widely available
 - LipoShim - https://shop.pimoroni.com/products/lipo-shim
@@ -28,7 +28,7 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 - Suitable rigid box. I'm currently using a (trimmed) old plastic business card box I had laying around which is working pretty well (like this - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F201470954018)
 - Soldering iron, solder, wires, snips, insulating tape, sticky dots, craft knife, tape
 
-==Instructions==
+### Instructions
 
 1. First get your pi setup - follow omnipy setup link.
 
