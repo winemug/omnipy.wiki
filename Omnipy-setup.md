@@ -43,7 +43,11 @@ You can also use [Fing](https://play.google.com/store/apps/details?id=com.overlo
 Use ssh client to connect to the raspberry pi --- describe ---
 A common windows based program to SSH is PUTTY
   [PUTTY information](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-In puttty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.  If putty is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'raspberry'
+In puttty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.  
+
+(Note it is also sensible to install an SSH app on the Android phone to enable you to check on the pi and fix any errors when out & about. I would recommend the 'Termius' app).
+
+If putty/Termius is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'raspberry'
 
 
 Change password for user pi.
