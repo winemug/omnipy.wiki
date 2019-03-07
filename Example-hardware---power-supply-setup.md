@@ -60,16 +60,22 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 
 15. Test things are working - ie that you can SSH to the pi, and that the RileyLink can control pods via AndroidAPS.
 
-16. Drop the setup into a [business card] box. It should be quite a tight fit - certainly left to right - this is important as you need to be able to push against something when you insert the charging cable into the RileyLink. 
+16. Install the software associated with the LipoShim - at the SSH command line enter
 
-17. With a craft knife, lightly mark out the location of the USB charging socket (the one on the RileyLink, not the pi) onto the case. Remove all the circuitry then cut out a hole for the charging. Reinsert the setup  and make an assessment of the height. Then use a craft knife to trim the box to height. Repeat the process (hole for charging & trim for height) with the lid. Mine ended up about 20mm thick, giving a pocketable overall size of 100x65x20mm.
+curl https://get.pimoroni.com/zerolipo | bash
 
-18. I cut some random other bits of plastic to size to fill gaps / stop things rattling around, then fitted them in place with sticky tabs.
+This will install code to safely shut down the pi if the battery is running out. This is important - without it, sudden loss of power to the pi could trash the sd card. More details of the code, if needed, are at https://github.com/pimoroni/clean-shutdown/blob/master/README.md.
 
-19. If needed - line all or part of the inside of the lid with electrical tape - I found the LEDs were rather bright overnight.
+17. Drop the setup into a [business card] box. It should be quite a tight fit - certainly left to right - this is important as you need to be able to push against something when you insert the charging cable into the RileyLink. 
 
-20. If needed, make yourself a label for the back with contact details and perhaps a logo to indicate this is a medical device - eg https://goo.gl/images/rVvM4q
+18. With a craft knife, lightly mark out the location of the USB charging socket (the one on the RileyLink, not the pi) onto the case. Remove all the circuitry then cut out a hole for the charging. Reinsert the setup  and make an assessment of the height. Then use a craft knife to trim the box to height. Repeat the process (hole for charging & trim for height) with the lid. Mine ended up about 20mm thick, giving a pocketable overall size of 100x65x20mm.
 
-21. Done! You charge via the mini usb charge socket into the RileyLink - red LED on RileyLink. That charges the battery which is shared with the pi. I've found that 4200mah battery happily lasts a day.
+19. I cut some random other bits of plastic to size to fill gaps / stop things rattling around, then fitted them in place with sticky tabs.
 
-22. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save c600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
+20. If needed - line all or part of the inside of the lid with electrical tape - I found the LEDs were rather bright overnight.
+
+21. If needed, make yourself a label for the back with contact details and perhaps a logo to indicate this is a medical device - eg https://goo.gl/images/rVvM4q
+
+22. Done! You charge via the mini usb charge socket into the RileyLink - red LED on RileyLink. That charges the battery which is shared with the pi. I've found that 4200mah battery happily lasts a day.
+
+23. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save c600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
