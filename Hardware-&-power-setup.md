@@ -14,7 +14,13 @@ Inside:
 
 [[https://omnicore-pdm.slack.com/files/UGLERMJ3H/FGMN0RUR0/img_20190225_154037.resized.jpg]]
 
-## Pocket-able setup
+In using this setup, you need to look for a power bank which does not cut the output supply when it is being charged.
+--example link--
+(Sudden loss of power to the pi can trash the sd card). If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
+
+```sudo shutdown now```
+
+## Example pocket-able setup
 
 A compact pocketable setup can be built as follows. Note that this needs soldering & basic electronics skills.
 
@@ -62,7 +68,7 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 
 16. Install the software associated with the LipoShim - at the SSH command line enter
 
-curl https://get.pimoroni.com/zerolipo | bash
+```curl https://get.pimoroni.com/zerolipo | bash```
 
 This will install code to safely shut down the pi if the battery is running out. This is important - without it, sudden loss of power to the pi could trash the sd card. More details of the code, if needed, are at https://github.com/pimoroni/clean-shutdown/blob/master/README.md.
 
