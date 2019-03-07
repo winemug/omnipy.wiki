@@ -19,7 +19,7 @@ With simple modifications to the antenna you will be able to communicate with th
 # What you'll need
 
 * A soldering iron
-* 20cm (8") of copper wire
+* 17.3 cm (8") of copper wire
 * (optional) Low melt plastic glue
 
 # Steps
