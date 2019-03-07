@@ -215,9 +215,16 @@ https://eltechs.com/raspberry-pi-backup/
 
 ### Post set up
 
-Updating your repository on the Raspberry pi:
+#### Updating your repository on the Raspberry pi:
 once logged into the Pi through SSH type the following commands
 ```
 cd omnipy
 git pull-f
+```
+
+#### Checking your RL:
+Once you have finished the original set up, you can still check the RL connection through the command line
+```
+python3 ~/omnipy/verify_rl.py
+
 ```
