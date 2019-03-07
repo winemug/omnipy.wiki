@@ -32,7 +32,7 @@ A case is not an absolute necessity but without a case there is a high chance th
 
 ### Micro USB Battery charger
 
-This is needed for the raspberry pi. If you opt for the Pi Zero, a slim charger would go a long way.
+This is needed for the raspberry pi. If you opt for the Pi Zero, a slim charger would go a long way. Also see 'hardware' for alternative power options and optimising portability.
 
 ### Micro SD Card
 
