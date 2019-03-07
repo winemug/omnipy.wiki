@@ -35,6 +35,9 @@ Click on **Pump Setup** and the screen will change to this:
 ![Pump Setup](https://raw.githubusercontent.com/winemug/omnipy/master/img/aaps2.png)
 
 Click on **Set password** and type in the password you entered during omnipy installation (https://github.com/winemug/omnipy/wiki/Omnipy-setup#step-2-install-omnipy) at Step 7.
+(if you forgot....
+python3 /home/pi/omnipy/set_api_password.py
+
 
 Click the back key to return to the pump selection screen. Now you can click **Read Status** and the **Next** button will appear after the wizard verifies that a pump connection is present:
 
