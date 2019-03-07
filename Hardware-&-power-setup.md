@@ -8,11 +8,11 @@ To make use of the setup, as well as wearing the pod, you (or your child) will n
 
 A typical setup is to use a power bank (5000mah is plenty for a day) kept in some kind of case together with pi, RileyLink and perhaps the phone. Example:
 
-[[https://omnicore-pdm.slack.com/files/UGLERMJ3H/FGMLRGLMS/img_20190225_153930.resized.jpg]]
+[[https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_153930.resized.jpg]]
 
 Inside:
 
-[[https://omnicore-pdm.slack.com/files/UGLERMJ3H/FGMN0RUR0/img_20190225_154037.resized.jpg]]
+[[https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_154037.resized.jpg]]
 
 In using this setup, you need to look for a power bank which does not cut the output supply when it is being charged.
 --example link--
@@ -52,9 +52,15 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 
 8. Solder wires on to the plug to extend the power wires to the RileyLink. Cover joins with insulating tape.
 
-9. Use insulating tape bottom & top to join the Pi and the RileyLink tight together, side by side (see photo).
+9. Use insulating tape bottom & top to join the Pi and the RileyLink tight together, side by side.
 
-10. Use sticky pads to fix the boards onto the battery. (See photos).
+[[https://github.com/winemug/omnipy/blob/master/img/20190303_223201-1134x2016.jpg]]
+_LipoShim mounted on pi, wires attached, boards taped together_
+
+10. Use sticky pads to fix the boards onto the battery.
+
+[[https://github.com/winemug/omnipy/blob/master/img/20190303_225254-1134x2016.jpg]]
+_Boards attached to battery_
 
 11. Solder together the negative power wire from the LipoShim, the negative power wire from the RileyLink and the negative power lead from the battery. Cover in insulating tape.
 
@@ -63,6 +69,9 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 13. Repeat step (11) for the positive wires. NOTE you need to be bold in connecting these together all at the same time - any 'on off' risks of bricking your SD card.
 
 14. You should see various LEDs - the blue power LED on the LipoShim, the green activity LED on the pi which should boot up, and possibly the green radio LED on the RileyLink. (Note that the little switch on the RileyLink  needs to be turned on, ie pushed toward the USB connector).
+
+[[https://github.com/winemug/omnipy/blob/master/img/20190303_225749-2016x1134.jpg]]
+_System running_
 
 15. Test things are working - ie that you can SSH to the pi, and that the RileyLink can control pods via AndroidAPS.
 
@@ -74,7 +83,16 @@ This will install code to safely shut down the pi if the battery is running out.
 
 17. Drop the setup into a [business card] box. It should be quite a tight fit - certainly left to right - this is important as you need to be able to push against something when you insert the charging cable into the RileyLink. 
 
+[[https://github.com/winemug/omnipy/blob/master/img/20190303_230650-2016x1134.jpg]]
+_Starting to fit the box_
+
 18. With a craft knife, lightly mark out the location of the USB charging socket (the one on the RileyLink, not the pi) onto the case. Remove all the circuitry then cut out a hole for the charging. Reinsert the setup  and make an assessment of the height. Then use a craft knife to trim the box to height. Repeat the process (hole for charging & trim for height) with the lid. Mine ended up about 20mm thick, giving a pocketable overall size of 100x65x20mm.
+
+[[https://github.com/winemug/omnipy/blob/master/img/20190304_000617-2016x1134.jpg]]
+_Finished product_
+
+[[https://github.com/winemug/omnipy/blob/master/img/20190304_002121-1134x2016.jpg]]
+_To scale next to pod_
 
 19. I cut some random other bits of plastic to size to fill gaps / stop things rattling around, then fitted them in place with sticky tabs.
 
