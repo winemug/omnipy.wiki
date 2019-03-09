@@ -8,13 +8,13 @@
 
      3.2. [Optional: Increase RF range of RileyLink](https://github.com/winemug/omnipy/wiki/Increasing-Radio-Range)
      
-     3.3 [Optional: Use Wifi Hotspot instead of Bluetooth Tethering](https://github.com/winemug/omnipy/wiki/WiFi-Tethering)
+     3.3. [Optional: Use Wifi Hotspot instead of Bluetooth Tethering](https://github.com/winemug/omnipy/wiki/WiFi-Tethering)
 
 4. [Software setup](https://github.com/winemug/omnipy/wiki/Setup-and-Configuration) 
 
-     4.1 [Omnipy setup](https://github.com/winemug/omnipy/wiki/Omnipy-setup) 
+     4.1. [Omnipy setup](https://github.com/winemug/omnipy/wiki/Omnipy-setup) 
 
-     4.2 [AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
+     4.2. [AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
 
 5. [Commands](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
