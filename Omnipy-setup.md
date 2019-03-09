@@ -108,6 +108,7 @@ Cloning into 'bluepy'...
 ---- some more text ----
 ```
 Next step will require you to set-up a password for the HTTP API. The password is not stored on the raspberry pi, so it's not possible to retrieve it. You can however reset the password by running the setup script again.
+**Note this password down since this will be the one to set in AAPS.**
 
 ```
 Step 7/10: Omnipy HTTP API Password configuration
