@@ -1,5 +1,7 @@
 # Pod activation
-omnipy cannot activate a pod at the moment (feature in testing, coming soon) you have to activate the pod with the pdm. This is done as the usual pod activation sequence, i.e. fill the pod with insulin, run the activation commands through the pdm and once it shows basal rate and everything running, that's it.
+omnipy cannot activate a pod at the moment (feature in testing, coming soon) you have to activate the pod with the pdm. This is done as the usual pod activation sequence, i.e. fill the pod with insulin, place pod on body, run the activation/insertion commands through the PDM and once it shows basal rate and everything running, that's it. 
+
+Note that in the current setup, the pod gets its default basal rate from the PDM and not from AndroidAPS. It is therefore important that the basal rate is set correctly on the PDM before control of the pod is 'passed over' to the omnipy system.
 
 ## **!!! Warning !!!**
 If you want to simultaneously run a pod for testing with omnipy, but also **run a second pod** for yourself to be controlled by the PDM, read carefully:
@@ -12,7 +14,7 @@ That's straightforward. Just use the pdm that is not controlling the "live-pod" 
 
 2) You have a running live-pod on you and want to keep it running: There is nothing you can do, you MUST wait until the pod needs replacing. If the pod is dead at the time of replacing, see option 1. If it's still working but you still need to change it (bad site, not enough insulin) then go to option 3.
 
-3) You have a running pod on you and want to use it for testing: Take the pod out but don't deactivate it! Follow the omnipy registration procedure below for this pod. After it's done deregister the pod from the pdm as described in option 1. And activate and attach your new live-pod afterwards.
+3) You have a running pod on you and want to use it for testing: Take the pod off body but don't deactivate it! Follow the omnipy registration procedure below for this pod. After it's done deregister the pod from the pdm as described in option 1. And activate and attach your new live-pod afterwards.
 
 # Registering a pod in omnipy
 
@@ -24,11 +26,11 @@ Now run the following command (note the . at the beginning of the command)
 
 ```./omni.py readpdm```
 
-The command will enter a waiting state and will wait to hear from the PDM. Now take the PDM out, turn it on and make sure it retrieves the status of the POD. 
+This is the command for spying on the PDM for the pod address. Once you run it, it won't display anything and will simply wait to hear something from the PDM.
 
-This is the command for spying on the pdm for the pod address. Once you run it, it won't display anything and will simply wait to hear something from the pdm.
+The command will enter a waiting state and will wait to hear from the PDM. Now, on the PDM, press the button for status. 
 
-Once it hears a status request from the pdm it will show something like:
+Once the software hears a status request from the PDM it will show something like:
 
 ```{
     "result": {
@@ -40,9 +42,9 @@ Once it hears a status request from the pdm it will show something like:
 
 Note down the radio address returned by readpdm - 521046514 here.
 
-Also, on the pdm, check in pdm records for the lot & serial number (press the ? on the record for pod insertion) and note these down.
+Also, on the PDM, check in pdm records for the lot & serial number (press the ? on the record for pod insertion) and note these down.
 
-Then put pdm well away - you might want to remove the batteries or wrap it in foil.
+Then put PDM well away - you might want to remove the batteries or wrap it in kitchen foil. (The aim is to stop the PDM from communicating with the pod from then on).
 
 On the pi, type:
 
@@ -50,7 +52,7 @@ On the pi, type:
 
 Where LLLLL is the lot number, SSSSSS is the pod serial number and RRRRRRRRR is the radio address.
 
-Confirm you have a "success": true
+Confirm you have a "success": true.
 
 Then type: 
 
@@ -126,4 +128,4 @@ In this case you might want to replace your antenna (see link below on increasin
 
 When you want to stop a pod (after 3 days), log in to your raspberry pi with ssh type ```./omni.py deactivate```
 
-Then also stop the pod on PDM.
+Then also stop the pod on PDM ('deactivate anyway'). You can then repeat the setup for your new pod.
