@@ -7,6 +7,8 @@
      3.1. [Rig setup](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup)
 
      3.2. [Optional: Increase RF range of RileyLink](https://github.com/winemug/omnipy/wiki/Increasing-Radio-Range)
+     
+     3.3 [Optional: Use Wifi Hotspot instead of Bluetooth Tethering](https://github.com/winemug/omnipy/wiki/WiFi-Tethering)
 
 4. [Software setup](https://github.com/winemug/omnipy/wiki/Setup-and-Configuration) 
 
