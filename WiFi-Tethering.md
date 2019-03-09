@@ -81,7 +81,9 @@ Click the 3 dot menu in the top right and select **Allowed Devices**
 Enable the toggle **Allowed devices only**
 
 ### Add a fallback network in case the Hotspot is unavailable
-You can add another network to the Raspberry Pi network settings to allow it to connect to a network other than the configured hotspot (e.g. a home network). Note that when it is connected to this network, AndroidAPS will not see the Raspberry Pi and the loop will not function unless the IP address. This can be used to gain access to the Raspberry Pi if there are issues with the phone.
+You can add another network to the Raspberry Pi network settings to allow it to connect to a network other than the configured hotspot (e.g. a home network). Note that when it is connected to this network, AndroidAPS will not see the Raspberry Pi and the loop will not function unless you update the IP address in AndroidAPS. 
+
+This can be used to gain access to the Raspberry Pi if there are issues with the phone.
 
 Edit the wpa_supplicant file as above.
 
@@ -89,7 +91,7 @@ Edit the wpa_supplicant file as above.
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-Add the second network. Use the parameter **priority** to tell the Raspberry Pi to connect to the secondary network only if the hotspot is unavailable. Higher number means higher priority The default priority is 0.
+Add the second network. Use the parameter **priority** to tell the Raspberry Pi to connect to the secondary network only if the primary (phone hotspot) is unavailable. A higher number means higher priority. The default priority is 0.
 See [wpa_supplicant.conf documentation](https://w1.fi/cgit/hostap/plain/wpa_supplicant/wpa_supplicant.conf) for more configuration options
 ```
 network={
