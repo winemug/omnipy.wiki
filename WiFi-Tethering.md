@@ -51,7 +51,7 @@ network={
 
 Reboot the Raspberry Pi.
 
-After it is rebooted, you will see the Raspberry Pi listed under Connected devices. 
+After it is rebooted, you will see the Raspberry Pi listed under Connected devices in Mobile Hotspot settings on your phone. 
 If you do not see it after a couple minutes, confirm that the network name and password match between the hotspot setup and the wpa_supplicant network configuration. 
 
 <img src="https://github.com/winemug/omnipy/raw/master/img/Hotspot_Connected.jpg" width="250">
