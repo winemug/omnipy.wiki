@@ -2,11 +2,11 @@
 It's a REST enabled HTTP API that allows the user to communicate with the Omnipod insulin delivery system and perform actions on it programmatically.
 
 ### What can you do with omnipy? ###
-* Reading the status of a pod
-* Delivering an immediate bolus
-* Cancelling bolus delivery
-* Setting a temporary basal rate
-* Cancelling a temporary basal rate
+* Read the status of a pod
+* Deliver an immediate bolus
+* Cancel bolus delivery
+* Set a temporary basal rate
+* Cancel a temporary basal rate
 * Acknowledge various pod alerts
 * Deactivate a pod
 
