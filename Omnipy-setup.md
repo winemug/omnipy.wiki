@@ -219,7 +219,7 @@ https://eltechs.com/raspberry-pi-backup/
 once logged into the Pi through SSH type the following commands
 ```
 cd omnipy
-git pull-f
+git pull -f
 ```
 
 #### Checking your RL:
