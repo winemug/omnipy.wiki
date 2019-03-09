@@ -101,7 +101,7 @@ network={
 }
 network={
    ssid="HomeNetwork"
-   psk="supersecret"
+   psk="CorrectHorseBatteryStaple"
    priority=0
 }
 ```
