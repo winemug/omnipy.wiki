@@ -135,7 +135,8 @@ All looks good.
 
 **Note**: The battery level always reports a fixed value (eg 82 or 79) because in practice the RileyLink does not monitor battery levels.
 
-In the next step, we will set up a Bluetooth Personal Area Network (PAN) in order to have the raspberry pi connect to the android device:
+In the next step, we will set up a Bluetooth Personal Area Network (PAN) in order to have the raspberry pi connect to the android device. 
+If your phone does not support Bluetooth Tethering, answer no here and setup a [setup a wifi hotspot instead](https://github.com/winemug/omnipy/wiki/WiFi-Tethering).
 
 ```
 Step 9/10: Setting up bluetooth personal area network
