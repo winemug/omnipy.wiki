@@ -20,7 +20,11 @@ See also: [Increasing Radio Range](Increasing-Radio-Range) if you don't have the
 
 If your firmware is out of date, you can use the [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) to update the firmware. You can find more information on how to do this on the [RileyLink](https://github.com/ps2/rileylink/tree/master/firmware) repository.
 
-## A Raspberry Pi 3 Model b or b+ or a Raspberry Pi Zero W
+## A Raspberry Pi 
+any of the below:
+* Raspberry Pi Zero W
+* Raspberry pi 3 Model b
+* Raspberry pi 3 Model b+
 
 If you are not going to use the raspberry pi for anything else, I strongly suggest the pi zero w. It is significantly smaller and uses way less power.
 
@@ -28,7 +32,7 @@ Note the W at the end of raspberry pi zero's name is important, as this indicate
 
 ### Raspberry Pi case
 
-A case is not an absolute necessity but without a case there is a high chance that you will break something either physically or by creating a short-circuit inadvertently.
+A case is not an absolute necessity but without a case there is a high chance that you will break something either physically or by creating a short-circuit inadvertently. Many pi zero w starter kits include a case.
 
 ### Micro USB Battery charger
 
@@ -45,7 +49,7 @@ This is required so you can create the operating system for the raspberry pi.
 
 ## Android Phone
 
-The phone needs to be running Android Marshmallow (6.0) or above.
+The phone needs to be running Android Marshmallow (6.0) or above. You should also try to get a phone that supports bluetooth tethering if possible, as this is a fairly easy way to enable looping completely offline.
 
 # Software Requirements
 
