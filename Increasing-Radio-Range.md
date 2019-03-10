@@ -6,7 +6,7 @@ While it does work with Omnipod, it provides a limited range very similar to the
 
 (PDM's poor reception is however intentional by design)
 
-Note: The folks who designed the RileyLink [told](https://omniaps.slack.com/) that there is a new antenna design for targeting the Omnipod ~~to be released soon~~*. So this guide is merely for the existing owners of RileyLink with the antenna described above (or if you're not impressed with the design of the new RL433*)
+Note: There is a 433 MHZ RL for sale now, as well as a retrofit kit that includes a new antenna and a new cap, so this guide is merely for the existing owners of RileyLink with the antenna described above (or if you're not impressed with the design of the new RL433*)
 
 *The release of RL with 433 Mhz Antenna has been announced: [RL433](https://getrileylink.org/product/rileylink433/)
 
