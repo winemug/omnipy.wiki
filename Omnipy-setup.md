@@ -214,6 +214,7 @@ As a final step though, you should **restart** your raspberry pi to finish insta
 Optional: once the complete configuration done, it can be useful to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - follow the instructions at 
 https://eltechs.com/raspberry-pi-backup/
 
+Optional (2): Some have reported that their phone (eg SamsungS7) does not maintain the bluetooth tether on restart. The _BT AutoTether_ app (from Play store) may help with this - tick the Raspberry pi to maintain ongoing tether).
 
 ### Post set up
 
