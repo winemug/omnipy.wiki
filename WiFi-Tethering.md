@@ -24,7 +24,7 @@ Give your network a name and a secure password.
 
 Do not select **Hide my device** this can cause connection issues with the Raspberry Pi.
 
-Do not select **Use 5GHz band when available**. The Raspberry Pi W Zero does not currently support 5GHz Wifi.
+Do not select **Use 5GHz band when available**. The Raspberry Pi Zero W does not currently support 5GHz Wifi.
 
 If you have the option to enable WiFi Sharing, it is recommended to enable it. This will allow your phone to connect to configured WiFi networks while the hotspot is enabled.
 
