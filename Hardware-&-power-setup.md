@@ -103,3 +103,11 @@ _To scale next to pod_
 22. Done! You charge via the mini usb charge socket into the RileyLink - red LED on RileyLink. That charges the battery which is shared with the pi. I've found that 4200mah battery happily lasts a day.
 
 23. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save 400-600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
+
+24. Note: In this setup, if you need to turn off the pi (eg if you want to remove the sd card) type at the SSH shell:
+
+```sudo shutdown now```
+
+To turn the pi on again, take a short length of wire and use it to connect the EN and GND pins together on the LipoShim (effect of this is to turn off the power from LipoShim to the pi). Then remove the wire (which turns power to pi back on) and the pi will boot up.
+
+
