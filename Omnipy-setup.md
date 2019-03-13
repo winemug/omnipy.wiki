@@ -231,3 +231,8 @@ Once you have finished the original set up, you can still check the RL connectio
 python3 ~/omnipy/verify_rl.py
 
 ```
+
+#### Downloading logs from Raspberry pi:
+If you need to download / email logs from the pi, then suggest you use WinSCP on Windows (https://winscp.net/eng/index.php) or Filezilla on mac. Leave your pi running, and use WinSCP/Filezilla to connect to the pi. This will bring up a file browser window on your Windows/mac machine from which you can copy / drag files from the pi. 
+
+If you need to send one of the developers a log, the main log is ~/omnipy/data/omnipy.log.
