@@ -16,6 +16,10 @@ Follow these links to get started:
 
      4.2 [AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
 
+     4.3 [Phone wifi tethering setup](https://github.com/winemug/omnipy/wiki/WiFi-Tethering) 
+
+     4.4 [Pi wifi tethering](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
+
 5. [Commands](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
