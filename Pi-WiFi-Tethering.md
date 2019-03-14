@@ -4,4 +4,4 @@ The concept is that while at home, the raspberry PI and the Android device can b
 
 This allows the use of a tablet to run the apk instead of a phone.  
 
-see [This Repository](https://github.com/scudrunner/RpiHotspot) to learn more as the option is develped
+see [This Repository](https://github.com/scudrunner/RpiHotspot) to learn more as the option is developed
