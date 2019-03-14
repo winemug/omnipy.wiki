@@ -15,7 +15,8 @@
 
      4.2. [AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
 
-     4.3. [Optional: Use Wifi Hotspot instead of Bluetooth Tethering](https://github.com/winemug/omnipy/wiki/WiFi-Tethering)
+     4.3. [Optional: Use phone as Wifi Hotspot instead of Bluetooth Tethering](https://github.com/winemug/omnipy/wiki/WiFi-Tethering)
+     4.4. [Optional: Use Pi as Wifi Hotspot instead of Bluetooth Tethering](https://github.com/winemug/omnipy/wiki/PIWiFi-Tethering)
 
 5. [Commands](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
