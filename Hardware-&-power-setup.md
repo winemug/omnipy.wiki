@@ -14,7 +14,21 @@ Inside:
 
 [[https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_154037.resized.jpg]]
 
-In using this setup, ideally you need a power bank supporting 'pass through charging'. This means it does not cut the output supply when it is being charged. (Sudden loss of power to the pi can trash the sd card). An example is the _Laptone 5,200mAh Ultra Compact Portable Charger_ (https://www.amazon.co.uk/dp/B01HFGQ4EC/ref=cm_sw_r_cp_apa_i_qfQICbB9VS4KF).
+In using this setup, ideally you need a power bank supporting '**pass through charging**'. This means it does not cut the output supply when it is being charged. (Sudden loss of power to the pi can trash the sd card). 
+Here are some power banks, their price and their theoretical duration on the rig (current consumption estimated at 150mA, no phone plugged):
+
+| Brand/Model 	| Energy in mAh 	| Price in USD 	| Full charging time in hours 	| Theoretical rig powering  duration in hours @150mA 	| Pass-through charging 	| Number of USB ports 	| Weigth in g 	| link 	|
+|:-----------:	|:-------------:	|:------------:	|:---------------------------:	|:--------------------------------------------------:	|:---------------------:	|:-------------------:	|:-----------:	|------------------------------------------------------------	|
+| generic 	| 25000 	| 25 	| 10-12 @2A	| 166 	| Yes 	| 2 	| 450 	| [Amazon](https://www.amazon.fr/dp/B07D78Y4DN/ref=twister_B07D57JGLS) 	|
+| Laptone 	| 5200 		| 15 	| 5 @1A 	| 34 	|  Yes	|  1	|  135	|  [Amazon](https://www.amazon.co.uk/dp/B01HFGQ4EC/ref=cm_sw_r_cp_apa_i_qfQICbB9VS4KF)	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
+| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
 
 If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
 
