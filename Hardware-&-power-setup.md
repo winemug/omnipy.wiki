@@ -1,7 +1,7 @@
 To make use of the setup, as well as wearing the pod, you (or your child) will need to carry around:
 - A raspberry pi zero w with an appropriate  power supply
-- A RileyLink with power
-- Android phone with Android APS
+- A 433MHz RileyLink with power [link](https://getrileylink.org/product/rileylink433/)
+- Android phone with Android APS [check compatible phones here](https://docs.google.com/spreadsheets/d/1gZAsN6f0gv6tkgy9EBsYl0BQNhna0RDqA9QGycAqCQc/edit?usp=sharing)
 - (Ideal but not essential) a Wear watch
 
 ## Typical setup
