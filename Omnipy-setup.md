@@ -3,9 +3,9 @@
 
 Download the "Raspbian lite" operating system as a zip file from [this link](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
-Extract the image from the zip file and write to SD-Card 
-You can use Etcher, or the program of your choice.  Details can be found here:
-https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+Extract the image from the zip file and write to SD-Card
+ 
+You can use [Etcher](https://www.balena.io/etcher/) (Windows, MacOS, Linux), [Rufus](https://rufus.ie/) (Windows), or the program of your choice.  [Details can be found here.](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 
 Modify the contents of the SD-Card for wireless networking --- to be described ---
@@ -37,21 +37,22 @@ Once the pi has booted, you should be able to connect to it remotely via ssh. In
 
   This can be done by logging into your router and looking at the DHCP table.  The Raspberry Pi should show up with the name RasberryPi.  Depending on your router, you can also set a permanent IP address for a Pi by using the MAC address that should be shown on your router.  
   Alternate version - you may be able to SSH into you pi with IP address of raspberrypi.local
-    To do this, this should be the only pi on your network, and you need to have Itunes and Bonjour installed on a Windows machine.   
+    To do this, this should be the only pi on your network, and you need to have iTunes and Bonjour installed on a Windows machine. (MacOS already has iTunes and Bonjuour installed)   
 You can also use [Fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing), an Android application, that discovers all devices connected to the same network as the phone.
 
 Use ssh client to connect to the raspberry pi --- describe ---
-A common windows based program to SSH is PUTTY
-  [PUTTY information](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-In puttty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.  
+A common windows based program to SSH is [PUTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+In putty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.
 
-(Note it is also sensible to install an SSH app on the Android phone to enable you to check on the pi and fix any errors when out & about. I would recommend the 'Termius' app).
+If you have MacOS, you can just use the built in [terminal](https://support.apple.com/guide/terminal/welcome/mac) app.  
 
-If putty/Termius is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'raspberry'
+(Note it is also sensible to install an SSH app on the Android phone to enable you to check on the pi and fix any errors when out & about. I would recommend the [Termius](https://www.termius.com/) app).
+
+If your ssh client (PUTTY, termius, terminal, etc) is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'raspberry'
 
 
 Change password for user pi.
-Optionally run raspbi-config to configure timezone, locale, sd-card allocation etc
+Optionally run `raspbi-config` to configure timezone, locale, sd-card allocation, etc.
 
 ## Step 2: Install omnipy
 
@@ -233,6 +234,6 @@ python3 ~/omnipy/verify_rl.py
 ```
 
 #### Downloading logs from Raspberry pi:
-If you need to download / email logs from the pi, then suggest you use WinSCP on Windows (https://winscp.net/eng/index.php) or Filezilla on mac. Leave your pi running, and use WinSCP/Filezilla to connect to the pi. This will bring up a file browser window on your Windows/mac machine from which you can copy / drag files from the pi. 
+If you need to download / email logs from the pi, then I suggest you use [WinSCP](https://winscp.net/eng/index.php) on Windows, or [Filezilla](https://filezilla-project.org/) on a mac. Leave your pi running, and use WinSCP/Filezilla to connect to the pi. This will bring up a file browser window on your Windows/mac machine from which you can copy / drag files from the pi. 
 
 If you need to send one of the developers a log, the main log is ~/omnipy/data/omnipy.log.
