@@ -229,7 +229,7 @@ git pull -f
 #### Checking your RL:
 Once you have finished the original set up, you can still check the RL connection through the command line
 ```
-python3 ~/omnipy/verify_rl.py
+sudo python3 ~/omnipy/verify_rl.py
 
 ```
 
