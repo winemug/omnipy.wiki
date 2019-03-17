@@ -26,4 +26,6 @@ Follow these links to get started:
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
-7. [Support](https://github.com/winemug/omnipy/wiki/Support) 
+7. [Release Notes](https://github.com/winemug/omnipy/wiki/Release-Notes)
+
+8. [Support](https://github.com/winemug/omnipy/wiki/Support) 
