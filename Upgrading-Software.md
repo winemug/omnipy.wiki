@@ -11,7 +11,8 @@ Use ssh to connect to your raspberry pi.
 
 Type the following to update to the latest repository version
 
-```cd ~/omnipy
+```
+cd ~/omnipy
 git stash
 git pull
 ```
