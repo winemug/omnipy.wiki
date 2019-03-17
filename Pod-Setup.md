@@ -40,9 +40,9 @@ Once the software hears a status request from the PDM it will show something lik
 }
 ```
 
-Note down the radio address returned by readpdm - 521046514 here.
+Note down the radio address (RRRRRRRRR) returned by readpdm - 521046514 here.
 
-Also, on the PDM, check in pdm records for the lot & serial number (press the ? on the record for pod insertion) and note these down.
+Also, on the PDM, check in pdm records for the lot (LLLLL) & serial number (SSSSSS) (press the ? on the record for pod insertion) and note these down.
 
 Then put PDM well away - you might want to remove the batteries or wrap it in kitchen foil. (The aim is to stop the PDM from communicating with the pod from then on).
 
