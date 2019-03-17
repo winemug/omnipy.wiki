@@ -14,6 +14,9 @@ _New features & improvements:_
 _Known issues:_
 * SetBasalProfile is faking the action as before in v1.0 & v1.1, no actual basal profile changes are sent to the pod.
 
+_Links_
+* [omnipy v1.2](https://github.com/winemug/omnipy/releases/tag/v1.2)  
+* [AAPS v2.1.2 for omnipy v1.2](https://github.com/winemug/AndroidAPS/releases/tag/omnipy_v1.2_aaps_v2.1.2)  
 
 ***
 
