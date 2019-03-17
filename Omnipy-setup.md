@@ -220,11 +220,29 @@ Optional (2): Some have reported that their phone (eg SamsungS7) does not mainta
 ### Post set up
 
 #### Updating your repository on the Raspberry pi:
-once logged into the Pi through SSH type the following commands
+We recommend to backup the current setup before upgrading to another one by following these steps, once logged in SSH into your pi:
+
+HowTo backup with today's date (replace the YYYYMMDD by your date)
+```
+cd ~
+tar -cvzf omnipy_backup_YYYYMMDD.tar.gz omnipy
+```
+and HowTo restore the backup:
+
+```
+cd ~
+mv omnipy omnypy_revert
+tar -xvzf omnipi_backup_YYYYMMDD.tar.gz
+sudo reboot
+```
+
+Once the backup done, you can proceed to the omnipy git update (pull):
 ```
 cd omnipy
 git pull -f
 ```
+
+
 
 #### Checking your RL:
 Once you have finished the original set up, you can still check the RL connection through the command line
