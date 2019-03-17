@@ -1,6 +1,9 @@
 # Upgrade existing omnipy installation
 
-Each new release of omnipy will require both Android APS and the omnipy software to be updated. The latest versions can be found in the master branch of omnipy
+Each new release of omnipy will require both Android APS and the omnipy software to be updated. The latest versions can be found in the master branch of omnipy and omnipod-master branch of AndroidAPS at the following locations:
+
+https://github.com/winemug/omnipy  
+https://github.com/winemug/AndroidAPS
 
 ## Upgrading omnipy
 
