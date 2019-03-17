@@ -22,8 +22,6 @@ Follow the steps in the AndroidAPS docs to create a signed APK file and transfer
 
 ## Step 3: Install Android APS and configure omnipy
 
----- tbd ----
-
 ### Android APS Setup Wizard - Pump selection
 
 Select **Omnipod** from the list of pumps:
