@@ -7,11 +7,11 @@ _Fixes:_
 * Service now exits with error if it cannot read the password key during start-up
 * Set password script is now restarting the service for changes to take effect
 
-New features & improvements_
+_New features & improvements:_
 * Pump status is now uploaded to nightscout
 * Version number embedded in AAPS About dialog
 
-_Known issues_
+_Known issues:_
 * SetBasalProfile is faking the action as before in v1.0 & v1.1, no actual basal profile changes are sent to the pod.
 
 
