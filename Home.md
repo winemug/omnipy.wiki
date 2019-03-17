@@ -8,7 +8,7 @@ Follow these links to get started:
 
      3.1. [Rig setup](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup)
 
-     3.2. [Optional: Increase RF range of RileyLink](https://github.com/winemug/omnipy/wiki/Increasing-Radio-Range)
+     3.2. (optional) [Increase RF range of RileyLink](https://github.com/winemug/omnipy/wiki/Increasing-Radio-Range)
 
 4. [Software setup](https://github.com/winemug/omnipy/wiki/Setup-and-Configuration) 
 
@@ -16,11 +16,13 @@ Follow these links to get started:
 
      4.2 [AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
 
-     4.3 [Phone wifi tethering setup](https://github.com/winemug/omnipy/wiki/WiFi-Tethering) 
+     4.3 [Upgrading](https://github.com/winemug/omnipy/wiki/Upgrading-Software) 
 
-     4.4 [Pi wifi tethering](https://github.com/winemug/omnipy/wiki/PiWiFi-Tethering) 
+     4.4 (optional) [Wifi tethering on android](https://github.com/winemug/omnipy/wiki/WiFi-Tethering)
 
-5. [Commands](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
+     4.5 (optional) [Wifi tethering on raspberry pi](https://github.com/winemug/omnipy/wiki/PiWiFi-Tethering)             
+
+5. [Pod setup](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
