@@ -37,4 +37,7 @@ Configuration updated.
 ```
 
 After this, if you have an active pod, you will have to reconfigure it as described in the [pod setup](Pod-Setup) link.
+
 ## Upgrading AAPS
+
+Follow the instructions in [Android APS setup - Step 2](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup#step-2-compile-and-install-android-aps-for-omnipy) to re-create the APK file (make sure you update your local repository with a "pull" first), copy it over to your android device and perform the installation. Android will update the existing installation and you won't need to reconfigure the AndroidAPS application.
