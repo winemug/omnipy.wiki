@@ -1,8 +1,6 @@
 ### **omnipy v1.1**
 March 16th, 2019
 
---incomplete list--
-
 _Fixes:_
 * An edge case where a bolus under 0.50U could be transmitted twice, if radio reception follows a pattern of: Barely possible for 30 seconds - complete breakdown for 60 seconds at the right moment of the message sequence, and barely working again for the next 30 seconds. Omnipy will now recognize the failed attempt and recover the pod from crashing if it becomes reachable within 4 minutes.
 * Fixed bug in UDP beacon service, now AAPS will detect the ip address of omnipy automatically if configured to do so.
@@ -29,6 +27,13 @@ _Links_
 
 ### **omnipy v1.0**
 March 3rd, 2019
+
+First release
+
+_Known issues_
+* Detect IP address automatically in AAPS is not working
+* Setting a basal profile from AAPS doesn't work
+* The user interface on "PDM/Omnipod" tab in AAPS is a mock-up only and not functional.
 
 Links:  
 [omnipy v0.1](https://github.com/winemug/omnipy/releases/tag/v0.1) (incorrectly named v0.1)  
