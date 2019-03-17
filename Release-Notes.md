@@ -1,3 +1,23 @@
+### **omnipy v1.2**
+March 17th, 2019
+
+_Fixes:_
+* Fixed an issue where failed pod commands were interpreted as successful by AAPS
+* Fixed issue with temp directory creation which would lead to rileylink bt address not being saved
+* Service now exits with error if it cannot read the password key during start-up
+* Set password script is now restarting the service for changes to take effect
+
+New features & improvements_
+* Pump status is now uploaded to nightscout
+* Version number embedded in AAPS About dialog
+
+_Known issues_
+* SetBasalProfile is faking the action as before in v1.0 & v1.1, no actual basal profile changes are sent to the pod.
+
+
+***
+
+
 ### **omnipy v1.1**
 March 16th, 2019
 
