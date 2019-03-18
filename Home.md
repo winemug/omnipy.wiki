@@ -4,7 +4,7 @@ Welcome to the omnipy Wiki!
 
 All information, thought, and code described here is intended for informational and educational purposes only. Use this code at your own risk, and do not use the information or code to make medical decisions.
 
-In particular, note that this is software in development and testing. Review the wiki and release notes carefully to understand limitations and current issues (eg that display of basal rate may not align with badal rate delivered).
+In particular, note that this is software in development and testing. Review the wiki and release notes carefully to understand limitations and current issues (eg that display of basal rate may not align with basal rate delivered).
 
 
 ***Follow these links to get started:***
