@@ -241,8 +241,12 @@ Once the backup done, you can proceed to the omnipy git update (pull):
 cd omnipy
 git pull -f
 ```
-
-
+Note that if you want to use a different branch, eg dev, then you would need this to be:
+```
+cd omnipy
+git checkout dev
+git pull -f
+```
 
 #### Checking your RL:
 Once you have finished the original set up, you can still check the RL connection through the command line
