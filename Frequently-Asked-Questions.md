@@ -49,6 +49,13 @@ Unlikely. An insulin pump is a complex system with a dangerous task at hand. Whi
 ### Can I activate a deactivated/expired pod with this?
 No you cannot. Once the pod shuts down, the firmware does not allow it to come back up. You can however read the status and error messages (if any) for a while even after it's 'dead'. Therefore I highly suggest to dispose of the pods, because there is a very real probability that they may infer with the operation of new pods if they are in close range.
 
+### What happens if I have two RileyLinks - will the system get confused?
+Some people may have a spare RileyLink, or want to use one for live use and the other for testing purposes. This should be unproblematic. Further details:
+- When the first connection request comes to omni.py, it starts looking for "a" RileyLink. It finds one, stores its mac address and connects to this RileyLink during the service lifetime. (If you restart the pi, it searches again).
+- A RileyLink does not 'belong' to a pod instance and is independent. You can run several omnipy instances (ie multiple pis) with a single RileyLink, and conversely have several omnipy instances with more than one RileyLink.
+- An instance of omnipy communicates only with one pod. This can be through one RileyLink or the other - it doesn't matter.
+- It is OK to set up two instances of omnipy running with different pods at the same time, either using a single (shared) RileyLink, or multiple RileyLinks.
+
 ### If this is incomplete and not well designed..
 _Why is it public?_<br/>
 Because our lives improved so much with this, why shouldn't others?
