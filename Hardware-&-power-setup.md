@@ -127,4 +127,6 @@ _To scale next to pod_
 
 To turn the pi on again, take a short length of wire and use it to connect the EN and GND pins together on the LipoShim (effect of this is to turn off the power from LipoShim to the pi). Then remove the wire (which turns power to pi back on) and the pi will boot up.
 
+## Antenna range
 
+The photos above show the original 916MHz antenna. The range for this for Omnipod is very poor, so I upgraded to a 433Mhz helical antenna. This gives about a 4m range to the pod when setup in the rig. This is OK for normal use, including sleeping. Note however that it is not as good as the range of a RileyLink in its standard box (upwards of 10m) due to the lipo acting as a ground plane.
