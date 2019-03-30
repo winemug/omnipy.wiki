@@ -13,6 +13,7 @@ _New features & improvements:_
 
 _Known issues:_
 * SetBasalProfile is faking the action as before in v1.0 & v1.1, no actual basal profile changes are sent to the pod.
+* FileNotFoundError during setup or operation with a message similar to: "No such file or directory: /run/user/1000/omnipy/". As a workaround, run this command after each restart of the raspberry pi:<br/>```mkdir -p /run/user/1000/omnipy```
 
 _Links_
 * [omnipy v1.2](https://github.com/winemug/omnipy/releases/tag/v1.2)  
