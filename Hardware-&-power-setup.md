@@ -21,8 +21,7 @@ Here are some power banks, their price and their theoretical duration on the rig
 |:-----------:	|:-------------:	|:------------:	|:---------------------------:	|:--------------------------------------------------:	|:---------------------:	|:-------------------:	|:-----------:	|------------------------------------------------------------	|
 | generic 	| 25000 	| 25 	| 10-12 @2A	| 166 	| Yes 	| 2 	| 450 	| [Amazon](https://www.amazon.fr/dp/B07D78Y4DN/ref=twister_B07D57JGLS) 	|
 | Laptone 	| 5200 		| 15 	| 5 @1A 	| 34 	| Yes	|  1	|  135	| [Amazon](https://www.amazon.co.uk/dp/B01HFGQ4EC/ref=cm_sw_r_cp_apa_i_qfQICbB9VS4KF)	|
-| Spigen F706C 	| 5000 	        | 12 	| unknown      	| 33	| Yes	|  2	| 109 	| [Amazon]
-(https://www.amazon.de/gp/product/B07LGQCCGB/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
+| Spigen F706C 	| 5000 	        | 12 	| unknown      	| 33	| Yes	|  2	| 109 	| [Amazon](https://www.amazon.de/Spigen-Essential-Powerbank-Integriertes-Micro-USB/dp/B07LGQCCGB)
 | y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
 | y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
 | y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
