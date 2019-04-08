@@ -29,7 +29,13 @@ In particular, note that this is software in development and testing. Review the
 
      4.5 (optional) [Wifi tethering on raspberry pi](https://github.com/winemug/omnipy/wiki/PiWiFi-Tethering)             
 
-5. [Pod setup](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
+5. [User Intefaces]
+
+     5.1 [Pod activation and deactivation in Command lines](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
+
+     5.2 [SSH Console](https://github.com/winemug/omnipy/wiki/Console-User-Interface-in-SSH)
+
+     5.3 [AAPS interface](https://github.com/winemug/omnipy/wiki/AAPS-User-Interface)
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
