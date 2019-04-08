@@ -1,0 +1,1 @@
+Explains the SSH console user inteface in pi 
