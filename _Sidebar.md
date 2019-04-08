@@ -27,7 +27,7 @@
 
      5.2 [SSH Console](https://github.com/winemug/omnipy/wiki/Console-User-Interface-in-SSH)
 
-     5.3 [AAPS interface]
+     5.3 [AAPS interface](https://github.com/winemug/omnipy/wiki/AAPS-User-Interface)
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
