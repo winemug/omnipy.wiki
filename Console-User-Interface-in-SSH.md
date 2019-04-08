@@ -11,7 +11,7 @@ To access to the console, you need to log in SSH to your raspberry pi and type:
 
 The following screen should then be displayed:
 
-**Note** that if you want to have the console shown at SSH logon, please refer to the section **Enable/Disable menu at SSH login**
+**Note** that if you want to have the console shown at SSH logon, please refer to the section **2.11 Enable/Disable menu at SSH login**
 
 # 1. Main Menu
   
