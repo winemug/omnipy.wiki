@@ -25,7 +25,7 @@
 
      5.1 [Pod activation and deactivation in Command lines](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
-     5.2 [Console](https://github.com/winemug/omnipy/wiki/Console-User-Interface-in-SSH)
+     5.2 [SSH Console](https://github.com/winemug/omnipy/wiki/Console-User-Interface-in-SSH)
 
      5.3 [AAPS interface]
 
