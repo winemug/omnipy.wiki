@@ -11,6 +11,9 @@ To access to the console, you need to log in SSH to your raspberry pi and type:
 
 The following screen should then be displayed:
 
+![Console Main Menu](https://github.com/winemug/omnipy/blob/dev/img/Console-ui_MainMenu.png)
+
+
 **Note** that if you want to have the console shown at SSH logon, please refer to the section **2.11 Enable/Disable menu at SSH login**
 
 # 1. Main Menu
@@ -53,6 +56,10 @@ This escapes the menu and display the shell prompt for command lines inputs
 This displays the Advanced Settings menu
 
 # 2. Advanced Settings:
+
+
+![Advanced Settings Menu](https://github.com/winemug/omnipy/blob/dev/img/Console-ui_AdvancedSettings.png)
+
 
 ## 2.1 Rig Status 
 
