@@ -29,7 +29,7 @@ In particular, note that this is software in development and testing. Review the
 
      4.5 (optional) [Wifi tethering on raspberry pi](https://github.com/winemug/omnipy/wiki/PiWiFi-Tethering)             
 
-5. [User Intefaces]
+5. User Intefaces
 
      5.1 [Pod activation and deactivation in Command lines](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
