@@ -21,7 +21,13 @@
 
      4.5 (optional) [Wifi tethering on raspberry pi](https://github.com/winemug/omnipy/wiki/PiWiFi-Tethering)    
 
-5. [Pod Setup](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
+5. [User Intefaces]
+
+     5.1 [Pod activation and deactivation in Command lines](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
+
+     5.2 [Console]
+
+     5.3 [AAPS interface]
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
