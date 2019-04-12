@@ -22,13 +22,6 @@ Here are some power banks, their price and their theoretical duration on the rig
 | generic 	| 25000 	| 25 	| 10-12 @2A	| 166 	| Yes 	| 2 	| 450 	| [Amazon](https://www.amazon.fr/dp/B07D78Y4DN/ref=twister_B07D57JGLS) 	|
 | Laptone 	| 5200 		| 15 	| 5 @1A 	| 34 	| Yes	|  1	|  135	| [Amazon](https://www.amazon.co.uk/dp/B01HFGQ4EC/ref=cm_sw_r_cp_apa_i_qfQICbB9VS4KF)	|
 | Spigen F706C 	| 5000 	        | 12 	| unknown      	| 33	| Yes	|  2	| 109 	| [Amazon](https://www.amazon.de/Spigen-Essential-Powerbank-Integriertes-Micro-USB/dp/B07LGQCCGB)
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
-| y 	| y 	| y 	| y 	| y 	|  	|  	|  	|  	|
 
 If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
 
@@ -44,7 +37,7 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 - LipoShim - https://shop.pimoroni.com/products/lipo-shim
 - Suitable header pins - often these come with the pi but if not you're looking for 2.54mm 2x20 double row - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F123151514299
 - RileyLink with firmware v2.2 and 433MHz antenna (note if you already have one with 916MHz you can modify - see 'increasing radio range link below - https://getrileylink.org
-- Lipo - 3.7v, something of 4000mah or more, something around 50mm x 90mm, the thickness not critical - I got mine from an unwanted phone power case, but this one is similar https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F123459244137
+- Lipo - 3.7v, something of 4000mah or more, something around 50mm x 90mm, the thickness not critical - I got mine from an unwanted phone power case, but this one is similar https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F123459244137. '''Important note about lipo safety:''' Lipos can catch fire. You need to take particular care to ensure (a) you have the correct polarity of the lipo (there is no reliable standard for connectors or even wire colours so recommend you check with a volt meter); (b) you don't accidentally short out the lipo; and (c) that you don't pierce the lipo.
 - Lipo charger module such as TP4056 module - https://www.ebay.co.uk/itm/TP4056-USB-Li-Ion-Battery-Charger-PCB-Module-5v-1A-for-3-7v-Batt/232805629465. [NOTE: A previous iteration of this design did not use the charging module, and relied on the RileyLink to charge the shared battery. In events, the charger in the RileyLink did not provide enough power to fully top up the battery overnight. Hence I modified the design to add an additional charger module].
 - Suitable rigid box. I'm currently using a (trimmed) old plastic business card box I had laying around which is working pretty well (like this - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F201470954018)
 - Soldering iron, solder, wires, snips, insulating tape, sticky dots, craft knife, tape
@@ -74,7 +67,7 @@ _LipoShim mounted on pi, wires attached, boards taped together_
 
 10. Solder wires to the BAT + and - connections on the [TP4056] charging module. [NEW STEP]
 
-11. Use sticky pads to fix the boards onto the battery. Work out how you are going to mount the [TP4056] charging module so there is resistance when you push the charging plug in. In events I ended up wiring this (for mechanical strength) onto a piece of bridging plastic which is butted up against the boards.
+11. Use sticky pads to fix the boards onto the battery. ('''Important:''' ensure you use enough sticky pads to give some spacing between the header pins and the lipo - you need to avoid the pins poking into the lipo, as piercing the lipo could cause a fire). Work out how you are going to mount the [TP4056] charging module so there is resistance when you push the charging plug in. In events I ended up wiring this (for mechanical strength) onto a piece of bridging plastic which is butted up against the boards.
 
 [[https://github.com/winemug/omnipy/blob/master/img/20190303_225254-1134x2016.jpg]]
 _Boards attached to battery - note this was the earlier iteration without the charging module_
