@@ -58,7 +58,7 @@ A compact pocketable setup can be built as follows. Note that this needs solderi
 
 7. Now take your RileyLink. Either remove the battery socket with snips or (probably better - given height less critical for the RileyLink) just cut the battery wires off from the battery supplied with the RileyLink) and leave the plug in with a couple of cm of wire. NOTE: LIPOS ARE DANGEROUS AND CAN CATCH FIRE. This can happen if they get shorted. So make sure that you put insulating tape on both wires of the lipo that was supplied with the RL. You won't be needing that battery any more.
 
-8. Solder wires on to the plug to extend the power wires to the RileyLink. Cover joins with insulating tape.
+8. Solder wires on to the plug to extend the power wires to the RileyLink. Cover joins with insulating tape. (Note: the wires need to be reasonably thick - probably thicker than the ones in these photos. Otherwise there is a risk that at peak times the power supply to the RL may be insufficient which may mean it fails to communicate).
 
 9. Use insulating tape bottom & top to join the Pi and the RileyLink tight together, side by side.
 
