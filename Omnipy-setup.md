@@ -219,35 +219,6 @@ Optional (2): Some have reported that their phone (eg SamsungS7) does not mainta
 
 ### Post set up
 
-#### Updating your repository on the Raspberry pi:
-We recommend to backup the current setup before upgrading to another one by following these steps, once logged in SSH into your pi:
-
-HowTo backup with today's date (replace the YYYYMMDD by your date)
-```
-cd ~
-tar -cvzf omnipy_backup_YYYYMMDD.tar.gz omnipy
-```
-and HowTo restore the backup:
-
-```
-cd ~
-mv omnipy omnypy_revert
-tar -xvzf omnipi_backup_YYYYMMDD.tar.gz
-sudo reboot
-```
-
-Once the backup done, you can proceed to the omnipy git update (pull):
-```
-cd omnipy
-git pull -f
-```
-Note that if you want to use a different branch, eg dev, then you would need this to be:
-```
-cd omnipy
-git checkout dev
-git pull -f
-```
-
 #### Checking your RL:
 Once you have finished the original set up, you can still check the RL connection through the command line
 ```
@@ -258,4 +229,4 @@ python3 ~/omnipy/verify_rl.py
 #### Downloading logs from Raspberry pi:
 If you need to download / email logs from the pi, then I suggest you use [WinSCP](https://winscp.net/eng/index.php) on Windows, [Filezilla](https://filezilla-project.org/) on a mac, or Andftp on Android (from Play store). Leave your pi running, and use WinSCP/Filezilla/Andftp to connect to the pi. This will bring up a file browser window on your Windows/mac machine or phone from which you can copy / drag files from the pi. 
 
-If you need to send one of the developers a log, the main log is ~/omnipy/data/omnipy.log.
+If you need to send one of the developers a log, relevant files are in the ~/omnipy/data directory - there are a number of files which are need in that folder.
