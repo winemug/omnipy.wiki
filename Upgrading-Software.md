@@ -5,7 +5,7 @@ Each new release of omnipy will require both Android APS and the omnipy software
 https://github.com/winemug/omnipy  
 https://github.com/winemug/AndroidAPS
 
-## Backing up previous installation
+## Backing up previous omnipy installation
 
 We recommend to backup the current setup before upgrading to another one.
 
