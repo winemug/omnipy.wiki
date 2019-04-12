@@ -1,7 +1,12 @@
 # Pod activation
-omnipy cannot activate a pod at the moment (feature in testing, coming soon) you have to activate the pod with the pdm. This is done as the usual pod activation sequence, i.e. fill the pod with insulin, place pod on body, run the activation/insertion commands through the PDM and once it shows basal rate and everything running, that's it. 
 
-Note that in the current setup, the pod gets its default basal rate from the PDM and not from AndroidAPS. It is therefore important that the basal rate is set correctly on the PDM before control of the pod is 'passed over' to the omnipy system.
+As at 12 April 2019, the main (master branch 1.2) of omnipy cannot activate a pod, and you have to activate the pod with the PDM before 'passing over' control to Omnipy.
+
+Start by following the usual pod activation sequence with your PDM, i.e. fill the pod with insulin, place pod on body, run the activation/insertion commands through the PDM and once it shows basal rate and everything running, follow the steps below. 
+
+Note that in the current (master) setup, the pod gets its default basal rate from the PDM and not from AndroidAPS. It is therefore important that the basal rate is set correctly on the PDM before control of the pod is 'passed over' to the omnipy system.
+
+(Note that at 12/4/19, insertion _is_ possible direct from omnipy, without use of a PDM, for those who are testing the dev branch - details at the end of this page)
 
 ## **!!! Warning !!!**
 If you want to simultaneously run a pod for testing with omnipy, but also **run a second pod** for yourself to be controlled by the PDM, read carefully:
@@ -129,3 +134,17 @@ In this case you might want to replace your antenna (see link below on increasin
 When you want to stop a pod (after 3 days), log in to your raspberry pi with ssh type ```./omni.py deactivate```
 
 Then also stop the pod on PDM ('deactivate anyway'). You can then repeat the setup for your new pod.
+
+# How to setup a pod with omnipy (for dev branch testers _only_ as at 12 April 2019)
+
+Deactivate old pod (either in aaps) with ```./omni.py deactivate```.  If that does not work for any reason, use  ```./omni.py archive```.
+
+Fill a new pod with insulin and wait for the 2 beeps.
+
+```./omni.py activate xxx``` (where xxx is the number of minutes ahead of GMT in your time zone. This can be positive or negative, eg BST (GMT+1hr) is 60; EST (GMT-5hrs) is -300) to prime it. During priming make sure the pod is very close to the RileyLink.
+
+Apply pod to site
+
+ ```./omni.py start yyy``` (where yyy is the initial basal - I tend to use my standard basal rate for this (eg 0.8) but it is unimportant as aaps will subsequently set correct basals).
+
+Note that there is a plan to incorporate these insertion steps into the AAPS UI in due course.
