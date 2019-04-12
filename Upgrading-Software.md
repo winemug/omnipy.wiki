@@ -5,11 +5,34 @@ Each new release of omnipy will require both Android APS and the omnipy software
 https://github.com/winemug/omnipy  
 https://github.com/winemug/AndroidAPS
 
+##Backing up previous installation
+
+We recommend to backup the current setup before upgrading to another one.
+
+To do this, start by using ssh to connect to your raspberry pi. 
+
+Then to backup with today's date (replace the YYYYMMDD by your date):
+
+```
+cd ~
+tar -cvzf omnipy_backup_YYYYMMDD.tar.gz omnipy
+```
+
+(Note if you need to restore the backup in future then:
+
+```
+cd ~
+mv omnipy omnipy_revert
+tar -xvzf omnipi_backup_YYYYMMDD.tar.gz
+sudo reboot
+```
+)
+
+Once the backup is done, you can proceed to the omnipy update as follows.
+
 ## Upgrading omnipy
 
-Use ssh to connect to your raspberry pi.
-
-Type the following to update to the latest repository version
+Type the following to update to the latest repository version.
 
 ```
 cd ~/omnipy
@@ -17,7 +40,16 @@ git stash
 git pull
 ```
 
-And then type the following to start the upgrade:
+(Note that if you want to use a different branch, eg dev, then you would need this to be:
+
+```
+cd omnipy
+git checkout dev
+git pull
+```
+)
+
+Then type the following to start the upgrade:
 ```bash ~/omnipy/scripts/pi-update.sh```
 
 Unless you want to perform some of the steps in the installation script again, you can answer 'n' to all five questions and then the script will reinstall the necessary service files for the updated software to start working again:
