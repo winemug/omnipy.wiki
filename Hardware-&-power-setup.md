@@ -120,6 +120,10 @@ _To scale next to pod_
 
 To turn the pi on again, take a short length of wire and use it to connect the EN and GND pins together on the LipoShim (effect of this is to turn off the power from LipoShim to the pi). Then remove the wire (which turns power to pi back on) and the pi will boot up.
 
+## CPU temperature
+
+My experience has been that no heatsink is needed on the Raspberry Pi, given the relatively low CPU load put on the processor by Omnipy. However, if you want to check the CPU temperature to make sure, use the command ```/opt/vc/bin/vcgencmd measure_temp```. Any temperature above 80degC is too hot and will require a heatsink. (Although my experience is that temperatures are in the low 40degCs.
+
 ## Alternative rig setups
 
 Alternatives to the Pimoroni LipoShim to power the pi from a lipo are the AdaFruit Powerboost 1000 (https://www.adafruit.com/product/2465), and the JuiceBox Zero (https://juiceboxzero.com/). The latter has safe shutdown code which you can install automatically from the omnipy setup script _[pending merge of dexdan-juiceboxzero-patch branch as at 6/4/19]_. 
