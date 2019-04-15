@@ -66,5 +66,5 @@ I find it difficult to continue in the current platform, as I am probably not pr
 ### Error codes..
 The error codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS
 _So far this is a best guess....._<br/>
-Error 49 - you walked to far away from your RL - bad connection and the Pod gave up
-Error 106 - some type of occlusion 
+- Error 49 - you walked to far away from your RL - bad connection and the Pod gave up
+- Error 106 - some type of occlusion 
