@@ -62,3 +62,9 @@ Because our lives improved so much with this, why shouldn't others?
 
 _Why not fix it / make it better?_<br/>
 I find it difficult to continue in the current platform, as I am probably not proficient enough in Python. Whilst it makes writing code easier and faster, the devil in the details makes it an overall productivity-nightmare *for me*. Hence the reason I'm carrying out another development project with the same purpose [in another platform](https://github.com/winemug/OmniCore) which has progressed almost to the same point as omnipy and will support more systems with less hardware.
+
+### Error codes..
+The error codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS
+_So far this is a best guess....._<br/>
+Error 49 - you walked to far away from your RL - bad connection and the Pod gave up
+Error 106 - some type of occlusion 
