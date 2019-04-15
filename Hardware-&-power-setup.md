@@ -22,6 +22,7 @@ Here are some power banks, their price and their theoretical duration on the rig
 | generic 	| 25000 	| 25 	| 10-12 @2A	| 166 	| Yes 	| 2 	| 450 	| [Amazon](https://www.amazon.fr/dp/B07D78Y4DN/ref=twister_B07D57JGLS) 	|
 | Laptone 	| 5200 		| 15 	| 5 @1A 	| 34 	| Yes	|  1	|  135	| [Amazon](https://www.amazon.co.uk/dp/B01HFGQ4EC/ref=cm_sw_r_cp_apa_i_qfQICbB9VS4KF)	|
 | Spigen F706C 	| 5000 	        | 12 	| unknown      	| 33	| Yes	|  2	| 109 	| [Amazon](https://www.amazon.de/Spigen-Essential-Powerbank-Integriertes-Micro-USB/dp/B07LGQCCGB)
+| Shinngo slim 	| 5000 	        | 10 	| unknown      	| 33	| Yes	|  2	| 119 	| [Amazon](https://www.amazon.com/dp/B07F6QXVQX/)
 
 If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
 
