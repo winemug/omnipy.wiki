@@ -63,8 +63,11 @@ Because our lives improved so much with this, why shouldn't others?
 _Why not fix it / make it better?_<br/>
 I find it difficult to continue in the current platform, as I am probably not proficient enough in Python. Whilst it makes writing code easier and faster, the devil in the details makes it an overall productivity-nightmare *for me*. Hence the reason I'm carrying out another development project with the same purpose [in another platform](https://github.com/winemug/OmniCore) which has progressed almost to the same point as omnipy and will support more systems with less hardware.
 
-### I had a screamer, what happened (Error codes)..
-The error codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS
+### I had a screamer, what happened (fault codes)..
+The fault codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS
 _So far this is a best guess....._<br/>
-- Error 49 - you walked to far away from your RL - bad connection and the Pod gave up
-- Error 106 - some type of occlusion 
+- 49 - You walked to far away from your RL mid-comms  - bad connection and the Pod gave up. [Various experiences, including Dexdan 28/3/19 12:30]. However, one experience [Dexdan 14/3/19 7pm], albeit not representative of others, that suggested this may be in some way occlusion-related (damp insulin at a less reliable (leg) site) 
+- 98 - A suggestion this is occlusion related but somewhat doubtful as this was a good site with no evidence of lump etc [Dexdan 8/4/19 10am]
+- 106 - Occlusion - this seems credible as it was on a less reliable (leg) site [Dexdan 19/3/19 9:21]
+- 128 - Think this is related to an incorrect time-offset in the pod? [Dexdan test pod 24/3/19 plus Jeremy 20/3/19 3:03pm]
+
