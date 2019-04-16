@@ -141,9 +141,9 @@ Deactivate old pod (either in aaps) with ```./omni.py deactivate```.  If that do
 
 Fill a new pod with insulin and wait for the 2 beeps.
 
-```./omni.py activate xxx``` (where xxx is the number of minutes ahead of GMT in your time zone. This can be positive or negative, eg BST (GMT+1hr) is 60; EST (GMT-5hrs) is -300) to prime it. During priming make sure the pod is very close to the RileyLink.
+```./omni.py activate xxx``` (where xxx is the number of minutes ahead of GMT in your time zone. This can be positive or negative, eg BST (GMT+1hr) is 60; EST (GMT-5hrs) is -300) to prime it. During priming make sure the pod is very close to the RileyLink. (Note that for dev versions 12-16 April 2019, if you're stuck during activation, i.e. if it doesn't progress, do a ```.omni.py status``` and make sure other (previously activated) pods are wrapped in foil or otherwise unreachable. This should not be necessary for dev versions after 16 April).
 
-Apply pod to site
+Apply pod to site.
 
  ```./omni.py start yyy``` (where yyy is the initial basal - I tend to use my standard basal rate for this (eg 0.8) but it is unimportant as aaps will subsequently set correct basals).
 
