@@ -66,8 +66,9 @@ I find it difficult to continue in the current platform, as I am probably not pr
 ### I had a screamer, what happened (fault codes)..
 The fault codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS
 _So far this is a best guess....._<br/>
-- 49 - You walked to far away from your RL mid-comms  - bad connection and the Pod gave up. [Various experiences, including Dexdan 28/3/19 12:30]. However, one experience [Dexdan 14/3/19 7pm], albeit not representative of others, that suggested this may be in some way occlusion-related (damp insulin at a less reliable (leg) site) 
-- 98 - A suggestion this is occlusion related but somewhat doubtful as this was a good site with no evidence of lump etc [Dexdan 8/4/19 10am]
-- 106 - Occlusion - this seems credible as it was on a less reliable (leg) site [Dexdan 19/3/19 9:21]
-- 128 - Think this is related to an incorrect time-offset in the pod? [Dexdan test pod 24/3/19 plus Jeremy 20/3/19 3:03pm]
+- 49 - You walked to far away from your RL mid-comms  - bad connection and the Pod gave up. [Various experiences, including Dexdan 28/3/19 12:30]. However, one experience [Dexdan 14/3/19 7pm], albeit not representative of others, that suggested this may be in some way occlusion-related (damp insulin at a less reliable (leg) site) [Loop call this insulinDeliveryCommandError="Incorrect pod state for command or error during insulin command setup"]
+- 98 - A suggestion this is occlusion related but somewhat doubtful as this was a good site with no evidence of lump etc [Dexdan 8/4/19 10am] [Loop call this occlusionCheckTimeouts1="Occlusion check excess timeouts 1"]
+- 106 - Occlusion - this seems credible as it was on a less reliable (leg) site [Dexdan 19/3/19 9:21] [Loop call this occlusionCheckAboveThreshold="Occlusion check above threshold"]
+- 128 - Think this is related to an incorrect time-offset in the pod? [Dexdan test pod 24/3/19 plus Jeremy 20/3/19 3:03pm] [Loop call this basalUnderInfusion="Basal under infusion"]
 
+(Note, you may also find it helpful to refer to Loop code where they have attributed meaning to the (hex values) of the fault codes. Have flagged the Loop interpretations in above. See OmniKit/Model/FaultEventCode.swift lines 15-132 - https://github.com/ps2/rileylink_ios/commit/60e323259db176dcd20e19780bf7242404d96657#diff-540fe38a8683788662db675679dd8bccR227)
