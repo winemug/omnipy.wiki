@@ -27,6 +27,8 @@ Here are some power banks, their price and their theoretical duration on the rig
 | Duracell      | 6700          | £20   | unknown       | 44    | Yes   |  1    |       | [Amazon](https://www.amazon.co.uk/dp/B07GBVK77T/ref=cm_sw_r_cp_apa_i_UkHTCbK2179F3)
 | Duracell      | 10050         | £28   | unknown       | 67    | Yes   |  2    |       | [Amazon](https://www.amazon.co.uk/dp/B07GBVK77T/ref=cm_sw_r_cp_apa_i_UkHTCbK2179F3)
 
+(Note that despite claiming passsthru, the Ravpower 26000mAh is not helpful as there is a brief blip when you plug it in to charge that causes the pi to reboot, so not recommended).
+
 If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
 
 ```sudo shutdown now```
