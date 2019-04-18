@@ -4,7 +4,7 @@ As at 12 April 2019, the main (master branch 1.2) of omnipy cannot activate a po
 
 Start by following the usual pod activation sequence with your PDM, i.e. fill the pod with insulin, place pod on body, run the activation/insertion commands through the PDM and once it shows basal rate and everything running, follow the steps below. 
 
-Note that in the current (master) setup, the pod gets its default basal rate from the PDM and not from AndroidAPS. It is therefore important that the basal rate is set correctly on the PDM before control of the pod is 'passed over' to the omnipy system.
+Note that in the current (master) setup, the pod gets its default basal rate from the PDM and not from AndroidAPS. It is therefore important that the basal rate is set correctly on the PDM before control of the pod is 'passed over' to the omnipy system. The same applies to pod expiry time (ie the time prior to 72hrs when the pod gives reminder beeps) - this needs to be set on the pdm before involving omnipy.
 
 (Note that at 12/4/19, insertion _is_ possible direct from omnipy, without use of a PDM, for those who are testing the dev branch - details at the end of this page)
 
