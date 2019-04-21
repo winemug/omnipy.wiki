@@ -22,6 +22,8 @@ Same workaround with the extended bolus. The basal rate remains the same through
 
 ### Can I use the PDM and omnipy at the same time?
 Absolutely not. The PDM will detect the interference and will beep annoyingly until it's reset. It may also cause the pod to shut down.
+#### OOOOPPPS, I activated with the PDM, took control in AAPS, and then the PDM communicated with the pod...
+well, at this point, you just had the PDM shut down and may have lost the pod (not sure).  The PDM will tell you to call Insulet, and will not respond to keys.  You do not have to call them and explain you hacked your pod, they would not approve.  There is a PDM reset button below the battery compartment.  Press this and the PDM will come back to life.  
 
 ### Why do I need a raspberry pi, can't the phone connect directly to the RileyLink?
 Yes it can, if you write the [software](https://github.com/winemug/OmniCore) for it.
@@ -74,5 +76,3 @@ _So far this is a best guess....._<br/>
 (Note, you may also find it helpful to refer to Loop code where they have attributed meaning to the (hex values) of the fault codes. Have flagged the Loop interpretations in above. See OmniKit/Model/FaultEventCode.swift lines 15-132 - https://github.com/ps2/rileylink_ios/commit/60e323259db176dcd20e19780bf7242404d96657#diff-540fe38a8683788662db675679dd8bccR227)
 
 
-### OOOOPPPS, I activated with the PDM, took control in AAPS, and then the PDM communicated with the pod...
-well, at this point, you just had the PDM shut down and may have lost the pod (not sure).  The PDM will tell you to call Insulet, and will not respond to keys.  You do not have to call them and explain you hacked your pod, they would not approve.  There is a PDM reset button below the battery compartment.  Press this and the PDM will come back to life.  
