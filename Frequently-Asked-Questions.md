@@ -66,7 +66,7 @@ _Why not fix it / make it better?_<br/>
 I find it difficult to continue in the current platform, as I am probably not proficient enough in Python. Whilst it makes writing code easier and faster, the devil in the details makes it an overall productivity-nightmare *for me*. Hence the reason I'm carrying out another development project with the same purpose [in another platform](https://github.com/winemug/OmniCore) which has progressed almost to the same point as omnipy and will support more systems with less hardware.
 
 ### I had a screamer, what happened (fault codes)..
-The fault codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS
+The fault codes are in the .json files created logged for each pod and recorded in the Pi - not available in APS _<br/>
 /omnipy/data on the Pi
 
 _So far this is a best guess....._<br/>
