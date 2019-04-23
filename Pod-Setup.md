@@ -135,15 +135,27 @@ When you want to stop a pod (after 3 days), log in to your raspberry pi with ssh
 
 Then also stop the pod on PDM ('deactivate anyway'). You can then repeat the setup for your new pod.
 
-# How to setup a pod with omnipy (for dev branch testers _only_ as at 12 April 2019)
+# How to setup a pod with omnipy (for dev branch testers _only_ from 12 April 2019)
 
-Deactivate old pod (either in aaps) with ```./omni.py deactivate```.  If that does not work for any reason, use  ```./omni.py archive```.
+Deactivate old pod - either in aaps, or from command line with ```./omni.py deactivate```.  If that does not work for any reason (eg success=false), use  ```./omni.py archive```. That will mean omnipy 'forgets' the pod
 
 Fill a new pod with insulin and wait for the 2 beeps.
 
-```./omni.py activate xxx``` (where xxx is the number of minutes ahead of GMT in your time zone. This can be positive or negative, eg BST (GMT+1hr) is 60; EST (GMT-5hrs) is -300) to prime it. During priming make sure the pod is very close to the RileyLink. (Note that for dev versions 12-16 April 2019, if you're stuck during activation, i.e. if it doesn't progress, do a ```.omni.py status``` and make sure other (previously activated) pods are wrapped in foil or otherwise unreachable. This should not be necessary for dev versions after 16 April).
+```./omni.py activate xxx``` (where xxx is the number of minutes ahead of GMT in your time zone. This can be positive or negative, eg BST (GMT+1hr) is 60; EST (GMT-5hrs) is -300) to prime it. During this activation command (ie priming) make sure the pod is close to the RileyLink, but not touching it, and ideally slightly offset from the antenna. Successful positioning is quite important for this to work. 
 
-Apply pod to site.
+These two photos show successful priming positioning:
+
+[[https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_1b.jpg?raw=true]]
+
+[[https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_2b.jpg?raw=true]]
+
+This photo shows unsuccessful priming positioning (too close to RL):
+
+[[https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_notOK_1b.jpg?raw=true]]
+
+(Note that for dev versions 12-16 April 2019, if you're stuck during activation, i.e. if it doesn't progress, do a ```.omni.py status``` and make sure other (previously activated) pods are wrapped in foil or otherwise unreachable. This should not be necessary for dev versions after 16 April 2019).
+
+Once the activate command has returned a success=true (and you have heard the priming happen), then apply pod to site.
 
  ```./omni.py start yyy``` (where yyy is the initial basal - I tend to use my standard basal rate for this (eg 0.8) but it is unimportant as aaps will subsequently set correct basals).
 
