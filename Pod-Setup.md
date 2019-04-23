@@ -145,13 +145,13 @@ Fill a new pod with insulin and wait for the 2 beeps.
 
 These two photos show successful priming positioning:
 
-[[https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_1b.jpg?raw=true]]
+[[ https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_1b.jpg?raw=true ]]
 
-[[https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_2b.jpg?raw=true]]
+[[ https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_2b.jpg?raw=true ]]
 
 This photo shows unsuccessful priming positioning (too close to RL):
 
-[[https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_notOK_1b.jpg?raw=true]]
+[[ https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_notOK_1b.jpg?raw=true ]]
 
 (Note that for dev versions 12-16 April 2019, if you're stuck during activation, i.e. if it doesn't progress, do a ```.omni.py status``` and make sure other (previously activated) pods are wrapped in foil or otherwise unreachable. This should not be necessary for dev versions after 16 April 2019).
 
