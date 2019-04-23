@@ -137,7 +137,7 @@ Then also stop the pod on PDM ('deactivate anyway'). You can then repeat the set
 
 # How to setup a pod with omnipy (for dev branch testers _only_ from 12 April 2019)
 
-Deactivate old pod - either in aaps, or from command line with ```./omni.py deactivate```.  If that does not work for any reason (eg success=false), use  ```./omni.py archive```. That will mean omnipy 'forgets' the pod
+Deactivate old pod - either in aaps, or from command line with ```./omni.py deactivate```.  If that does not work for any reason (eg success=false), use  ```./omni.py archive```. That will mean omnipy 'forgets' the pod (if it is still screaming, you will need to put a paperclip in the back to silence it).
 
 Fill a new pod with insulin and wait for the 2 beeps.
 
@@ -145,18 +145,18 @@ Fill a new pod with insulin and wait for the 2 beeps.
 
 These two photos show successful priming positioning:
 
-[[ https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_1b.jpg?raw=true ]]
+<img src="https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_1b.jpg?raw=true" width="400" />
 
-[[ https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_2b.jpg?raw=true ]]
+<img src="https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_2b.jpg?raw=true" width="400" />
 
-This photo shows unsuccessful priming positioning (too close to RL):
+This photo shows unsuccessful priming positioning (pod too close to RL):
 
-[[ https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_notOK_1b.jpg?raw=true ]]
+<img src="https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_notOK_1b.jpg?raw=true" width="400" />
 
 (Note that for dev versions 12-16 April 2019, if you're stuck during activation, i.e. if it doesn't progress, do a ```.omni.py status``` and make sure other (previously activated) pods are wrapped in foil or otherwise unreachable. This should not be necessary for dev versions after 16 April 2019).
 
 Once the activate command has returned a success=true (and you have heard the priming happen), then apply pod to site.
 
- ```./omni.py start yyy``` (where yyy is the initial basal - I tend to use my standard basal rate for this (eg 0.8) but it is unimportant as aaps will subsequently set correct basals).
+ ```./omni.py start yyy``` (where yyy is the initial basal - I tend to use my standard basal rate for this (eg 0.75) but it is unimportant as aaps will subsequently set correct basals).
 
 Note that there is a plan to incorporate these insertion steps into the AAPS UI in due course.
