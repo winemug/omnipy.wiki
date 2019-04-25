@@ -6,13 +6,20 @@ To make use of the setup, as well as wearing the pod, you (or your child) will n
 
 ## Typical setup
 
-A typical setup is to use a power bank (5000mah is plenty for a day) kept in some kind of case together with pi, RileyLink and perhaps the phone. Example:
+A typical setup is to use a power bank (5000mah is plenty for a day) kept in some kind of case together with pi, RileyLink and perhaps the phone. 
 
-[[https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_153930.resized.jpg]]
+Example 1 of rig in a case:
 
-Inside:
+<img src="https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_153930.resized.jpg" width="400" />
+<img src="https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_154037.resized.jpg" width="400" />
 
-[[https://github.com/winemug/omnipy/blob/master/img/IMG_20190225_154037.resized.jpg]]
+Example 2 of rig in case supplied with Omnipod:
+
+<img src="https://github.com/winemug/omnipy/blob/c39c4ce8a8fbb15929b87241245c33138a677dc7/img/rig_in_omnipod_case.jpg?raw=true" width="400" />
+
+Example 3 of rig setup showing sizes (this is with Shinngo Slim power bank, but see note below):
+
+<img src="https://github.com/winemug/omnipy/blob/c39c4ce8a8fbb15929b87241245c33138a677dc7/img/RileyRig1_Length.jpg?raw=true" width="400" />
 
 In using this setup, ideally you need a power bank supporting '**pass through charging**'. This means it does not cut the output supply when it is being charged. (Sudden loss of power to the pi can trash the sd card). 
 Here are some power banks, their price and their theoretical duration on the rig (current consumption estimated at 150mA, no phone plugged):
@@ -22,12 +29,12 @@ Here are some power banks, their price and their theoretical duration on the rig
 | generic 	| 25000 	| e27 	| 10-12 @2A	| 166 	| Yes 	|  2 	| 450 	| [Amazon](https://www.amazon.fr/dp/B07D78Y4DN/ref=twister_B07D57JGLS) 	|
 | Laptone 	| 5200 		| £11 	| 5 @1A 	| 34 	| Yes	|  1	| 135	| [Amazon](https://www.amazon.co.uk/dp/B01HFGQ4EC/ref=cm_sw_r_cp_apa_i_qfQICbB9VS4KF)	|
 | Spigen F706C 	| 5000 	        | e11 	| unknown      	| 33	| Yes	|  2	| 109 	| [Amazon](https://www.amazon.de/Spigen-Essential-Powerbank-Integriertes-Micro-USB/dp/B07LGQCCGB)
-| Shinngo slim 	| 5000 	        | $10 	| unknown      	| 33	| Yes	|  2	| 119 	| [Amazon](https://www.amazon.com/dp/B07F6QXVQX/)
+| Shinngo slim 	| 5000 	        | $10 	| unknown      	| 33	| See below	|  2	| 119 	| [Amazon](https://www.amazon.com/dp/B07F6QXVQX/)
 | Duracell      | 3350          | £16   | unknown       | 22    | Yes   |  1    |       | [Amazon](https://www.amazon.co.uk/Duracell-Powerbank-Universal-Portable-USB-Powered/dp/B07GBH4V8L/ref=sr_1_4?keywords=duracell+powerbank&qid=1555439784&s=gateway&sr=8-4)
 | Duracell      | 6700          | £20   | unknown       | 44    | Yes   |  1    |       | [Amazon](https://www.amazon.co.uk/dp/B07GBVK77T/ref=cm_sw_r_cp_apa_i_UkHTCbK2179F3)
 | Duracell      | 10050         | £28   | unknown       | 67    | Yes   |  2    |       | [Amazon](https://www.amazon.co.uk/dp/B07GBVK77T/ref=cm_sw_r_cp_apa_i_UkHTCbK2179F3)
 
-(Note that despite claiming passsthru, the Ravpower 26000mAh is not helpful as there is a brief blip when you plug it in to charge that causes the pi to reboot, so not recommended).
+(Note that despite claiming passsthru, the Ravpower 26000mAh is not helpful as there is a brief blip when you plug it in to charge that causes the pi to reboot, so not recommended. The Shinngo Slim, linked above, maintains power OK when connecting charging, but usually reboots when you remove it from the charge - so not ideal).
 
 If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
 
@@ -35,14 +42,14 @@ If you haven't got such a power bank then you need to safely shut down the pi fr
 
 ## Example pocket-able setup
 
-A compact pocketable setup can be built as follows. Note that this needs soldering & basic electronics skills.
+A more compact pocketable setup can be built as follows. Note that this needs soldering & basic electronics skills.
 
 ### Parts list
 - Raspberry pi zero - widely available
 - Micro SD card for pi - at least 8gb - widely available
 - LipoShim - https://shop.pimoroni.com/products/lipo-shim
 - Suitable header pins - often these come with the pi but if not you're looking for 2.54mm 2x20 double row - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F123151514299
-- RileyLink with firmware v2.2 and 433MHz antenna (note if you already have one with 916MHz you can modify - see 'increasing radio range link below - https://getrileylink.org
+- RileyLink with firmware v2.2 and 433MHz antenna (note if you already have one with 916MHz you can modify - see 'increasing radio range' link below - https://getrileylink.org
 - Lipo - 3.7v, something of 4000mah or more, something around 50mm x 90mm, the thickness not critical - I got mine from an unwanted phone power case, but this one is similar https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F123459244137. **Important note about lipo safety:** Lipos can catch fire. You need to take particular care to ensure (a) you have the correct polarity of the lipo (there is no reliable standard for connectors or even wire colours so recommend you check with a volt meter); (b) you don't accidentally short out the lipo; and (c) that you don't pierce the lipo.
 - Lipo charger module such as TP4056 module - https://www.ebay.co.uk/itm/TP4056-USB-Li-Ion-Battery-Charger-PCB-Module-5v-1A-for-3-7v-Batt/232805629465. [NOTE: A previous iteration of this design did not use the charging module, and relied on the RileyLink to charge the shared battery. In events, the charger in the RileyLink did not provide enough power to fully top up the battery overnight. Hence I modified the design to add an additional charger module].
 - Suitable rigid box. I'm currently using a (trimmed) old plastic business card box I had laying around which is working pretty well (like this - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F201470954018)
