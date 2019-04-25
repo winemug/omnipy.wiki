@@ -143,7 +143,9 @@ Fill a new pod with insulin and wait for the 2 beeps.
 
 ```./omni.py activate xxx``` (where xxx is the number of minutes ahead of GMT in your time zone. This can be positive or negative, eg BST (GMT+1hr) is 60; EST (GMT-5hrs) is -300) to prime it. During this activation command (ie priming) make sure the pod is close to the RileyLink, but not touching it, and ideally slightly offset from the antenna. Successful positioning is quite important for this to work. 
 
-These two photos show successful priming positioning:
+These three photos show successful priming positioning:
+
+<img src="https://github.com/winemug/omnipy/blob/c39c4ce8a8fbb15929b87241245c33138a677dc7/img/activation_success.jpg?raw=true" width="400" />
 
 <img src="https://github.com/winemug/omnipy/blob/9961ee81897ab8254820b62dab70636e580750b4/img/prime_OK_1b.jpg?raw=true" width="400" />
 
