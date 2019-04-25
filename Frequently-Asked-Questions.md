@@ -71,6 +71,7 @@ The fault codes are in the .json files created logged for each pod and recorded 
 So far this is a best guess....._<br/>
 - 49 - You walked to far away from your RL mid-comms  - bad connection and the Pod gave up. [Various experiences, including Dexdan 28/3/19 12:30]. However, one experience [Dexdan 14/3/19 7pm], albeit not representative of others, that suggested this may be in some way occlusion-related (damp insulin at a less reliable (leg) site) [Loop call this insulinDeliveryCommandError="Incorrect pod state for command or error during insulin command setup"]
 - 98 - A suggestion this is occlusion related but somewhat doubtful as this was a good site with no evidence of lump etc [Dexdan 8/4/19 10am] [Loop call this occlusionCheckTimeouts1="Occlusion check excess timeouts 1"]
+- 104 - Occlusion [Loop call this "Occlusion check pulse issue"]. I think this is actually a genuine occlusion as there seemed to be insulin on the skin at the site, although no lump/redness [Dexdan 25/4/19 17:15].
 - 106 - Occlusion - this seems credible as it was on a less reliable (leg) site [Dexdan 19/3/19 9:21] [Loop call this occlusionCheckAboveThreshold="Occlusion check above threshold"]
 - 128 - Think this is related to an incorrect time-offset in the pod? [Dexdan test pod 24/3/19 plus Jeremy 20/3/19 3:03pm] [Loop call this basalUnderInfusion="Basal under infusion"]
 
