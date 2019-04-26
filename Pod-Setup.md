@@ -45,17 +45,27 @@ Once the software hears a status request from the PDM it will show something lik
 }
 ```
 
-Note down the radio address (RRRRRRRRR) returned by readpdm - 521046514 here.
+Note down the radio address returned by readpdm - in this case: 521046514
 
-Also, on the PDM, check in pdm records for the lot (LLLLL) & serial number (SSSSSS) (press the ? on the record for pod insertion) and note these down.
+Also, on the PDM, check in pdm records for the lot & serial number (press the ? on the record for pod insertion) and note these down.
 
 Then put PDM well away - you might want to remove the batteries or wrap it in kitchen foil. (The aim is to stop the PDM from communicating with the pod from then on).
 
 On the pi, type:
 
-```./omni.py newpod LLLLL SSSSSS RRRRRRRRR```
+```./omni.py newpod A B C```
 
-Where LLLLL is the lot number, SSSSSS is the pod serial number and RRRRRRRRR is the radio address.
+Replace A with the lot number, B with the pod serial number and C with the radio address obtained above.
+
+e.g.
+
+```./omni.py newpod 41027 1066732 521046514```
+
+Note the following:
+* Do not include the letter "L" in the lot number
+* Do not include the letter "T" in the serial number
+* If the serial number starts with one or two 0s, you can omit these digits.
+
 
 Confirm you have a "success": true.
 
