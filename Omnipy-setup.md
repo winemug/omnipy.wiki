@@ -1,163 +1,17 @@
+(draft with respect to omnipy v1.4)
+
 # Setting up omnipy on the Raspberry Pi
-## Step 1: Install Raspbian OS
+## Install omnipy image
 
-Download the "Raspbian lite" operating system as a zip file from [this link](https://downloads.raspberrypi.org/raspbian_lite_latest)
+Download the image and write the image to an SD Card.
 
-Extract the image from the zip file and write to SD-Card
- 
 You can use [Etcher](https://www.balena.io/etcher/) (Windows, MacOS, Linux), [Rufus](https://rufus.ie/) (Windows), or the program of your choice.  [Details can be found here.](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
-
-Modify the contents of the SD-Card for wireless networking --- to be described ---
-1)  Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
-      The boot partition of your disk should be visible when you open file explorer (windows)
-2)  create the wpa_supplicant.conf file in the boot partition.
-      You can create this in a text editor and then copy it to the boot partition  
-
-```
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-country=US //«your_ISO-3166-1_two-letter_country_code»
-
-network={
-    ssid="«your_SSID»"
-    psk="«your_PSK_password»"
-    key_mgmt=WPA-PSK
-}
-```
-
-
-
-
-Insert the SD-Card you have prepared into the Raspberry Pi, attach the power cable and let your raspberry pi boot the operating system.
+Insert the SD-Card into the Raspberry Pi, attach the power cable and let your raspberry pi run. Omnipy will install itself automatically and be ready to use in about 4 minutes.
 
 Note: On Pi Zero, the green light will flash seemingly random during sd-card access, if your light does not come on or stays lit green; then there is something wrong with either your Raspberry Pi or with the sd-card you have prepared.
 
-Once the pi has booted, you should be able to connect to it remotely via ssh. In order to do that, you have to first find the **ip address** of your raspberry pi. --- describe ---
 
-  This can be done by logging into your router and looking at the DHCP table.  The Raspberry Pi should show up with the name RasberryPi.  Depending on your router, you can also set a permanent IP address for a Pi by using the MAC address that should be shown on your router.  
-  Alternate version - you may be able to SSH into you pi with IP address of raspberrypi.local
-    To do this, this should be the only pi on your network, and you need to have iTunes and Bonjour installed on a Windows machine. (MacOS already has iTunes and Bonjuour installed)   
-You can also use [Fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing), an Android application, that discovers all devices connected to the same network as the phone.
-
-Use ssh client to connect to the raspberry pi --- describe ---
-A common windows based program to SSH is [PUTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-In putty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.
-
-If you have MacOS, you can just use the built in [terminal](https://support.apple.com/guide/terminal/welcome/mac) app.  
-
-(Note it is also sensible to install an SSH app on the Android phone to enable you to check on the pi and fix any errors when out & about. I would recommend the [Termius](https://www.termius.com/) app).
-
-If your ssh client (PUTTY, termius, terminal, etc) is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'raspberry'
-
-
-Change password for user pi.
-Optionally run `raspbi-config` to configure timezone, locale, sd-card allocation, etc.
-
-## Step 2: Install omnipy
-
-Use ssh to connect to your raspberry pi.
-
-Type the following to clone this repository to your pi:
-```
-cd
-sudo apt install git -y
-git clone https://github.com/winemug/omnipy.git
-```
-And then type the following to start installation:<br/>
-```bash omnipy/scripts/pi-setup.sh```
-
-```
-Welcome to omnipy installation script
-This script will aid you in configuring your raspberry pi to run omnipy
-
-Press Enter to continue...
-```
-After you press Enter, the script will run through a set of steps for updating your system and installing necessary components. No user input is necessary for the first 6 steps and on a raspberry pi zero this will take anything from 15 minutes to several hours depending on what needs updating on your pi, and your internet speed. 
-
-When this is running, watch for any errors or repositories which fail to download. (If you do spot any, then stop the script with CTRL-C and start it again).
-
-Sample output below:
-
-```
-**Step 1/10: Updating package repositories**
-Get:1 http://archive.raspberrypi.org/debian stretch InRelease [25.4 kB]
-Get:2 http://raspbian.raspberrypi.org/raspbian stretch InRelease [15.0 kB]
-Get:3 http://archive.raspberrypi.org/debian stretch/main armhf Packages [212 kB]     
----- more text ----
-
-**Step 2/10: Upgrading existing packages**
-Reading package lists... Done
-Building dependency tree   
----- followed by a lot more text ----
-
-**Step 3/10: Updating omnipy**
-No local changes to save
-Already up-to-date.
-
-**Step 4/10: Installing dependencies**
-Reading package lists... Done
-Building dependency tree       
-Reading state information... Done
----- followed by more text ----
-
-**Step 5/10: Configuring and installing bluepy**
-Cloning into 'bluepy'...
----- more and more text ----
-
-**Step 6/10: Enabling bluetooth management for users**
----- some more text ----
-```
-Next step will require you to set-up a password for the HTTP API. The password is not stored on the raspberry pi, so it's not possible to retrieve it. You can however reset the password by running the setup script again.
-**Note this password down since this will be the one to set in AAPS.**
-
-```
-Step 7/10: Omnipy HTTP API Password configuration
-Enter new password (min. 8 characters): 
-Repeat password: 
-Password has been set.
-```
-
-The next step is for testing connection to your RileyLink as well as verifying firmware version, make sure you have the RileyLink turned on (blue / green lights flash upon start-up) before answering the question with Yes. Sample output:
-
-```
-Step 8/10: RileyLink test
-
-This step will test if your RileyLink device is connectable and has the
-correct firmware version installed.
-
-Do you want to test the Rileylink now? (y/n) y
-
-connecting to RL..
-Connected. Verifying radio settings..
-{'mac_address': '88:6b:0f:44:fc:1b', 'battery_level': 82}
-All looks good.
-```
-
-**Note**: The battery level always reports a fixed value (eg 82 or 79) because in practice the RileyLink does not monitor battery levels.
-
-In the next step, we will set up a Bluetooth Personal Area Network (PAN) in order to have the raspberry pi connect to the android device. 
-If your phone does not support Bluetooth Tethering, answer no here and setup a [wifi hotspot instead](https://github.com/winemug/omnipy/wiki/WiFi-Tethering).
-
-```
-Step 9/10: Setting up bluetooth personal area network
-
-Do you want to set up a bluetooth personal area network? (y/n) 
-```
-After answering the question with Y, you will get a similar output to the one below:
-
-```
-Removing existing bluetooth devices
-hci0 Set Powered complete, settings: powered bondable ssp br/edr le secure-conn 
-
-Activating bluetooth pairing mode
-hci0 Set Connectable complete, settings: powered connectable bondable ssp br/edr le secure-conn 
-hci0 Set Discoverable complete, settings: powered connectable discoverable bondable ssp br/edr le secure-conn 
-hci0 Set Bondable complete, settings: powered connectable discoverable bondable ssp br/edr le secure-conn 
-bt-agent: no process found
-Agent registered
-Default agent requested
-Bluetooth device is now discoverable
 
 Open bluetooth settings on your phone to search for and pair with this device
 If you have already paired it on your phone, please unpair it first, then pair again
@@ -230,3 +84,39 @@ python3 ~/omnipy/verify_rl.py
 If you need to download / email logs from the pi, then I suggest you use [WinSCP](https://winscp.net/eng/index.php) on Windows, [Filezilla](https://filezilla-project.org/) on a mac, or Andftp on Android (from Play store). Leave your pi running, and use WinSCP/Filezilla/Andftp to connect to the pi. This will bring up a file browser window on your Windows/mac machine or phone from which you can copy / drag files from the pi. 
 
 If you need to send one of the developers a log, relevant files are in the ~/omnipy/data directory - there are a number of files which are need in that folder.
+
+## Optional: WiFi configuration
+
+Modify the contents of the SD-Card for wireless networking --- to be described ---
+1)  Enable SSH by placing a file named “ssh” (without any extension) onto the boot partition of the SD card
+      The boot partition of your disk should be visible when you open file explorer (windows)
+2)  create the wpa_supplicant.conf file in the boot partition.
+      You can create this in a text editor and then copy it to the boot partition  
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=US //«your_ISO-3166-1_two-letter_country_code»
+
+network={
+    ssid="«your_SSID»"
+    psk="«your_PSK_password»"
+    key_mgmt=WPA-PSK
+}
+```
+
+
+  This can be done by logging into your router and looking at the DHCP table.  The Raspberry Pi should show up with the name RasberryPi.  Depending on your router, you can also set a permanent IP address for a Pi by using the MAC address that should be shown on your router.  
+  Alternate version - you may be able to SSH into you pi with IP address of raspberrypi.local
+    To do this, this should be the only pi on your network, and you need to have iTunes and Bonjour installed on a Windows machine. (MacOS already has iTunes and Bonjuour installed)   
+You can also use [Fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing), an Android application, that discovers all devices connected to the same network as the phone.
+
+Use ssh client to connect to the raspberry pi --- describe ---
+A common windows based program to SSH is [PUTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+In putty, enter the IP address for the PI (ex. 192.168.10.115) and leave port at 22.
+
+If you have MacOS, you can just use the built in [terminal](https://support.apple.com/guide/terminal/welcome/mac) app.  
+
+(Note it is also sensible to install an SSH app on the Android phone to enable you to check on the pi and fix any errors when out & about. I would recommend the [Termius](https://www.termius.com/) app).
+
+If your ssh client (PUTTY, termius, terminal, etc) is successful at connecting, you will be prompted for the login ID and password for the PI.  The default user is 'pi' and the default password is 'omnipy'
