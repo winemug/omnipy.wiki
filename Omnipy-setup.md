@@ -11,60 +11,13 @@ Insert the SD-Card into the Raspberry Pi, attach the power cable and let your ra
 
 Note: On Pi Zero, the green light will flash seemingly random during sd-card access, if your light does not come on or stays lit green; then there is something wrong with either your Raspberry Pi or with the sd-card you have prepared.
 
+## Pair with your Android
 
+Open **Bluetooth Settings** and make sure Bluetooth is **turned on**. 
+Choose "Pair new device" and wait for "omnipy" appear in the list.
+Click on it to pair
 
-Open bluetooth settings on your phone to search for and pair with this device
-If you have already paired it on your phone, please unpair it first, then pair again
-
-Waiting for connection..........
-```
-
-Now go to your android device, open **Bluetooth Settings** and make sure Bluetooth is **turned on**. In this document I will refer to my Samsung Galaxy S7 running Lineage OS. How the screens look, text reads is different across most Android devices but the concept is the same.
-
-![Enable Bluetooth](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt1.png)
-
-Choose "Pair new device" and wait for the Raspberry Pi to appear in the list. If you have not configured a custom host name for your raspberry, then it will be called "**raspberrypi**":
-
-![Pair new device](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt2.png)
-
-Click on the name of your raspberry pi and the pairing should complete within a couple of seconds. Once that's done, the setup script will display the relevant information such as:
-
-```
-Paired with Samsung Galaxy S7 (34:8A:7B:9C:F7:23).
-
-Please enable bluetooth tethering on your phone if it's not already enabled
-Waiting for connection.
-```
-Now you should open on your android device **Connection Settings** or **Network Settings**
-
-![Connection Settings](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt3.png)
-
-then click on **Mobile Hotspot** or **Tethering** in the settings and enable **Bluetooth Tethering**, e.g:
-
-![Bluetooth Tethering](https://raw.githubusercontent.com/winemug/omnipy/master/img/bt4.png)
-
-After you have enabled bluetooth tethering on your phone, the raspberry pi will connect to your phone via bluetooth and setup will confirm this with an output similar to below:
-
-```
-**Connection test succeeeded. IP address: 192.168.44.162**
-```
-
-And the last step will set up the omnipy service, without requiring user interaction.
-
-```
-**Step 10/10: Creating and starting omnipy services**
-Created symlink /etc/systemd/system/multi-user.target.wants/omnipy.service → /etc/systemd/system/omnipy.service.
-Created symlink /etc/systemd/system/multi-user.target.wants/omnipy-beacon.service → /etc/systemd/system/omnipy-beacon.service.
-
-**Setup completed.**
-```
-
-Omnipy is now installed and the service is running. Upon restart everything should start automatically including the bluetooth network connection, although some phones may turn off the tethering if the pi goes out of bluetooth range - turn it back on if need be. 
-
-As a final step though, you should **restart** your raspberry pi to finish installation of some of the packages that were upgraded. Type in the following to restart your raspberry pi:
-
-```sudo reboot```
-
+## Optional steps
 
 Optional: once the complete configuration done, it can be useful to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - follow the instructions at 
 https://eltechs.com/raspberry-pi-backup/
