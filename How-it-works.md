@@ -1,55 +1,32 @@
-# Working structure
+# Structure
 
-Warning: Incomplete documentation - Partially describing outdated features of omnipy
+A typical omnipy setup is a comprised of the following components:
 
-## Android - Raspberry Pi direct communication
+* Android phone running Android APS
+* Raspberry pi running omnipy
+* RileyLink
+* Omnipod
 
-to_be_described
+These components build up a chain (in the given order above) and enable an artifical pancreas system to be used with the Omnipod.
 
-**Update Feb 13th, 2019:**
-Direct communication is the only supported working model and the MQTT over internet model described below is deprecated.
+# Roles & Responsibilities 
 
-## (deprecated) Using MQTT over internet
-MQTT is a lightweight message transfer protocol and is usually adopted in "Internet of Things" applications. This prototype was designed to work over MQTT and the internet for various reasons, which *do not apply any more*
+## Android APS
 
-The advantage of using MQTT has been for parents:
-* The child doesn't have to carry the android phone with her/himself.
-* All Android APS functions are available remotely for controlling and monitoring.
+Android APS makes decisions based on CGM input data and configuration of the various APS implementations. It then passes these decisions as commands to omnipy, such as "set a temp basal", "change basal schedule" etc.
 
-And the obvious disadvantage:
-* Requires internet connectivity at all times and stops working if there is no connection
+Communication between Android APS and omnipy is usually achieved by creating a Bluetooth Personal Area Network (BT-PAN), i.e. using the BT-Tethering functionality on the android device.
 
-![Communication Diagram](https://github.com/winemug/omnipy/raw/master/omnipy_comms.png)~~
+## Omnipy
 
+Omnipy is responsible for maintaining the pod, just like the PDM: Keeping track of pod state, sending commands to it based on input from Android APS (or commandline on the raspberry pi) and interpreting pod's responses to commands.
 
-# Protocol Details
-## Android
-
-A [customized version](https://github.com/winemug/AndroidAPS) of the AndroidAPS application is installed on the android phone. The software is based on the latest [AndroidAPS](https://github.com/MilosKozak/AndroidAPS) release and has only additions for Omnipod to operate as a pump.
-
-AndroidAPS has a semi-generic pump interface, therefore Omnipod is treated just like any other supported pump.
-
-The requests from AndroidAPS are translated on the customized version to ~either MQTT messages or~ REST-API calls. ~based on which connectivity option is selected.~ ~Both~ with ~MQTT and~ REST-API, the commands sent by AndroidAPS are blocked until a response is received or the operation times out.
-
-The android phone should connect to the Raspberry Pi over a wireless network composed of the following options:
-
-- WiFi Direct
-- Wireless Access Point on android phone
-- Bluetooth Tethering on android phone
-
-The REST-API is HTTP GET based, it however does not utilize SSL for sake of simplifying the setup. To prevent unauthorized use, a password must be defined upon omnipy installation and the same password must be defined in the Android APS client configuration. Requests are then secured via single use tokens so without the password, the API cannot be utilized.
-
-In addition, the local network between the Raspberry Pi Host and the Android phone should be secured with WPA2 Passphrase encryption and ideally no other devices should be allowed to join.
-
-## Raspberry Pi
-
-The raspberry pi is hosting the omnipy software.
-
-~In MQTT mode, the raspberry pi is connected to the internet and omnipy keeps a persistent connection to the MQTT server to listen for incoming requests.~
-
-In ~local~ direct mode, raspberry pi is running a local web server (flask) to listen for incoming requests.
-
-omnipy verifies the current state of the pod and performs several checks before executing a command, to ensure that only allowed actions for a particular state can be performed. It then translates the requests to the radio message/packet format understood by Omnipod and sends these over BLE to the RileyLink. The pod responds with further radio messages, which are relayed back to omnipy via RileyLink. These are then translated as responses and sent back to the calling HTTP client (i.e. AndroidAPS).
+It is also responsible for encoding these commands into low level radio packets for RileyLink to send, and decode packets received by RileyLink. Omnipy communicates with RileyLink using Bluetooth Lower Energy (BLE).
 
 ## RileyLink
-RileyLink listens for commands over a BLE connection and performs sending and receiving of data over specified frequencies and encoding.
+
+RileyLink is a "radio gateway" which receives data via BLE and sends this using the integrated radio components on the sub-GHz (100 - 900 MHz) range and vice versa. For Omnipod, RL transmits and receives at 433MHz.
+
+## OmniPod
+
+OmniPod is the final component in the system, which is responsible for insulin delivery at scheduled intervals as well as on command. It receives data from the RileyLink and sends back data to the RileyLink directly.
