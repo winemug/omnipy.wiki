@@ -1,15 +1,20 @@
 ### **omnipy v1.4**
-### **omnipy v1.4**
 April 29th, 2019
 
 _New features & improvements:_
 * Pod activation
 * Basal rate setting (as per Profile function in AAPS)
-* ... (to be listed)
+* Headless setup for raspberry pi
+* Performance improvements in AndroidAPS application
+* Significant stability improvements in BLE connections and in pod communication
 
 _Fixes:_
-* ... (to be listed)
+* Bluetooth tethering now works on newer android phones
+* Auto detection of omnipy network address in AndroidAPS is now working
 
+_Known Issues_
+* Activated pods will not have reservoir based alerts and pod expiry nearing alerts.
+* Depending on the pod version (yet unknown) you may receive hourly "pod expired" alerts after 72h, until the 80th hour.
 
 ### **omnipy v1.2**
 March 17th, 2019
