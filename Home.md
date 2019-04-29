@@ -1,10 +1,9 @@
-[logo to be added, also need to re-add links to aaps, rl, slack etc. also propose to add Miguel's hardware photo]
 # Introduction
 ## What is Omnipy?
 
 The Omnipy system allows AndroidAPS to be used with the original Omnipod ('Eros' pods and not Omnipod Dash). The system [requires](Requirements) a Raspberry Pi, a RileyLink, Omnipy software running on the Pi, an Android device and a [special version](https://github.com/winemug/AndroidAPS) of AndroidAPS. 
 
-The code is stable and in public testing. It has been used by tens of users since early 2019 with over 600 days of successful live use, with consequent improvements in diabetes control.
+The code is stable and is publicly available. It has been used by tens of users since early 2019 with over 600 days of successful live use, with consequent improvements in diabetes control.
 
 While significant effort is invested in developing and testing omnipy, it does and it will have bugs like all other software. It is your decision to use it as you see fit, it is also your responsibility to ensure that it's working as you intended it to. Be advised to be on the lookout for possible software fixes and upgrades by subscribing to the wiki, project github page and joining in on the slack channel.
 
@@ -21,7 +20,7 @@ For the technically inclined, more options are available.
 
 Hardware-wise, a popular setup is a USB battery pack, RaspberryPi (Zero W) and RileyLink (433Mhz) in a pouch, typically charged overnight. Some have built more compact pocket-able rigs with a Lipo battery, RaspberryPi and RileyLink in a single case. See [this page](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup) in the wiki for some examples.
 
-There is an active community on Slack who can assist with setup and use and you can find out the latest on development changes - or just chat with the developers. 
+There is an active community on Slack who can assist with setup and use. You can also find out more about the latest on development - or just chat with the developers. 
 
 ## Will I need the Omnipod PDM?
 
@@ -36,6 +35,9 @@ The vast majority of pods last the full three days. There are however a small pr
 The history to Omnipy is rather separate to that of Loop (on iphone), and of separate (although increasingly linked) efforts to develop Omnipod drivers for AndroidAPS (designing out the Raspberry Pi). Omnipy was created by Barış Kurtlutepe, originally as a protocol test project using a USB radio to communicate with the OmniPod. Initially it was not linked to any artificial pancreas system, but subsequently AndroidAPS was added to create a proof of concept, together with use of RileyLink. It became so useful that the code was released in spring 2019 and the project developed further.
 
 It is currently the only way to use an Omnipod with AndroidAPS.
+
+## More questions?
+See also the [FAQ](Frequently asked questions) and get in touch!
 
 ## Disclaimer And Warning
 
