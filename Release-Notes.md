@@ -1,3 +1,16 @@
+### **omnipy v1.4**
+### **omnipy v1.4**
+April 29th, 2019
+
+_New features & improvements:_
+* Pod activation
+* Basal rate setting (as per Profile function in AAPS)
+* ... (to be listed)
+
+_Fixes:_
+* ... (to be listed)
+
+
 ### **omnipy v1.2**
 March 17th, 2019
 
