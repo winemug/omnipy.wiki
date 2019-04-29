@@ -1,5 +1,5 @@
 [logo to be added, also need to re-add links to aaps, rl, slack etc. also propose to add Miguel's hardware photo]
-
+# Introduction
 ## What is Omnipy?
 
 The Omnipy system allows AndroidAPS to be used with the original Omnipod ('Eros' pods and not Omnipod Dash). The system [requires](Requirements) a Raspberry Pi, a RileyLink, Omnipy software running on the Pi, an Android device and a [special version](https://github.com/winemug/AndroidAPS) of AndroidAPS. 
