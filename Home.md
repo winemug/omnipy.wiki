@@ -37,7 +37,7 @@ The history to Omnipy is rather separate to that of Loop (on iphone), and of sep
 It is currently the only way to use an Omnipod with AndroidAPS.
 
 ## More questions?
-See also the [FAQ](Frequently asked questions) and get in touch!
+See also the [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) and [Support](https://github.com/winemug/omnipy/wiki/Support)
 
 ## Disclaimer And Warning
 
