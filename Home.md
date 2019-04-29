@@ -1,13 +1,12 @@
 Welcome to the omnipy Wiki!
 
-***Disclaimer And Warning***
+## Disclaimer
 
-All information, thought, and code described here is intended for informational and educational purposes only. Use this code at your own risk, and do not use the information or code to make medical decisions.
+While significant effort is invested in developing and testing omnipy, it does and it will have bugs like all other software. It is your decision to use it as you see fit, it is also your responsibility to ensure that it's working as you intended it to. Be advised to be on the lookout for possible software fixes and upgrades by subscribing to the wiki, project github page and joining in on the slack channel.
 
-In particular, note that this is software in development and testing. Review the wiki and release notes carefully to understand limitations and current issues (eg that display of basal rate may not align with basal rate delivered).
+By using this software, you agree to do so at your own risk and absolve the author(s) from liability for any kind of damage resulting from the use of it.
 
-
-***Follow these links to get started:***
+## Get started
 
 1. [How it works](https://github.com/winemug/omnipy/wiki/How-it-works)
 2. [Requirements](https://github.com/winemug/omnipy/wiki/Requirements)
