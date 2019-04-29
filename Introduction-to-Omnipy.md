@@ -10,17 +10,20 @@ While significant effort is invested in developing and testing omnipy, it does a
 
 ## How easy is setup?
 
-Setup is accessible for the technically inclined. It involves setting up a SD card for the Raspberry Pi, running a series of installation scripts, and fixing any issues as you go. As with AndroidAPS, it also involves using Android Studio to compile a special version of AndroidAPS, and loading that onto your Android device. This wiki (follow links below) gives detailed instructions. 
+With the release of Omnipy v1.4 setup is significantly easier and involves following steps:
 
-The Raspberry Pi Omnipy setup process is being simplified, with a SD card image available soon for download, doing away with the need to run installation scripts. This system should also simplify wifi and Bluetooth setup.
+1) Download image file and write it to an SD-Card using readily accessible software.
+2) Insert SD-Card into raspberry pi and power on.
+3) Use your android device to pair the raspberry pi
+4) Download the android app and install it on your phone
 
-The Pi connects to the Android device via a Bluetooth (or Wifi) tether; and connects to the RileyLink via Bluetooth.
+For the technically inclined, more options are available.
 
 Hardware-wise, a popular setup is a USB battery pack, RaspberryPi (Zero W) and RileyLink (433Mhz) in a pouch, typically charged overnight. Some have built more compact pocket-able rigs with a Lipo battery, RaspberryPi and RileyLink in a single case. See [this page](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup) in the wiki for some examples.
 
-There is an active community on Slack who can assist with setup and use – join the OmniCore slack space using this invitation link. You can also find out the latest on development changes.
+There is an active community on Slack who can assist with setup and use and you can find out the latest on development changes - or just chat with the developers. 
 
-## Do I need to use the Omnipod PDM?
+## Will I need the Omnipod PDM?
 
 No.
 
