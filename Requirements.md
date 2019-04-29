@@ -1,24 +1,25 @@
-# Hardware Requirements
+(draft with respect to omnipy v1.4)
+
+# Requirements
+* Omnipod system (not the Omnipod DASH)
+* RileyLink 433
+* Raspberry Pi Zero and a case
+* A MicroSD card
+* Android Phone
+
+# Detailed 
 
 You need to have the following hardware in order to run omnipy:
 
 ## Omnipod System
 
-Original Omnipod and a PDM (Personal Diabetes Manager)
-
-Omnipod DASH is NOT compatible with this implementation
+Original Omnipod (Omnipod DASH is NOT compatible)
 
 ## RileyLink or RileyLink433
 
 The RileyLink should be running with firmware v2.2 or above.
 
-It is my understanding that new orders are shipped with newest firmware, please check with the supplier about the firmware you are getting. The setup procedure for omnipy will let you verify the firmware version of your device.
-
 See also: [Increasing Radio Range](Increasing-Radio-Range) if you don't have the 433MHz version.
-
-### CC-Debugger (optional)
-
-If your firmware is out of date, you can use the [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) to update the firmware. You can find more information on how to do this on the [RileyLink](https://github.com/ps2/rileylink/tree/master/firmware) repository.
 
 ## A Raspberry Pi 
 any of the below:
@@ -45,18 +46,8 @@ It is recommended to use a high class (class 10) and a high quality card.
 
 ### Micro SD Reader/Writer
 
-This is required so you can create the operating system for the raspberry pi.
+This is required so you can create an omnipy image for the raspberry pi.
 
 ## Android Phone
 
 The phone needs to be running Android Marshmallow (6.0) or above. You should also try to get a phone that supports bluetooth tethering if possible, as this is a fairly easy way to enable looping completely offline.
-
-# Software Requirements
-
-No commercial software is required to build and run omnipy, but you will need a computer with Linux/Windows or MacOS to connect to the Android Phone and the Raspberry Pi (though you can also attach a monitor/mouse/keyboard to it)
-
-You'll need:
-
-* [Android Studio](https://developer.android.com/studio/)
-* [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/)
-* A secure shell client (e.g. ssh on Linux/MacOS, [putty](https://www.putty.org/) on Windows)
