@@ -26,10 +26,7 @@ After the raspberry pi setup is complete (and you have waited 4 minutes), you ca
 
 ## Install Android APS Omnipy version
 
-The simplest way to install AAPS is to download the prebuilt version for omnipy from the releases page. You can also build the software from the sources as explained in further sections.
-
-1) Download the apk file from the [latest release](https://github.com/winemug/omnipy/releases/latest). The file is usually named "omnipy.a.b.c-AAPS.x.y.z.apk" where a, b and c denote version of omnipy and x,y and z refer to the version of Android APS.
-
+1) Follow the instructions on the [AAPS page](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) to create an apk file of Android APS for Omnipy.
 2) Copy the file to your android and install the apk.
 3) Run the Android APS application and in pump selection, choose "Omnipy".
 4) Click the settings icon next to it and then click "Set password"
