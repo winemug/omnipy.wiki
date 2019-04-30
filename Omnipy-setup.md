@@ -21,12 +21,22 @@ Note: On Pi Zero, the green light will flash seemingly random during sd-card acc
 3) Click on "omnipy" to pair the raspberry pi via bluetooth. The pairing will happen automatically without any interaction.
 4) After pairing is done, find the "Bluetooth tethering" or "Mobile hotspot / via bluetooth" option on your android phone and turn it on. After you turn on bluetooth tethering, omnipy will connect automatically to your phone within one minute.
 
-## Optional steps
-### Back up the sd card
+## Install Android APS Omnipy version
+
+The simplest way to install AAPS is to download the prebuilt version for omnipy from the releases page.
+
+1) Download the apk file from the [latest release](https://github.com/winemug/omnipy/releases/latest). The file is usually named "omnipy.a.b.c-AAPS.x.y.z.apk" where a, b and c denote version of omnipy and x,y and z refer to the version of Android APS.
+
+2) Copy the file to your android and install the apk.
+
+3) Run the Android APS application and in pump selection, choose "Omnipy"
+
+# Optional steps
+## Back up the sd card
 Once the complete configuration done, it can be useful to clone the SD card as a backup in case of hardware failure (sd card, rpi 0 w...) - follow the instructions at 
 https://eltechs.com/raspberry-pi-backup/
 
-### Turn BT tethering on automatically after restart
+## Turn BT tethering on automatically after restart
 Some have reported that their phone (eg SamsungS7) does not maintain the bluetooth tether on restart. The _BT AutoTether_ app (from Play store) may help with this - tick the Raspberry pi bluetooth device to maintain ongoing tether)
 
 ### Post set up
