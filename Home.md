@@ -14,7 +14,7 @@ With the release of Omnipy v1.4 setup is significantly easier and involves follo
 1) Download image file and write it to an SD-Card using readily accessible software.
 2) Insert SD-Card into raspberry pi and power on.
 3) Use your android device to pair the raspberry pi
-4) Download the android app and install it on your phone
+4) Setup android app (same procedure as for normal AndroidAPS) and install it on your phone
 
 For the technically inclined, more options are available.
 
