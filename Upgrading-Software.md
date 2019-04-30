@@ -3,9 +3,7 @@
 
 Omnipy v1.4 is released as a raspberry pi image and there is no upgrade procedure defined yet. Information below refers to upgrading of earlier versions.
 
-## Legacy upgrade procedure
-
-# Upgrade existing omnipy installation
+# Legacy upgrade procedure
 
 Each new release of omnipy will require both Android APS and the omnipy software to be updated. The latest versions can be found in the master branch of omnipy and omnipod-master branch of AndroidAPS at the following locations:
 
