@@ -22,6 +22,7 @@ After the raspberry pi setup is complete (and you have waited 4 minutes), you ca
 2) Go to Bluetooth devices or bluetooth settings, choose "Pair new device" and wait for "omnipy" appear in the list. Note: If you have paired with this raspberry pi device previously, **unpair it** first. Then scan for devices and pair it again.
 3) Click on "omnipy" to pair the raspberry pi via bluetooth. The pairing will happen automatically without any interaction.
 4) After pairing is done, find the "Bluetooth tethering" or "Mobile hotspot / via bluetooth" option on your android phone and turn it on. After you turn on bluetooth tethering, omnipy will connect automatically to your phone within one minute.
+5) For some Android phones (eg Samsung S7), to maintain the tethering, for example after phone reboot, you will need to install the _BT AutoTether_ app (from the Play Store) and select the omnipy device.
 
 ## Install Android APS Omnipy version
 
