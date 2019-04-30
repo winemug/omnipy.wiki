@@ -11,7 +11,7 @@
 
 4. [Software setup](https://github.com/winemug/omnipy/wiki/Setup-and-Configuration) 
 
-     4.1. [AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
+     4.1.[AAPS setup](https://github.com/winemug/omnipy/wiki/AndroidAPS-Setup) 
 
      4.3 [Upgrading](https://github.com/winemug/omnipy/wiki/Upgrading-Software) 
 
@@ -24,8 +24,6 @@
      5.1 [Pod activation and deactivation](https://github.com/winemug/omnipy/wiki/Pod-Setup) 
 
      5.2 [SSH Console](https://github.com/winemug/omnipy/wiki/Console-User-Interface-in-SSH)
-
-     5.3 [AAPS interface](https://github.com/winemug/omnipy/wiki/AAPS-User-Interface)
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
