@@ -24,7 +24,7 @@ There is an active community on Slack who can assist with setup and use. You can
 
 ## Will I need the Omnipod PDM?
 
-No.
+No. (Although you may wish to have one as a backup).
 
 ## Do pods fail?
 
