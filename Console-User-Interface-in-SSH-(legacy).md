@@ -1,4 +1,4 @@
-In this section, a user interface through SSH will be explained.
+In this section, a user interface through SSH will be explained. This is legacy provision - it is not necessary to use in the latest release.
 
 The user inteface has been developed to facilitate the user experience and to prevent from remembering the command lines, replaced by menus and guidances.
 It is made of 2 menus:
