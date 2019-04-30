@@ -35,7 +35,9 @@ The simplest way to install AAPS is to download the prebuilt version for omnipy 
 5) Type "**piesnotalie**" (without the quotes) as this is the default password on the omnipy image.
 6) Click back button and continue with AndroidAPS setup 
 
-Omnipy setup is completed.
+**Omnipy setup is completed.**
+
+***
 
 Head over to the following pages to learn how to:
 1) [Setup a new pod](https://github.com/winemug/omnipy/wiki/Pod-Setup)
