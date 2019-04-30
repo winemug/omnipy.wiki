@@ -27,6 +27,8 @@
 
 6. [FAQ](https://github.com/winemug/omnipy/wiki/Frequently-Asked-Questions) 
 
-7. [Release Notes](https://github.com/winemug/omnipy/wiki/Release-Notes)
+7. [Pod fault codes](https://github.com/winemug/omnipy/wiki/Pod-fault-codes)
 
-8. [Support](https://github.com/winemug/omnipy/wiki/Support) 
+8. [Release Notes](https://github.com/winemug/omnipy/wiki/Release-Notes)
+
+9. [Support](https://github.com/winemug/omnipy/wiki/Support) 
