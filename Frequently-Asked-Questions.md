@@ -52,7 +52,7 @@ Some people may have a spare RileyLink, or want to use one for live use and the 
 ### I had a screamer, what happened (fault codes)..
 The fault codes are in the .json files created logged for each pod and recorded in the Pi in the /omnipy/data directory. 
 
-Check out this [list of pod fault codes](Pod fault codes).
+Check out this [list of pod fault codes](https://github.com/winemug/omnipy/wiki/Pod-fault-codes).
 
 ### What time zone are the fault logs in, and what sets the time..
 
