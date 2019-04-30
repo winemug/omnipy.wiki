@@ -6,7 +6,7 @@
 * A MicroSD card
 * Android Phone
 
-#@ More Information
+# More Information
 ### RileyLink or RileyLink433?
 
 The RileyLink should be running with firmware v2.2 or above.
@@ -14,7 +14,7 @@ The RileyLink should be running with firmware v2.2 or above.
 See also: [Increasing Radio Range](Increasing-Radio-Range) if you don't have the 433MHz version.
 
 ### Which Raspberry Pi?
-any of the below:
+Any of the below:
 * Raspberry Pi Zero W
 * Raspberry pi 3 Model b
 * Raspberry pi 3 Model b+
@@ -36,7 +36,7 @@ This is needed for the raspberry pi. If you opt for the Pi Zero, a slim charger 
 At least 4gb. Better if you opt for a high speed card and more capacity.
 It is recommended to use a high class (class 10) and a high quality card.
 
-### Micro SD Reader/Writer
+### Micro SD Reader/Writer (for PC/Mac)
 
 This is required so you can create an omnipy image for the raspberry pi.
 
