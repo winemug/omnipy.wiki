@@ -7,6 +7,8 @@ A typical omnipy setup is a comprised of the following components:
 * RileyLink
 * Omnipod
 
+Note: Omnipy is programmed using Python and raspberry pi specific bluetooth interfaces. This is the reason why a raspberry pi is required. A more generic implementation of omnipy is [in development](https://github.com/winemug/omnicore) and will be installed on the same android device as Android APS, making the raspberry pi redundant.
+
 These components build up a chain (in the given order above) and enable an artifical pancreas system to be used with the Omnipod.
 
 # Roles & Responsibilities 
@@ -21,7 +23,7 @@ Communication between Android APS and omnipy is usually achieved by creating a B
 
 Omnipy is responsible for maintaining the pod, just like the PDM: Keeping track of pod state, sending commands to it based on input from Android APS (or commandline on the raspberry pi) and interpreting pod's responses to commands.
 
-It is also responsible for encoding these commands into low level radio packets for RileyLink to send, and decode packets received by RileyLink. Omnipy communicates with RileyLink using Bluetooth Lower Energy (BLE).
+It is also responsible for encoding these commands into low level radio packets for RileyLink to send, and decode packets received by RileyLink. Omnipy communicates with RileyLink using Bluetooth Low Energy (BLE).
 
 ## RileyLink
 
