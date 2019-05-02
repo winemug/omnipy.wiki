@@ -100,7 +100,7 @@ _System running - note this is the version before I added the charging module_
 
 17. Install the software associated with the LipoShim - at the SSH command line enter
 
-```curl https://get.pimoroni.com/zerolipo | bash```
+```curl https://raw.githubusercontent.com/dexdan/clean-shutdown/master/zerolipo_omnipy | bash```
 
 This will install code to safely shut down the pi if the battery is running out. This is important - without it, sudden loss of power to the pi could trash the sd card. More details of the code, if needed, are at https://github.com/pimoroni/clean-shutdown/blob/master/README.md.
 
