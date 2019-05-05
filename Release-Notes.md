@@ -13,9 +13,8 @@ _Fixes:_
 * Fixed message "pod with lot 0 and serial 0 removed" while activating a new pod.
 
 _Known Issues_
-* Activated pods will not have reservoir based alerts and pod expiry nearing alerts.
-* Depending on the pod version (yet unknown) you may receive hourly "pod expired" alerts after 72h, until the 80th hour.
 * Pods are silent during all operations.
+* Depending on the pod version (yet unknown) you may receive hourly "pod expired" alerts after 72h, until the 80th hour.
 
 ### **omnipy v1.4**
 April 29th, 2019
