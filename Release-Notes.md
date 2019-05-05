@@ -1,3 +1,22 @@
+### **omnipy v1.4.1**
+May 5th, 2019
+
+_New features & improvements:_
+* Improvement of handling communication failures due to reception problems
+* French translation! Courtesy of [Yann](https://github.com/kywalh)
+* A new raspberry pi service which ensures wireless connections are kept alive
+* Wireless hot-spot feature for the raspberry pi! Courtesy of [Jeff](https://github.com/scudrunner), that activates and deactivates automatically
+* Raspberry pi battery rig monitoring! Courtesy of [Dan](https://github.com/dexdan)
+
+_Fixes:_
+* A workaround which wasn't working in case of communication failures
+* Fixed message "pod with lot 0 and serial 0 removed" while activating a new pod.
+
+_Known Issues_
+* Activated pods will not have reservoir based alerts and pod expiry nearing alerts.
+* Depending on the pod version (yet unknown) you may receive hourly "pod expired" alerts after 72h, until the 80th hour.
+* Pods are silent during all operations.
+
 ### **omnipy v1.4**
 April 29th, 2019
 
