@@ -6,7 +6,7 @@ _New features & improvements:_
 * French translation! Courtesy of [Yann](https://github.com/kywalh)
 * A new raspberry pi service which ensures wireless connections are kept alive
 * Wireless hot-spot feature for the raspberry pi! Courtesy of [Jeff](https://github.com/scudrunner), that activates and deactivates automatically
-* Raspberry pi battery rig monitoring! Courtesy of [Dan](https://github.com/dexdan) [Rig examples]((https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup) are on the wiki. 
+* Raspberry pi battery rig monitoring! Courtesy of [Dan](https://github.com/dexdan) [Rig examples](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup) are on the wiki. 
 
 _Fixes:_
 * A workaround which wasn't working in case of communication failures
