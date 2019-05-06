@@ -4,7 +4,7 @@
 2. [Requirements](https://github.com/winemug/omnipy/wiki/Requirements)
 3. Hardware setup:
 
-     3.1. [Standard hardware setup](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup)
+     3.1. [Standard hardware setup](https://github.com/winemug/omnipy/wiki/Standard-hardware-setup)
 
      3.2. (optional) [DIY rig setup](https://github.com/winemug/omnipy/wiki/Alternative-hardware-setup)
 
