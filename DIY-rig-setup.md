@@ -27,12 +27,15 @@ It also enables the rig battery life to be read on Nightscout and on the Wear wa
 
 4. (Optional battery measurement) The battery measurement circuitry uses a resistor bridge, and an analogue-digital converter IC. This diagram shows how the parts fit together:
 
-[[https://github.com/dexdan/pivoltage/blob/master/batt_check3.PNG?raw=true]]
+<img src="https://github.com/dexdan/pivoltage/blob/master/batt_check3.PNG?raw=true" />
+
 (If  you want to zoom in, a [powerpoint version](https://github.com/dexdan/pivoltage/blob/master/batt_check_3.pptx?raw=true) is available.
 
 To get this setup, you need to start by applying 3cm of heatshrink tubing to the 180k resistor (failing that, covering in tape), and then soldering one end of it to the BAT+ pin in the LipoShim.
 
-_PHOTOS - resistor, resistor in liposhim _
+<img src="https://github.com/dexdan/pivoltage/blob/master/resistor.jpg?raw=true" width=400 />
+
+<img src="https://github.com/dexdan/pivoltage/blob/master/liposhim_res.jpg?raw=true" width=400 />
 
 5. Now snip down your header pins to give 6 x 2 pins. Solder these to the LipoShim with the plastic bit underneath (ie on the opposite side to the components).
 
@@ -40,12 +43,19 @@ _PHOTOS - resistor, resistor in liposhim _
 
 7. Insert the header pins into the pi. These need to go right up to the end so the hole in the LipoShim lines up with the hole in the pi. You"re basically mounting the LipoShim on top of the processor and sd card holder. Solder header pins to pi. I found that the pins were actually a bit long - trim then down with snips after soldering if possible to save height.
 
-8. (Optional battery measurement) Referring to the diagram at step 4, now prepare you MCP3002 IC. This is a bit fiddly. Referring to the diagram and photos below, you need to bend pins 1, 4, 5, 6, and 7 down and then in an L shape, so that they will fit direct into the Raspberry Pi GPIO bus. Pins 8 and 2 should be bent outwards and pin 3 should be cut off. Then solder in the MCP3002 to the Raspberry Pi. There are 2 legs to be soldered in on one side, and 3 on the other, as per the diagram. These need to be soldered from beneath the IC. Check the joints for continuity with a meter.
+8. (Optional battery measurement) Referring to the diagram at step 4, now prepare you MCP3002 IC. This is a bit fiddly. Referring to the diagram and photos below, you need to bend pins 1, 4, 5, 6, and 7 down and then in an L shape, so that they will fit direct into the Raspberry Pi GPIO bus - I did this with small pliers. Pins 8 and 2 should be bent outwards and pin 3 should be cut off. 
+
+<img src="https://github.com/dexdan/pivoltage/blob/master/adc_pins_bent.jpg?raw=true" width=400 />
+
+_Showing underside of MCP3002 with pins bent_
+
+Then solder in the MCP3002 to the Raspberry Pi. There are 2 legs to be soldered in on one side, and 3 on the other, as per the diagram. These need to be soldered from beneath the IC. Check the joints for continuity with a meter.
 
 9. (Optional battery measurement) Referring to the diagram at step 4, fit the 100k resistor into pin 30 of the Pi, then join it to the 180k resistor coming from the Liposhim, and join the centre of the resistor bridge to the IC pin 2. Also use a short length of wire to connect pin 17 of the Pi to IC pin 8 (VDD).
 
-_PHOTOS - underside mcpfitted_
-__Showing MCP3002 underside with pins bent to shape__
+<img src="https://github.com/dexdan/pivoltage/blob/master/liposhim_res_in_rig.jpg?raw=true" width=400 />
+
+<img src="https://github.com/dexdan/pivoltage/blob/master/adc_mounted.jpg?raw=true" width=400 />
 
 10. Now take your RileyLink. Either remove the battery socket with snips or (probably better - given height less critical for the RileyLink) just cut the battery wires off from the battery supplied with the RileyLink) and leave the plug in with a couple of cm of wire. NOTE: LIPOS ARE DANGEROUS AND CAN CATCH FIRE. This can happen if they get shorted. So make sure that you put insulating tape on both wires of the lipo that was supplied with the RL. You won't be needing that battery any more.
 
@@ -53,17 +63,11 @@ __Showing MCP3002 underside with pins bent to shape__
 
 12. Use insulating tape bottom & top to join the Pi and the RileyLink tight together, side by side. You are aiming for a layout where the antenna of the RileyLink overhangs the lipo. The more overhang, the better range you will get from your rig.
 
-__TO BE UPDATED_
-[[https://github.com/winemug/omnipy/blob/master/img/20190303_223201-1134x2016.jpg]]
-_LipoShim mounted on pi, wires attached, boards taped together_
+<img src="https://github.com/dexdan/pivoltage/blob/master/rig_connections2.jpg?raw=true" width=400 />
 
 13. Solder wires to the BAT + and - connections on the [TP4056] charging module.
 
 14. Use sticky pads to fix the boards onto the battery. (**Important:** ensure you use enough sticky pads to give some spacing between the header pins and the lipo - you need to avoid the pins poking into the lipo, as piercing the lipo could cause a fire). Work out how you are going to mount the [TP4056] charging module so there is resistance when you push the charging plug in. In events I ended up wiring this (for mechanical strength) onto a piece of bridging plastic which is butted up against the boards.
-
-__TO_AMEND___
-[[https://github.com/winemug/omnipy/blob/master/img/20190303_225254-1134x2016.jpg]]
-_Boards attached to battery - note this was the earlier iteration without the charging module_
 
 15. Solder together the negative power wires from the LipoShim, the RileyLink, the charging module and the negative power lead from the battery. Cover in insulating tape.
 
@@ -71,26 +75,13 @@ _Boards attached to battery - note this was the earlier iteration without the ch
 
 17. Use a short piece of wire to connect pins EN to GND on the liposhim. This powers off the pi. While doing this, insert your SD card and remove the wire. Your Pi will start to boot. You should see various LEDs - the blue power LED on the LipoShim, the green activity LED on the pi which should boot up, and possibly the green radio LED on the RileyLink. (Note that the little switch on the RileyLink  needs to be turned on, ie pushed toward the USB connector).
 
-----TO AMEND----
-[[https://github.com/winemug/omnipy/blob/master/img/20190303_225749-2016x1134.jpg]]
-_System running - note this is the version before I added the charging module_
-
 18. Test things are working - ie that you can SSH to the pi, and that the RileyLink can control pods via AndroidAPS.
 
 19. Drop the setup into a [business card] box. It should be quite a tight fit. 
 
---TO AMEND--
-[[https://github.com/winemug/omnipy/blob/master/img/20190303_230650-2016x1134.jpg]]
-_Starting to fit the box - this was the iteration pre-charging module_
+<img src="https://github.com/dexdan/pivoltage/blob/master/rig_boxed.jpg?raw=true" width=400 />
 
 20. With a craft knife, lightly mark out the location of the USB charging socket on the charging module onto the case. Remove all the circuitry then cut out a hole for the charging. Reinsert the setup  and make an assessment of the height. Then use a craft knife to trim the box to height. Repeat the process (hole for charging & trim for height) with the lid. Mine ended up about 20mm thick, giving a pocketable overall size of 100x65x20mm.
-
---to amend--
-[[https://github.com/winemug/omnipy/blob/master/img/20190304_000617-2016x1134.jpg]]
-_Finished product - version pre charging module_
-
-[[https://github.com/winemug/omnipy/blob/master/img/20190304_002121-1134x2016.jpg]]
-_To scale next to pod_
 
 21. I cut some random other bits of plastic to size to fill gaps / stop things rattling around (also mounted the charging module onto one of these), then fitted them in place with sticky tabs.
 
@@ -123,13 +114,16 @@ This will install the GPIO libraries necessary to use the voltage measurement. I
 28. (Optional battery measurement) In AndroidAPS, under preferences / overview / advanced settings, you can change the (rig) battery level at which you want the 'BAT' text on the home screen to turn amber or red. If you want to see the battery percentage on the batch, you need to do two things. First, in the Wear settings (on the watch), select 'show rig battery'. 
 
 Second, the AndroidAPS-omnipy code needs amending. In Android Studio, search for WatchUpdaterService.java. Change line 734 - FROM
+
 ```String rigBattery = NSDeviceStatus.getInstance().getUploaderStatus().trim();```
-- TO -
+
+TO -
+
 ```String rigBattery = Integer.toString(ConfigBuilderPlugin.getPlugin().getActivePump().getBatteryLevel()) + "%";```
 
-Then rebuild you APK and reinstall on your phone. This then will show rig battery on your watch
+Then rebuild you APK and reinstall on your phone. This then will show rig battery on your watch. (The first % in the white band is phone battery; the second percentage rig battery).
 
----PHOTO---
+<img src="https://github.com/dexdan/pivoltage/blob/master/watch_batt.jpg?raw=true" width=400 />
 
 29. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save 400-600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
 
