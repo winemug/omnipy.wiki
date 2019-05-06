@@ -1,3 +1,13 @@
+### **omnipy v1.4.2**
+May 6th, 2019
+
+_Fixes:_
+* Fixed a bug introduced in v1.4.1, which may cause a fault error 49 under bad radio reception
+* Changed battery level display rounding from 5% to 1% accuracy
+
+_Known Issues_
+* Pods are silent during (almost) all operations
+
 ### **omnipy v1.4.1**
 May 5th, 2019
 
