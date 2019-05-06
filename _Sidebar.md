@@ -4,9 +4,11 @@
 2. [Requirements](https://github.com/winemug/omnipy/wiki/Requirements)
 3. Hardware setup:
 
-     3.1. [Rig setup](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup)
+     3.1. [Standard hardware setup](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup)
 
-     3.2. (optional) [Increase RF range of RileyLink](https://github.com/winemug/omnipy/wiki/Increasing-Radio-Range)
+     3.2. (optional) [DIY rig setup](https://github.com/winemug/omnipy/wiki/Alternative-hardware-setup)
+
+     3.3. (optional) [Increase RF range of RileyLink](https://github.com/winemug/omnipy/wiki/Increasing-Radio-Range)
      
 
 4. [Software setup](https://github.com/winemug/omnipy/wiki/Setup-and-Configuration) 
