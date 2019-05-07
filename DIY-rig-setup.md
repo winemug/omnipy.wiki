@@ -111,7 +111,7 @@ This will install code to safely shut down the pi if the battery is running out.
 
 This will install the GPIO libraries necessary to use the voltage measurement. If your version of Omnipy is prior to 1.4.2 (6 May 2019) you will need to upgrade it to include battery measurement.
 
-28. (Optional battery measurement) In AndroidAPS, under preferences / overview / advanced settings, you can change the (rig) battery level at which you want the 'BAT' text on the home screen to turn amber or red. If you want to see the battery percentage on the batch, you need to do two things. First, in the Wear settings (on the watch), select 'show rig battery'. 
+28. (Optional battery measurement) In AndroidAPS, under preferences / overview / advanced settings, you can change the (rig) battery level at which you want the 'BAT' text on the home screen to turn amber or red. If you want to see the battery percentage on the watch, you need to do two things. First, in the Wear settings (on the watch), select 'show rig battery'. 
 
 Second, the AndroidAPS-omnipy code needs amending. In Android Studio, search for WatchUpdaterService.java. Change line 734 - FROM
 
@@ -124,6 +124,8 @@ TO -
 Then rebuild you APK and reinstall on your phone. This then will show rig battery on your watch. (The first % in the white band is phone battery; the second percentage rig battery).
 
 <img src="https://github.com/dexdan/pivoltage/blob/master/watch_batt.jpg?raw=true" width=400 />
+
+The battery level is also available in Nightscout if you hover the 'pump' pill.
 
 29. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save 400-600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
 
