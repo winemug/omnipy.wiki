@@ -1,6 +1,6 @@
 A typical setup is to use a power bank (5000mah is plenty for a day) kept in a case together with pi, RileyLink and perhaps the phone. Please see the ['standard hardware setup'](https://github.com/winemug/omnipy/wiki/Standard-hardware-setup) page for a description.
 
-An alternative, which requires basic electronics / soldering skills, but which is _not_ necessary to use omnipy is described here. This gives a more compact pocketable setup. 
+An alternative, which requires basic electronics / soldering skills, but which is _not_ a requirement to use omnipy is described here. This gives a more compact pocketable setup. 
 
 It also enables the rig battery life to be read on Nightscout and on the Wear watch. The battery measurement circuitry requires a few more components and a bit more work to fit. The instructions which follow include battery measurement but this is optional. If you don't want to include battery measurement, ignore the 'optional battery measurement' steps.
 
@@ -29,7 +29,7 @@ It also enables the rig battery life to be read on Nightscout and on the Wear wa
 
 <img src="https://github.com/dexdan/pivoltage/blob/master/batt_check3.PNG?raw=true" />
 
-(If  you want to zoom in, a [powerpoint version](https://github.com/dexdan/pivoltage/blob/master/batt_check_3.pptx?raw=true) is available.
+(If  you want to zoom in, a [powerpoint version](https://github.com/dexdan/pivoltage/blob/master/batt_check_3.pptx?raw=true) is available).
 
 To get this setup, you need to start by applying 3cm of heatshrink tubing to the 180k resistor (failing that, covering in tape), and then soldering one end of it to the BAT+ pin in the LipoShim.
 
@@ -59,7 +59,7 @@ Then solder in the MCP3002 to the Raspberry Pi. There are 2 legs to be soldered 
 
 10. Now take your RileyLink. Either remove the battery socket with snips or (probably better - given height less critical for the RileyLink) just cut the battery wires off from the battery supplied with the RileyLink) and leave the plug in with a couple of cm of wire. NOTE: LIPOS ARE DANGEROUS AND CAN CATCH FIRE. This can happen if they get shorted. So make sure that you put insulating tape on both wires of the lipo that was supplied with the RL. You won't be needing that battery any more.
 
-11. Solder wires on to the plug to extend the power wires to the RileyLink. Cover joins with heatshrink tubing or insulating tape. (Note: the wires need to be reasonably thick - probably thicker than the ones in these photos. Otherwise there is a risk that at peak times the power supply to the RL may be insufficient which may mean it fails to communicate).
+11. Solder wires on to the plug to extend the power wires to the RileyLink. Cover joins with heatshrink tubing or insulating tape. (Note: the wires need to be reasonably thick as otherwise there is a risk that at peak times the power supply to the RL may be insufficient which may mean it fails to communicate).
 
 12. Use insulating tape bottom & top to join the Pi and the RileyLink tight together, side by side. You are aiming for a layout where the antenna of the RileyLink overhangs the lipo. The more overhang, the better range you will get from your rig.
 
@@ -89,7 +89,7 @@ Then solder in the MCP3002 to the Raspberry Pi. There are 2 legs to be soldered 
 
 23. If needed, make yourself a label for the back with contact details and perhaps a logo to indicate this is a medical device - eg https://goo.gl/images/rVvM4q
 
-24. The hardware aspect is done! You charge via the micro usb charge socket into the charging module - red LED on module when charging; it should go green when charged. That charges the battery which is shared between RileyLink and pi. I've found that 4200mah battery happily lasts a day (not fully tested but think this should do around 30 hours on a full charge).
+24. The hardware aspect is done! You charge via the micro usb charge socket into the charging module - red LED on module when charging. That charges the battery which is shared between RileyLink and pi. I've found that 4200mah battery happily lasts a day (this should do around 30 hours on a full charge).
 
 25. Note: In this setup, if you need to turn off the pi (eg if you want to remove the sd card) type at the SSH shell:
 
@@ -109,7 +109,7 @@ This will install code to safely shut down the pi if the battery is running out.
 
 ```sudo apt-get install python3-rpi.gpio```
 
-This will install the GPIO libraries necessary to use the voltage measurement. If your version of Omnipy is prior to 1.4.2 (6 May 2019) you will need to upgrade it to include battery measurement.
+This will install the GPIO libraries necessary to use the voltage measurement. If your version of Omnipy is prior to 1.4.2 (6 May 2019) you will also need to upgrade it to include battery measurement.
 
 28. (Optional battery measurement) In AndroidAPS, under preferences / overview / advanced settings, you can change the (rig) battery level at which you want the 'BAT' text on the home screen to turn amber or red. If you want to see the battery percentage on the watch, you need to do two things. First, in the Wear settings (on the watch), select 'show rig battery'. 
 
