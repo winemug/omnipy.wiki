@@ -6,6 +6,8 @@ _Fixes:_
 * Changed battery level display rounding from 5% to 1% accuracy
 
 _Known Issues_
+* Pod activation (1st step) may fail under circumstances with an "unknown error" message. Don't throw the pod away, to work around this problem, click on "Update Status" after the error message until it reports success and try the 1st step again.
+* Raspberry Pi is running warmer than usual due to a bug introduced in v1.4.1
 * Pods are silent during (almost) all operations
 
 ### **omnipy v1.4.1**
