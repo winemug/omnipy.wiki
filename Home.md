@@ -18,7 +18,7 @@ With the release of Omnipy v1.4 setup is significantly easier and involves follo
 
 For the technically inclined, more options are available.
 
-Hardware-wise, a popular setup is a USB battery pack, RaspberryPi (Zero W) and RileyLink (433Mhz) in a pouch, typically charged overnight. Some have built more compact pocket-able rigs with a Lipo battery, RaspberryPi and RileyLink in a single case. See [this page](https://github.com/winemug/omnipy/wiki/Hardware-&-power-setup) in the wiki for some examples.
+Hardware-wise, a popular setup is a USB battery pack, RaspberryPi (Zero W) and RileyLink (433Mhz) in a pouch, typically charged overnight. Some have built more compact pocket-able rigs with a Lipo battery, RaspberryPi and RileyLink in a single case. See [this page](https://github.com/winemug/omnipy/wiki/DIY-rig-setup) in the wiki for some examples.
 
 There is an active community on Slack who can assist with setup and use. You can also find out more about the latest on development - or just chat with the developers. 
 
