@@ -1,3 +1,12 @@
+### **omnipy v1.4.3**
+May 12th, 2019
+_Fixes:_
+* Removed the hotspot and wi-fi connection related scripts introduced in v1.4.2 which caused several connection problems on the Raspberry Pi.
+* Fixed a bug where connection recovery was not working as intended.
+* Fixed an issue with activation that prevented pods from activating if it didn't succeed on the first try.
+* Fixed android aps dialog windows disappearing when the user inadvertently clicks outside the window
+* Fixed a bug when activating without an active profile crashed AndroidAPS.
+
 ### **omnipy v1.4.2**
 May 6th, 2019
 
