@@ -34,3 +34,5 @@
 8. [Release Notes](https://github.com/winemug/omnipy/wiki/Release-Notes)
 
 9. [Support](https://github.com/winemug/omnipy/wiki/Support) 
+
+10. [Tips & Tricks](https://github.com/winemug/omnipy/wiki/Tips-and-Tricks)
