@@ -4,6 +4,9 @@
 * Ensure your android operating system is not optimizing battery usage of AndroidAPS.
 * Ensure the AndroidAPS app does not have any background data restrictions - this will otherwise interfere with omnipy.
 
+## xDrip+
+* If you are using xDrip, make sure it does not have access to turn bluetooth on and off. If you cannot do that, disable all settings related to 'bluetooth workarounds' which suggest turning bluetooth off and back on. This may result in losing bluetooth tethering until you manually re-enable it.
+
 ## Omnipy
 * Use the latest [software & image](https://github.com/winemug/omnipy/releases/latest), always.
 * Make sure your Raspberry Pi and RileyLink are not farther away from each other. Try to keep them as close as possible. Some raspberry pi's apparently have BLE range issues and the RileyLink does not have the best BLE reception either.
