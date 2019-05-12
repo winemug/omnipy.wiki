@@ -7,6 +7,7 @@
 ## Omnipy
 * Use the latest [software & image](https://github.com/winemug/omnipy/releases/latest), always.
 * Make sure your Raspberry Pi and RileyLink are not farther away from each other. Try to keep them as close as possible. Some raspberry pi's apparently have BLE range issues and the RileyLink does not have the best BLE reception either.
+* Make sure your Raspberry Pi is powered properly. Use good micro-usb c cables that are rated at 5V 1A (AWG 24 or better) least. Don't use cables longer than 15cm if possible.
 * Don't configure a WiFi access point on your raspberry pi if you don't use it. This puts less strain on the Broadcom chip which handles all bluetooth and wifi connections.
 * If you always connect via wifi and don't use bluetooth tethering, disable the tethering service:
 ```sudo systemctl disable omnipy-pan.service```
@@ -16,4 +17,3 @@
 * Make sure your RileyLink's 433 MHz antenna is performing. One way to measure that is to look into the packet logs and omnipy.log to check if there is a significant number of repeats during message exchange.
 * If you suspect that the communication between the Pod and RileyLink is not optimal, have a look at the wire antenna option. I cannot overstate the amazing range of the simple wire antenna.
 * If you cannot afford to build the custom antenna, don't let the RL sit far away from the Pod. If you're frequently going away from the RL, put it on a high place. 
-
