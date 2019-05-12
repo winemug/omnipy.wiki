@@ -1,5 +1,6 @@
 ### **omnipy v1.4.3**
 May 12th, 2019
+
 _Fixes:_
 * Removed the hotspot and wi-fi connection related scripts introduced in v1.4.2 which caused several connection problems on the Raspberry Pi.
 * Fixed a bug where connection recovery was not working as intended.
