@@ -6,7 +6,7 @@ _Fixes:_
 * Fixed a bug where connection recovery was not working as intended.
 * Fixed an issue with activation that prevented pods from activating if it didn't succeed on the first try.
 * Fixed android aps dialog windows disappearing when the user inadvertently clicks outside the window
-* Fixed a bug when activating without an active profile crashed AndroidAPS.
+* Fixed a bug when trying to activate a pod without an active user profile crashed AndroidAPS.
 
 ### **omnipy v1.4.2**
 May 6th, 2019
