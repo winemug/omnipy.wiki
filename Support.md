@@ -13,7 +13,7 @@ You can also contact me privately via [e-mail](mailto:barisk@gmail.com) or on [f
 
 In some cases it may be necessary to send or post log files (for example to the #omnipy-support slack channel). To do this, follow these steps:
 
-1. On a Windows machine, install [WinSCP](https://winscp.net/eng/download.php) or equivalent. (_Note about mac alternative_). 
+1. On a Windows machine, install [WinSCP](https://winscp.net/eng/download.php) or equivalent. On a mac, [FileZilla](https://filezilla-project.org/download.php?platform=osx) is recommended. 
 
 2. Use it to create a SFTP connection to your Raspberry Pi. The default login is pi, password omnipy.
 
