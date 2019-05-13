@@ -28,7 +28,7 @@ tar -cvzf omnipy_backup_YYYYMMDD.tar.gz omnipy
 ```
 cd ~
 mv omnipy omnipy_revert
-tar -xvzf omnipi_backup_YYYYMMDD.tar.gz
+tar -xvzf omnipy_backup_YYYYMMDD.tar.gz
 sudo reboot
 ```
 AND if you have a running pod, also copy the pod.json file from the latest running install to the ~/omnipy/data directory, or the existence of an old pod.json will likely cause a pod fail)
