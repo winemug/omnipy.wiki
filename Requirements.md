@@ -42,4 +42,4 @@ This is required so you can create an omnipy image for the raspberry pi.
 
 ### Android Phone
 
-The phone needs to be running Android Marshmallow (6.0) or above. You should also try to get a phone that supports bluetooth tethering if possible, as this is a fairly easy way to enable looping completely offline.
+The phone needs to be running Android Marshmallow (6.0) or above. You should make sure  that your phone supports bluetooth tethering- this is currently the default way to use the system, and works entirely offline.
