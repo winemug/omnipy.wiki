@@ -36,6 +36,8 @@ Here are some power banks, their price and their theoretical duration on the rig
 
 (Note that despite claiming passsthru, the Ravpower 26000mAh is not helpful as there is a brief blip when you plug it in to charge that causes the pi to reboot, so not recommended. The Shinngo Slim, linked above, maintains power OK when connecting charging, but usually reboots when you remove it from the charge - so not ideal).
 
-If you haven't got such a power bank then you need to safely shut down the pi from the command line before you charge the power bank by typing at the SSH shell:
+If you haven't got such a power bank then you need to safely shut down the pi using Android APS; click on the "SHUTDOWN" button on the OmniPy tab. Alternatively you can use ssh to shut the raspberry pi down:
 
 ```sudo shutdown now```
+
+The shutdown procedure takes typically one minute on the Raspberry Pi Zero. Wait for the green led of the raspberry pi to turn off completely. After that you can take the raspberry pi off the usb power to start charging your mobile powerbank.
