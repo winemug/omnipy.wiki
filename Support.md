@@ -13,8 +13,14 @@ You can also contact me privately via [e-mail](mailto:barisk@gmail.com) or on [f
 
 In some cases it may be necessary to send or post log files (for example to the #omnipy-support slack channel). To do this, follow these steps:
 
-1. On a Windows machine, install [WinSCP](https://winscp.net/eng/download.php) or equivalent. On a mac, [FileZilla](https://filezilla-project.org/download.php?platform=osx) is recommended. 
+1. On your Android device, install the AndFTP app from the Play Store. 
 
-2. Use it to create a SFTP connection to your Raspberry Pi. The default login is pi, password omnipy.
+2. Use it to create a SFTP connection to your Raspberry Pi. The default login is pi, password omnipy. The IP address to use (the bluetooth IP address of your Raspberry Pi) is given at the top of the omnipy tab of AndroidAPS and is likely to be similar to 192.168.44.x.
 
-3. Navigate to the /home/pi/omnipy/data directory, sort by latest date and copy the latest omnipy.log, packet.log, pod.json, and pod.db to your machine. Post these logs to the #omnipy-support slack channel. (Not all logs may necessarily be needed but it is sensible to post them all).
+3. Navigate to the /home/pi/omnipy/data directory, sort by latest date and copy the latest omnipy.log, packet.log, pod.json, and pod.db to your device. Post these logs to the #omnipy-support slack channel. (Not all logs may necessarily be needed but it is sensible to post them all).
+
+(Note: alternatively if you wish to use a computer, you can use [WinSCP](https://winscp.net/eng/download.php) on Windows or [FileZilla](https://filezilla-project.org/download.php?platform=osx) on a Mac. In order to do this you need to know the wifi address of the Raspberry Pi. You can get this either by running the Fing app (from the Play Store) on an android device on the same wifi network; _or_ if you can SSH to the Pi (via bluetooth and the Terminus app), running ```ifconfig wlan0 | grep 'inet ' | awk '{ print $2 }'``` which should give you the wifi address).
+
+. 
+
+
