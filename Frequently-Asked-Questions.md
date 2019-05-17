@@ -54,6 +54,12 @@ The fault codes are in the .json files created logged for each pod and recorded 
 
 Check out this [list of pod fault codes](https://github.com/winemug/omnipy/wiki/Pod-fault-codes).
 
-### What time zone are the fault logs in, and what sets the time..
+### What sets the time on the pod? How do time zones apply?
 
-Pi is originally configured to be UTC. The "pod time" is however set by Android APS which uses the timezone settings on your profile or on your android device.
+The effective timezone on the pod (insofar as it relates to basal profiles) depends on the profile type. If you're using a Nightscout profile, it takes the timezone that is defined in your Nightscout profile. If you use a local profile, it takes the timezone set on your Android device.
+
+The pod's internal date/time is adjusted with each AAPS profile change, which omnipy then will correspondingly update the profile on the pod. (There is no manual basal schedule change function in omnipy).
+
+If you have a Nightscout profile, the profile on the pod will not be updated unless you undertake a profile switch on AAPS, or if AAPS otherwise updates your profile.
+
+If you have a local profile, and the time on your android device changes, this will be picked up automatically by AAPS and then Omnipy which will update the profile on your pod. 
