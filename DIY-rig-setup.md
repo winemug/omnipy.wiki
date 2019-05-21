@@ -121,13 +121,23 @@ TO -
 
 ```String rigBattery = Integer.toString(ConfigBuilderPlugin.getPlugin().getActivePump().getBatteryLevel()) + "%";```
 
-Then rebuild you APK and reinstall on your phone. This then will show rig battery on your watch. (The first % in the white band is phone battery; the second percentage rig battery).
+Then rebuild your APK and reinstall on your phone. This then will show rig battery on your watch. (The first % in the white band is phone battery; the second percentage rig battery).
 
 <img src="https://github.com/dexdan/pivoltage/blob/master/watch_batt.jpg?raw=true" width=400 />
 
 The battery level is also available in Nightscout if you hover the 'pump' pill.
 
-29. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save 400-600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
+29. (Optional battery measurement) In AndroidAPS, if you want the battery level % to appear on the home screen next to the 'BAT' text instead/as well as the watch, then in Android Studio, search for OverviewFragment.java and change line 1423 - FROM
+
+```applyStatuslight(batteryView, "BAT", batteryLevel, batWarn, batUrgent, -1, false);```
+
+TO -
+
+```applyStatuslight(batteryView, "BAT " + Integer.toString((int)batteryLevel) + "%", batteryLevel, batWarn, batUrgent, -1, false);```
+
+And rebuild / reinstall the APK.
+
+30. If you are finding power doesn't last a day then try disabling the hdmi on the pi - this should save 400-600mah per day. See https://www.jeffgeerling.com/blogs/jeff-geerling/raspberry-pi-zero-conserve-energy.
 
 ## CPU temperature
 
