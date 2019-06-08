@@ -35,18 +35,18 @@ After the raspberry pi setup is complete (and you have waited 4 minutes), you ca
 
 **Omnipy setup is completed.**
 
-**How to figure out your bluetooth ip address only with your Android phone
+## How to figure out your bluetooth ip address only with your Android phone
 
 After you build your bluetooth connection with bluetooth tethering. It must be one connected tethered device in your tethering list. This is your rig.
 
-Now you need to install from play store Termius app. In Termius app select with tap Connect bar and under the list Utilities select Local Terminal then you will see black screen command line 
+Now you need to install from play store [Play Store](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client) **Termius app**. In Termius app select with tap Connect bar and under the list Utilities select Local Terminal then you will see black screen command line 
 ```herolte:/storage/emulated/0 $```
 
 now copy and past this command 
 
 ```for ip in $(seq 1 254); do ping -c 1 192.168.44.$ip>/dev/null; [ $? -eq 0 ] && echo "192.168.44.$ip UP" || : ; done``` 
 
-for paste tap any place in the black screen it will be paste popped up and then enter. Now you have to wait a bit first you will get your phone ip address ```192.168.44.1 UP``` after a wail you will see something like ```192.168.44.244 UP```that's your rig ip address.You can enter this ip address in AAPS Omnipy Connection `Set address manually`.
+for paste tap any place in the black screen it will be paste popped up and then enter. Now you have to wait a bit first you will get your phone ip address ```192.168.44.1 UP``` after a wail you will see something like ```192.168.44.244 UP```that's your rig ip address.You can enter this ip address in **AAPS Omnipy Connection** **`Set address manually`**.
 
 ***
 
