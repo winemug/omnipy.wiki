@@ -46,7 +46,7 @@ now copy and past this command
 
 ```for ip in $(seq 1 254); do ping -c 1 192.168.44.$ip>/dev/null; [ $? -eq 0 ] && echo "192.168.44.$ip UP" || : ; done``` 
 
-for past tap any place in the black screen it will be past popped up and then enter. Now you have to wait a bit first you will get your phone ip address ```192.168.44.1 UP``` after a wail you will see something like ```192.168.44.244 UP```that's your rig ip address.You can enter this ip address in AAPS Omnipy Connection `Set address manually`.
+for paste tap any place in the black screen it will be paste popped up and then enter. Now you have to wait a bit first you will get your phone ip address ```192.168.44.1 UP``` after a wail you will see something like ```192.168.44.244 UP```that's your rig ip address.You can enter this ip address in AAPS Omnipy Connection `Set address manually`.
 
 ***
 
