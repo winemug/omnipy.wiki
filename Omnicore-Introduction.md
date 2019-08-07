@@ -3,7 +3,7 @@
 
 Omnicore allows AndroidAPS to be used with the original Omnipod ('Eros' pods and not currently Omnipod Dash). The Omnicore app runs on an Android device, alongside a [special version](https://github.com/winemug/AndroidAPS) of AndroidAPS. The only hardware required is a RileyLink. (No Raspberry Pi is needed... Omnicore is not to be confused with [Omnipy](https://github.com/winemug/omnipy/wiki) which came first).
 
-Currently (since 6 July 2019) Omnicore is in alpha testing. Please note that it contains various bugs (including issues with reliably recording tempoary basal rate in aaps; plus connectivity issues) and as such is not currently recommended for uninformed users. Please join the [slack channel](https://join.slack.com/t/omnicore-pdm/shared_invite/enQtNTk2MzYxOTAwNDUyLWNkZTBlYjk0ZWU1YTA1ZjA4OGVlOWQ3YWZkNmNkNzk0YjdhMWM0NmQ3ZTRiM (omnicore channel) for updates. It is your decision to test it as you see fit, it is also your responsibility to ensure that it's working as you intended it to. 
+Currently (since 6 July 2019) Omnicore is in alpha testing. Please note that it contains various bugs (including issues with reliably recording tempoary basal rate in aaps; plus connectivity issues) and as such is not currently recommended for uninformed users. Please join the [slack channel](https://join.slack.com/t/omnicore-pdm/shared_invite/enQtNTk2MzYxOTAwNDUyLWNkZTBlYjk0ZWU1YTA1ZjA4OGVlOWQ3YWZkNmNkNzk0YjdhMWM0NmQ3ZTRiM) (omnicore channel) for updates. It is your decision to test it as you see fit, it is also your responsibility to ensure that it's working as you intended it to. 
 
 ## Will it work with my phone?
 
