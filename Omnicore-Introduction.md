@@ -27,7 +27,7 @@ d) Others????
 
 3. Setup AndroidAPS (similar procedure as for normal AndroidAPS - follow the steps at https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html but use the specific repo below). 
 
-a) Use https://github.com/winemug/AndroidAPS with omnicore_dev branch, 6??? July commit ( https://github.com/winemug/AndroidAPS/commit/ee26af08b17a8b6011c7ff81bfb948ed52eece36 ). Later ones not currently working.
+a) Use https://github.com/winemug/AndroidAPS with omnicore_dev branch, and this commit: b7e62807e34db19ceed35e52bfd73ed36eb71d61. Later ones not currently working.
 
 b) To fix the AAPS not showing Temp Basals correctly with Omnicore:  Edit the file:  app/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/OmnipodPdm.java in AndroidAPS (omnicore_dev branch) at lines 473, 484, 502, 521 (or somewhere close to it depending on the version of AAPS you're compiling) you'll see the line " .source(Source.PUMP);" Change that to ".source(Source.USER);"  (there should be 4 changes). Then build your APK & install on phone. Temp Basals should now reflect properly in the Home tab of AAPS and in the loop calculations.
 
