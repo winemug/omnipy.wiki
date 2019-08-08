@@ -23,6 +23,8 @@ Here is how to put RileyLink (433) in a Samsung S7 battery case. It allows for u
 
 4 d. I also used a silicone conformal coating to waterproof the RL - I was trying to get a silicone spray one but couldn't get it so used this one instead which you apply like nail varnish to both sides - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F171365019664 . I made sure to mask the switch & usb connector so not to gum them up.
 
+4 e. I put electrical tape on the back of the RL board to insulate it from the case charging circuit.
+
 5. Prepare case - get a small smd switch (like this:  https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F163792239569 ) and solder wires to it (middle/end poles). super glue it down to case where the usb opening is. make sure it is recessed sufficiently so the throw doesn't protrude/get caught but is also accessible with a pen. tape down wires to stop movement. 
 
 5 b. Create a protection around switch with sellotape, and make a 'back' to allow gluing of the usb aperture so it doesn't fill too much. Use epoxy to fill this - aim to create a solid window where usb aperture is, without gumming up the switch. Allow 24hrs to set.
