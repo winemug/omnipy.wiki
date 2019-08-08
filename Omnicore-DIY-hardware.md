@@ -1,6 +1,13 @@
-(Still needs photos & mark up adding).
+# Omnicore DIY hardware solutions
+## Introduction
 
-Here is how to put RileyLink (433) in a Samsung S7 battery case. It allows for use of aaps+omnicore with no hardware beyond the phone in its case. PLEASE NOTE this needs electronics / soldering skills so read thru and check you are happy with it before attempting.
+Omnicore does not need special hardware beyond RileyLink. But if you are interested in having less to carry, read on for more custom solutions...
+
+## RileyLink in Samsung S7 power case
+
+(Still needs photos adding).
+
+Here is how to put RileyLink (433) in a Samsung S7 battery case. It allows for use of aaps+omnicore with no hardware beyond the phone in its case. PLEASE NOTE this needs electronics / soldering skills so read thru and check you are confident to attempt it before starting.
 
 1. I used this case - https://rover.ebay.com/rover/0/e11011.m43.l3160/7?euid=5016bbf3eb8c4d04bd4ee64c3eef40f4&bu=43165446585&loc=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fi%2F332929203308&sojTags=bu=bu
 
@@ -10,25 +17,25 @@ Here is how to put RileyLink (433) in a Samsung S7 battery case. It allows for u
 
 4. Prepare RileyLink - snip away and desolder white JST battery connector, solder on wires in its place. 
 
-4b. Desolder antenna, replace it with 18cm piece of solid core wire (see below re tweaking the length). 
+4 b. Desolder antenna, replace it with 18cm piece of solid core wire (see below re tweaking the length). 
 
-4c. Remove black socket covers on programming pins. 
+4 c. Remove black socket covers on programming pins. 
 
-4d. I also used a silicone conformal coating to waterproof the RL - I was trying to get a silicone spray one but couldn't get it so used this one instead which you apply like nail varnish to both sides - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F171365019664 . I made sure to mask the switch & usb connector so not to gum them up.
+4 d. I also used a silicone conformal coating to waterproof the RL - I was trying to get a silicone spray one but couldn't get it so used this one instead which you apply like nail varnish to both sides - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F171365019664 . I made sure to mask the switch & usb connector so not to gum them up.
 
 5. Prepare case - get a small smd switch (like this:  https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F163792239569 ) and solder wires to it (middle/end poles). super glue it down to case where the usb opening is. make sure it is recessed sufficiently so the throw doesn't protrude/get caught but is also accessible with a pen. tape down wires to stop movement. 
 
-5b. Create a protection around switch with sellotape, and make a 'back' to allow gluing of the usb aperture so it doesn't fill too much. Use epoxy to fill this - aim to create a solid window where usb aperture is, without gumming up the switch. Allow 24hrs to set.
+5 b. Create a protection around switch with sellotape, and make a 'back' to allow gluing of the usb aperture so it doesn't fill too much. Use epoxy to fill this - aim to create a solid window where usb aperture is, without gumming up the switch. Allow 24hrs to set.
 
-5c. Place RL into case - RL USB power socket down and facing bottom of case. Use a dremmel with a small routing bit to cut away some case to allow this to fit. I needed to cut a little trough to allow space for RL USB. Make sure switch on RL board turned on.
+5 c. Place RL into case - RL USB power socket down and facing bottom of case. Use a dremmel with a small routing bit to cut away some case to allow this to fit. I needed to cut a little trough to allow space for RL USB. Make sure switch on RL board turned on.
 
-5d. Run wire antenna up the left side of case (side furthest form usb aperture), gently bent round top. I needed to use a dremmel to cut away some of the notches to allow it to fit. Tape down the antenna.
+5 d. Run wire antenna up the left side of case (side furthest form usb aperture), gently bent round top. I needed to use a dremmel to cut away some of the notches to allow it to fit. Tape down the antenna.
 
-5e. Solder one side of switch to +ve RL power. Cover with heat shrink tube or electrical tape.
+5 e. Solder one side of switch to +ve RL power. Cover with heat shrink tube or electrical tape.
 
 6. Get a replacement battery. You need a smaller battery (around 4200mah but the physical dimensions are the most important) to put in place of the 6500mah battery removed from the case. Smaller size important so (i) RL will fit in case top-to-bottom and (ii) there is clearance for areal left to right. The 6500mah removed is dimensions 846088 (ie 8.4mm thick, 60mm left-right, 88mm top-bottom). You're looking for something like 845080 or slightly smaller. I found this difficult to source but found a perfect battery size using the battery out of this iphone battery case, which is 4200mah - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F293048352985 (that case comes apart in similar way to S7 case... just get the battery out and chuck the rest!).
 
-6b. Secure battery down with double sided tape on the right hand side nearest the top (ie on usb aperture side).
+6 b. Secure battery down with double sided tape on the right hand side nearest the top (ie on usb aperture side).
 
 7. Check for fit with everything. Case charger circuit goes on top of RL. You may need to dremmel more case away to get RL to seat far down enough.
 
@@ -38,7 +45,14 @@ Here is how to put RileyLink (433) in a Samsung S7 battery case. It allows for u
 
 10. Shut case. Clip together, replace metal plate, replace screws, replace faux velvet. I managed to damage the clips at the bottom which meant I needed to superglue shut to stop it gaping but shouldn't be necessary if you were careful!
 
-11. The end result... is being able to just carry your normal phone (albeit with a power case, albeit I always had one anyway), and nothing else to manage your diabetes except a pack of sweets... this is a big deal for me! It all works surprisingly well with omnipod and aaps+omnicore. When you need to charge your phone press the button on the case - this should give 1-2 charges (but don't exhaust the case battery entirely or the RL won't get power).
+11. The end result... is being able to just carry your normal phone (albeit with a power case, albeit I always had one anyway), and nothing else to manage your diabetes except a pack of sweets... this is a big deal for me! It all works surprisingly well with omnipod and aaps+omnicore. You can see the RL green LED through the epoxy which is a useful reaasurance. When you need to charge your phone press the button on the case - this should give 1-2 charges (but don't exhaust the case battery entirely or the RL won't get power).
 
 In summary this is RL in a phone battery case, sharing the battery with phone backup battery; a wire antenna - up the side of the case (with about 12mm clearance from side of battery) and around the top; an accessible switch for RL.
 
+## RileyLink attached to back of phone using 3d printed case
+
+(details to be added)
+
+## Waterproof swim-compliant RileyLink with wireless charging 
+
+(@Edward to documemt)
