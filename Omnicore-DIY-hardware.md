@@ -80,11 +80,19 @@ Next you need to remove the plastic insulation. The easiest method I found was t
 
 Measure 3cm from the end of the wire and put a mark with a pen, wrap the rest of the wire tightly around the thread of a 5x90 screw. Make sure that you start at the pointy end of the screw because 2/3 of the way through, you need to unscrew it a bit to give yourself more thread to wrap round.
 ![](http://oakeley.com/wiki/wrap1.JPG)
-![](http://oakeley.com/wiki/wrap2.JPG)
+![](http://oakeley.com/wiki/bend1.JPG)
 
 Next bend the straight bit of the wire as shown in the picture below:
-![](http://oakeley.com/wiki/bend1.JPG)
 ![](http://oakeley.com/wiki/bend2.JPG)
+
+Remove the aerial from the RL either by melting the solder (best) or using nail clippers (if it is stuck and really won't budge).
+![](http://oakeley.com/wiki/noaerial.JPG)
+
+Then solder the new aerial onto the same spot (put a small bit of flux on the copper wire to ensure it sticks before you apply the solder)
+![](http://oakeley.com/wiki/aerial.JPG)
+
+Does it work? Yes!
+![](http://oakeley.com/wiki/pair.JPG)
 
 
 
