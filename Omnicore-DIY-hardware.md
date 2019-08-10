@@ -67,3 +67,6 @@ Full wavelength: 69.27 cm
 Half wavelength: 34.63 cm
 Quarter wavelen: 17.32 cm
 The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
+You will need the following things:
+![Bought at https://www.obi.ch/](http://oakeley.com/wiki/Stuff.JPG)
+
