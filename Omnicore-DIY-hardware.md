@@ -72,7 +72,7 @@ Half wavelength: 34.63 cm
 Quarter wavelen: 17.32 cm
 
 The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
-You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some string; 4) a ruler; 5) wire cutters; 6) a bread knife: 7) some tape; 8) some epoxy resin; 9) a Qi-mobile phone wireless charger; 10) some acetone; 11) a 3D printed case (see below)
+You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some string; 4) a ruler; 5) wire cutters; 6) a potato peeler: 7) some tape; 8) some epoxy resin; 9) a Qi-mobile phone wireless charger; 10) some acetone; 11) a 3D printed case (see below)
 
 Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some string and measure that to 34.63 cm in length. Tape it every few cm to the wire. Add 1 mm to the end (you will have lost this much in tension errors) and cut.
 ![Bought at https://www.obi.ch/](http://oakeley.com/wiki/string.JPG)
