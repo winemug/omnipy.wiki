@@ -55,7 +55,7 @@ In summary this is RL in a phone battery case, sharing the battery with phone ba
 
 (details to be added)
 
-# Waterproof swim-compliant RileyLink with wireless charging (in three steps)
+# Waterproof swim-compliant RileyLink with wireless charging (in three steps, by Edward)
 
 Some things to keep in mind... 3D parts are not waterproof. You can think of them as a sieve and under water the pressure is very high even at relatively low depths. This is sufficient to force water into most 3D designs. First off, you can paint the surface with acetone (nail varnish remover) and this will melt it just a tiny bit but enough to seal the plastic. 
 
