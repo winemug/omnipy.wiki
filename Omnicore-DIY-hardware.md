@@ -61,12 +61,16 @@ Some things to keep in mind... 3D parts are not waterproof. You can think of the
 
 Bluetooth uses 2.4GHz which for most CGM/phone combos gives a maximum range of about 5cm in fresh water and about 1cm in salt water. I use the Unihertz Atom (https://www.unihertz.com/atom) because it is waterproof and has an arm strap so you can strap the phone directly on top of the CGM (so long as you wear it on your arm). I tested this with a G6 and a Miaomiao/Libre with no problems in either a fresh water lake in Finland or the Atlantic ocean.
 
-The omnipod uses 433MHz so the range "should" be 5.5x better than Bluetooth at the same number of decibels. Unfortunately the RL antenna is not very good and struggles to keep contact even in air sometimes. Radio theory tells us a few things to help: thicker aerial wires have less resistance which means more broadcast power; longer aerials work better than shorter ones; 
+The omnipod uses 433MHz so the range "should" be 5.5x better than Bluetooth at the same number of decibels. Unfortunately the RL antenna is not very good and struggles to keep contact even in air sometimes. Radio theory tells us a few things to help: thicker aerial wires have less resistance which means more broadcast power; longer aerials work better than shorter ones.
+
 The length of the aerial is very important - for 433 MHz you need:
 Full wavelength: 69.27 cm
 Half wavelength: 34.63 cm
 Quarter wavelen: 17.32 cm
+
 The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
-You will need the following things:
+You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some cotton thread; 4) a ruler; 5) wire cutters; 6) a bread knife and 7) some epoxy resin; 8) a Qi-mobile phone wireless charger
 ![Bought at https://www.obi.ch/](http://oakeley.com/wiki/Stuff.JPG)
 
+Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some cotton and measure that to 34.63 cm in length. Tape it every few cm to the wire. Add 1 mm to the end (you will have lost this much in tension errors) and cut.
+It is really hard to measure
