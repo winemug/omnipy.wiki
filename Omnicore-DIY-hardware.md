@@ -75,6 +75,17 @@ You will need the following things: 1) Some 1.5mm2 single core mains electrical 
 Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some cotton and measure that to 34.63 cm in length. Tape it every few cm to the wire. Add 1 mm to the end (you will have lost this much in tension errors) and cut.
 
 Next you need to remove the plastic insulation. The easiest method I found was to use a standard home potato peeler (for example: https://produkte.migros.ch/brabantia-profile-kartoffelschaeler-y-form-silber-b-55-cm-x) and cut the plastic insulation off by just slicing parallel to the wire away from your body like peeling potatoes (the plastic does not burn or melt because mains wire is fire resistant and it is too long to pull off easily).
+![strip away plastic](http://oakeley.com/wiki/wirestrip.JPG)
+![](http://oakeley.com/wiki/wirestrip2.JPG)
 
-Measure 3cm from the end of the wire and put a mark with a pen, wrap the rest of the wire tightly around the thread of a 5x90 screw
+Measure 3cm from the end of the wire and put a mark with a pen, wrap the rest of the wire tightly around the thread of a 5x90 screw. Make sure that you start at the pointy end of the screw because 2/3 of the way through, you need to unscrew it a bit to give yourself more thread to wrap round.
+![](http://oakeley.com/wiki/wrap1.JPG)
+![](http://oakeley.com/wiki/wrap2.JPG)
+
+Next bend the straight bit of the wire as shown in the picture below:
+![](http://oakeley.com/wiki/bend1.JPG)
+![](http://oakeley.com/wiki/bend2.JPG)
+
+
+
 
