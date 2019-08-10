@@ -55,11 +55,11 @@ In summary this is RL in a phone battery case, sharing the battery with phone ba
 
 (details to be added)
 
-## Waterproof swim-compliant RileyLink with wireless charging 
+# Waterproof swim-compliant RileyLink with wireless charging (in three steps)
 
 Some things to keep in mind... 3D parts are not waterproof. You can think of them as a sieve and under water the pressure is very high even at relatively low depths. This is sufficient to force water into most 3D designs. First off, you can paint the surface with acetone (nail varnish remover) and this will melt it just a tiny bit but enough to seal the plastic. 
 
-# 1) MAKE A BETTER AERIAL
+## 1) MAKE A BETTER AERIAL
 It is also important to remember that radio waves and water do not play nicely (this is why submarines use sonar not radar). Google "signal attenuation". Basically the higher the frequency, the worse it gets. 
 
 Bluetooth uses 2.4GHz which for most CGM/phone combos gives a maximum range of about 5cm in fresh water and about 1cm in salt water. I use the Unihertz Atom (https://www.unihertz.com/atom) because it is waterproof and has an arm strap so you can strap the phone directly on top of the CGM (so long as you wear it on your arm). I tested this with a G6 and a Miaomiao/Libre with no problems in either a fresh water lake in Finland or the Atlantic ocean.
@@ -97,8 +97,14 @@ Then solder the new aerial onto the same spot (put a small bit of flux on the co
 Does it work? Yes!
 ![](http://oakeley.com/wiki/pair.JPG)
 
-# 2) ADD A WIRELESS CHARGING LOOP
+## 2) ADD A WIRELESS CHARGING LOOP
+If you look on the underside of the RL, you will see two holes (labelled "Alt.PWR" on the top side of the RL). These can be used for direct charging of the RL battery. Note carefully the + and -.
+![](http://oakeley.com/wiki/wirelessRL.JPG)
+The charging loop has a top and a bottom. The plug will wrap up to the side that should be away from the charger. Note the + and -. These refer to the two outer most wires on a microUSB charger (the cheapest). Cut off the plug and carefully solder the + on the charger to the + on the underside of the RL. Solder the - to the -. It may be easier to use a bridging wire.
+![](http://oakeley.com/wiki/wirelessSheet.JPG)
+If all goes well you will have something like this. If you place it on a Qi charger the red LED should come on. You may have to move it about to find the best position
+![](http://oakeley.com/wiki/charge.JPG)
 
-
-
+## 3) MAKE A BOX AND WATERPROOF EVERYTHING
+I am not very good at 3D CAD design. I installed Fusion-360 on a Windows VM and made a rectangular box with a lid at the narrow end. It is best to use not more than a 1mm thickness of white plastic and seal it with a big strong lid
 
