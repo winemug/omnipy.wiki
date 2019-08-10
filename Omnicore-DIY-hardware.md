@@ -57,7 +57,10 @@ In summary this is RL in a phone battery case, sharing the battery with phone ba
 
 ## Waterproof swim-compliant RileyLink with wireless charging 
 
-Some things to keep in mind... 3D parts are not waterproof. You can think of them as a sieve and under water the pressure is very high even at relatively low depths. This is sufficient to force water into most 3D designs. First off, you can paint the surface with acetone (nail varnish remover) and this will melt it just a tiny bit but enough to seal the plastic. It is also important to remember that radio waves and water do not play nicely (this is why submarines use sonar not radar). Google "signal attenuation". Basically the higher the frequency, the worse it gets. 
+Some things to keep in mind... 3D parts are not waterproof. You can think of them as a sieve and under water the pressure is very high even at relatively low depths. This is sufficient to force water into most 3D designs. First off, you can paint the surface with acetone (nail varnish remover) and this will melt it just a tiny bit but enough to seal the plastic. 
+
+# 1) MAKE A BETTER AERIAL
+It is also important to remember that radio waves and water do not play nicely (this is why submarines use sonar not radar). Google "signal attenuation". Basically the higher the frequency, the worse it gets. 
 
 Bluetooth uses 2.4GHz which for most CGM/phone combos gives a maximum range of about 5cm in fresh water and about 1cm in salt water. I use the Unihertz Atom (https://www.unihertz.com/atom) because it is waterproof and has an arm strap so you can strap the phone directly on top of the CGM (so long as you wear it on your arm). I tested this with a G6 and a Miaomiao/Libre with no problems in either a fresh water lake in Finland or the Atlantic ocean.
 
@@ -69,10 +72,10 @@ Half wavelength: 34.63 cm
 Quarter wavelen: 17.32 cm
 
 The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
-You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some cotton thread; 4) a ruler; 5) wire cutters; 6) a bread knife and 7) some epoxy resin; 8) a Qi-mobile phone wireless charger
-![Bought at https://www.obi.ch/](http://oakeley.com/wiki/Stuff.JPG)
+You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some string; 4) a ruler; 5) wire cutters; 6) a bread knife: 7) some tape; 8) some epoxy resin; 9) a Qi-mobile phone wireless charger; 10) some acetone; 11) a 3D printed case (see below)
 
-Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some cotton and measure that to 34.63 cm in length. Tape it every few cm to the wire. Add 1 mm to the end (you will have lost this much in tension errors) and cut.
+Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some string and measure that to 34.63 cm in length. Tape it every few cm to the wire. Add 1 mm to the end (you will have lost this much in tension errors) and cut.
+![Bought at https://www.obi.ch/](http://oakeley.com/wiki/string.JPG)
 
 Next you need to remove the plastic insulation. The easiest method I found was to use a standard home potato peeler (for example: https://produkte.migros.ch/brabantia-profile-kartoffelschaeler-y-form-silber-b-55-cm-x) and cut the plastic insulation off by just slicing parallel to the wire away from your body like peeling potatoes (the plastic does not burn or melt because mains wire is fire resistant and it is too long to pull off easily).
 ![strip away plastic](http://oakeley.com/wiki/wirestrip.JPG)
@@ -93,6 +96,8 @@ Then solder the new aerial onto the same spot (put a small bit of flux on the co
 
 Does it work? Yes!
 ![](http://oakeley.com/wiki/pair.JPG)
+
+# 2) ADD A WIRELESS CHARGING LOOP
 
 
 
