@@ -57,4 +57,13 @@ In summary this is RL in a phone battery case, sharing the battery with phone ba
 
 ## Waterproof swim-compliant RileyLink with wireless charging 
 
-(@Edward to documemt)
+Some things to keep in mind... 3D parts are not waterproof. You can think of them as a sieve and under water the pressure is very high even at relatively low depths. This is sufficient to force water into most 3D designs. First off, you can paint the surface with acetone (nail varnish remover) and this will melt it just a tiny bit but enough to seal the plastic. It is also important to remember that radio waves and water do not play nicely (this is why submarines use sonar not radar). Google "signal attenuation". Basically the higher the frequency, the worse it gets. 
+
+Bluetooth uses 2.4GHz which for most CGM/phone combos gives a maximum range of about 5cm in fresh water and about 1cm in salt water. I use the Unihertz Atom (https://www.unihertz.com/atom) because it is waterproof and has an arm strap so you can strap the phone directly on top of the CGM (so long as you wear it on your arm). I tested this with a G6 and a Miaomiao/Libre with no problems in either a fresh water lake in Finland or the Atlantic ocean.
+
+The omnipod uses 433MHz so the range "should" be 5.5x better than Bluetooth at the same number of decibels. Unfortunately the RL antenna is not very good and struggles to keep contact even in air sometimes. Radio theory tells us a few things to help: thicker aerial wires have less resistance which means more broadcast power; longer aerials work better than shorter ones; 
+The length of the aerial is very important - for 433 MHz you need:
+Full wavelength: 69.27 cm
+Half wavelength: 34.63 cm
+Quarter wavelen: 17.32 cm
+The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
