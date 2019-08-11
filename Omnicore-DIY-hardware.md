@@ -66,15 +66,28 @@ Bluetooth uses 2.4GHz which for most CGM/phone combos gives a maximum range of a
 
 The omnipod uses 433MHz so the range "should" be 5.5x better than Bluetooth at the same number of decibels. Unfortunately the RL antenna is not very good and struggles to keep contact even in air sometimes. Radio theory tells us a few things to help: thicker aerial wires have less resistance which means more broadcast power; longer aerials work better than shorter ones.
 
-The length of the aerial is very important - for 433 MHz you need:
-Full wavelength: 69.27 cm
-Half wavelength: 34.63 cm
-Quarter wavelen: 17.32 cm
+The length of the aerial is very important (think tuning an analogue radio into a radio station, small movements of the dial - which change the aerial length - cause the station to quickly degrade into static). The aerial is normally either 1 wavelength, 1/2 wavelength or 1/4 wavelength.
+
+Unfortunately the speed of light (radio is a kind of light) is also really important. It slows down by something called the "refractive index". A vacuum has a refractive index of 1.0000000; air at 1 ATM,20 C is 1.000277
+The "optimum" aerial length in metres is (Speed of light in m/s)/(Frequency in Hz or "waves per second") so "metres/s" / "waves/s" = "metres * waves". To get the length, we make waves = 1, 0.5, 0.25 depending on the fraction of a wavelength we want (sorry but this is needed when we talk about signal strength in air and water)...
+
+So "in a vacuum" we get:
+Speed of light is 299'792'458 m/s, pod is 433 MHz which is 433'000'000 waves/s (does anyone know the real pod frequency?): 299'792'458/433'000'000 = 0.692361335 metre.waves which gives 69.24cm; 34.62cm; 17.31cm
+
+In "air" we get:
+Speed of light is 299'709'438 m/s which makes the aerial 0.692169603 metre.waves or 69.22cm; 34.61cm; 17.30cm
+
+Who cares?
+
+**In "water" at 20 C the refractive index is 1.330 and this matters because:**
+**Speed of light is 225'407'863 m/s which makes   our aerial becomes 0.520572432 meter.waves or 52.06cm; 26.03cm; 13.01cm**
+
+So to make a swim aerial we actually need either to do variable tuning (a much bigger project) or to make two RLs. **One for everyday with a 17.3 or 34.6cm aerial and one for swimming with a 13 or 26cm aerial**. This swimming RL needs to be "properly waterproof" the air one just needs to be water resistant. At the moment changing RLs with omnicore is a bit "tricky" so I am testing with omnipy as it does not need to stay paired to the RL. Unfortunately it has no good signal strength measurement readout (many other things matter which is why in the whip aerial discussion above you were advised to tune with wire clippers).
 
 The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
 You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some string; 4) a ruler; 5) wire cutters; 6) a potato peeler: 7) some tape; 8) some epoxy resin; 9) a Qi-mobile phone wireless charger; 10) some acetone; 11) a 3D printed case (see below)
 
-Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some string and measure that to 34.63 cm in length. Tape it every few cm to the wire. Add 1 mm to the end (you will have lost this much in tension errors) and cut.
+Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some string and measure that to 34.6 cm in length (for air) and 26cm in length (for water). Tape it every few cm to the wire. Add 5 mm to the end (you will have lost this much in tension errors) and cut.
 ![Bought at https://www.obi.ch/](http://oakeley.com/wiki/string.JPG)
 
 Next you need to remove the plastic insulation. The easiest method I found was to use a standard home potato peeler and cut the plastic insulation off by just slicing parallel to the wire away from your body like peeling potatoes (the plastic does not burn or melt because mains wire is fire resistant and it is too long to pull off easily).
