@@ -39,4 +39,10 @@ A major drawback of the standalone Android watches (as of mid 2019) is that they
       * Remove xDrip+, AAPS, Omnicore from Battery Optimization
       * Add Nova Launcher to Notification Access
 
+# xDrip Setup (G5 OB1, non Native mode)
+
+# Launcher Setup
+
+# Other Setup, comments, notes
+
  
