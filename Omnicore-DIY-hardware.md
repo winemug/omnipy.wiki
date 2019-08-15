@@ -75,9 +75,9 @@ _Location of antenna along edge (these photos were actually taken after completi
 
 In summary this is RL in a phone battery case, sharing the battery with phone backup battery; a wire antenna - up the side of the case (with about 12mm clearance from side of battery) and around the top; an accessible switch for RL.
 
-## RileyLink attached to back of phone using 3d printed case
+## RileyLink attached to back of phone using 3d printed case (Stephane Achkar)
 
-(details to be added)
+Please see details of this in Facebook post https://www.facebook.com/groups/TheLoopedGroup/permalink/2265309447019042/ and video  https://youtu.be/zjlRRF2pwE4
 
 # Waterproof swim-compliant RileyLink with wireless charging (in three steps, by @Edward) #
 
