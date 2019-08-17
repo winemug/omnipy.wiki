@@ -86,7 +86,7 @@ Please see details of this in Facebook post https://www.facebook.com/groups/TheL
 Some things to keep in mind... 3D parts are not waterproof. You can think of them as a sieve and under water the pressure is very high even at relatively low depths. This is sufficient to force water into most 3D designs. First off, you can paint the surface with acetone (nail varnish remover) and this will melt it just a tiny bit but enough to seal the plastic. 
 
 ## 1) MAKE A BETTER AERIAL
-It is also important to remember that radio waves and water do not play nicely (this is why submarines use sonar not radar). Google "signal attenuation". Basically the higher the frequency, the worse it gets. 
+It is also important to remember that radio waves and water do not play nicely (this is why submarines use sonar not radar and drag their aerials hundreds of metres behind for morse code communications). Google "signal attenuation". Basically the higher the frequency, the worse it gets. 
 
 Bluetooth uses 2.4GHz which for most CGM/phone combos gives a maximum range of about 5cm in fresh water and about 1cm in salt water. I use the Unihertz Atom (https://www.unihertz.com/atom) because it is waterproof and has an arm strap so you can strap the phone directly on top of the CGM (so long as you wear it on your arm). I tested this with a G6 and a Miaomiao/Libre with no problems in either a fresh water lake in Finland or the Atlantic ocean.
 
@@ -99,10 +99,15 @@ The "optimum" aerial length in metres is (Speed of light in m/s)/(Frequency in H
 
 Speed of light is 299'792'458 m/s, pod is 433 MHz which is 433'000'000 waves/s (does anyone know the real pod frequency?): 299'792'458/433'000'000 = 0.692361335 metre.waves which gives 69.24cm; 34.62cm; 17.31cm
 
-The shorter the aerial, the more small errors matter. For this project I will make a half wavelength aerial
+The main issue is that these aerials are rather long so the solution used in the default RL aerial is to take a 1/4 wavelength aerial and wrap it in a tight coil. Unfortunately this coil is very directional in its signal so the risk of data loss is high it the aerial is not pointing at the pod. Bad data quality/signal strength = error 49 pod death.
+
+In the last version of this wiki, I described making a longer helical aerial. But it still suffers from directionality. So I started experimenting with very thin wire and a hybrid between a helix and a straight antenna.
+![](http://oakeley.com/wiki/prototype_1.JPG). However for water communication, a straight aerial made of thick copper wire is best. Unfortunately, the best length design I am unable to explain as it came from 1) a mistake I made with the maths followed by a day of trial-and-error optimising the winding pattern. 2) The observation that with a "correct" length wire it didn't work nearly as well! 
+
+For this project I will make a half wavelength aerial
 You will need the following things: 1) Some 1.5mm2 single core mains electrical wire; 2) a 5x90 screw; 3) some string; 4) a ruler; 5) wire cutters; 6) a potato peeler: 7) some tape; 8) some epoxy resin; 9) a Qi-mobile phone wireless charger; 10) some acetone; 11) a 3D printed case (see below)
 
-Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some string and measure that to 34.6 cm in length (for air) and 26cm in length (for water). Tape it every few cm to the wire. Add 5 mm to the end (you will have lost this much in tension errors) and cut.
+Measuring wire accurately is almost impossible because it is very hard to keep straight. Take some string and measure that to 26cm in length. Tape it every few cm to the wire. Add 5 mm to the end (you will have lost this much in tension errors) and cut.
 ![Bought at https://www.obi.ch/](http://oakeley.com/wiki/string.JPG)
 
 Next you need to remove the plastic insulation. The easiest method I found was to use a standard home potato peeler and cut the plastic insulation off by just slicing parallel to the wire away from your body like peeling potatoes (the plastic does not burn or melt because mains wire is fire resistant and it is too long to pull off easily).
@@ -110,18 +115,24 @@ Next you need to remove the plastic insulation. The easiest method I found was t
 ![](http://oakeley.com/wiki/wirestrip2.JPG)
 
 ![](http://oakeley.com/wiki/screws.JPG)
-Measure 3cm from the end of the wire and put a mark with a pen, wrap the rest of the wire tightly around the thread of a 5x90 screw. Make sure that you start at the pointy end of the screw because 2/3 of the way through, you need to unscrew it a bit to give yourself more thread to wrap round.
-![](http://oakeley.com/wiki/wrap1.JPG)
-![](http://oakeley.com/wiki/bend1.JPG)
+Measure 2cm from the end of the wire and put a mark with a pen. Measure an additional 17.3cm from the mark and put another mark, wrap the the wire tightly around the thread of a 5x90 screw. You then need to squash the loops together to make them effective (I don't know why) but it also takes up less space if you do this.
+![](http://oakeley.com/wiki/withscrew.JPG)
 
-Next bend the straight bit of the wire as shown in the picture below:
-![](http://oakeley.com/wiki/bend2.JPG)
+Alternatively, if you have a 2mm diameter small screwdriver then you can wrap the wire around that instead. It is easier to make tight coils on a screwdriver. Coil until you reach the mark. Your coil should be 17.3cm (1/4 wavelength).
+![](http://oakeley.com/wiki/withoutscrew.JPG)
+
+Measure the length of the wire below the coil and trim it to 1.73cm (1/40 wavelength). Measure the long end of the wire and trim it to 6.9cm (1/10 wavelenght): 1.73 + 17.3 + 6.9 = 25.93cm (like I said, a stupid length)
+![](http://oakeley.com/wiki/aerial26.JPG)
+
+Press a kitchen knife gently between each loop of the helix and wiggle just a bit. Check that none of the turns in the coil actually touch each other using a bright light behind the coil (this is important or you get a bad signal again).
+![](http://oakeley.com/wiki/wiggle.JPG)
+![](http://oakeley.com/wiki/post-wiggle.JPG)
 
 Remove the aerial from the RL either by melting the solder (best) or using nail clippers (if it is stuck and really won't budge).
 ![](http://oakeley.com/wiki/noaerial.JPG)
 
 Then solder the new aerial onto the same spot (put a small bit of flux on the copper wire to ensure it sticks before you apply the solder)
-![](http://oakeley.com/wiki/aerial.JPG)
+![](http://oakeley.com/wiki/best_position.JPG)
 
 Does it work? Yes!
 ![](http://oakeley.com/wiki/pair.JPG)
