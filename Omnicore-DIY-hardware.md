@@ -134,8 +134,13 @@ Remove the aerial from the RL either by melting the solder (best) or using nail 
 Then solder the new aerial onto the same spot (put a small bit of flux on the copper wire to ensure it sticks before you apply the solder)
 ![](http://oakeley.com/wiki/best_position.JPG)
 
+**Tune the aerial with nail clippers** checking the signal strength all around it is as strong as possible. You need to check along the sides and end-on. Check the signal strength at 1m, 5m, in the next room, upstairs. An oscilloscope is safest but you can try with a real pod also (but it may fail). The optimum length will be somewhere between **5.6cm-6.4cm** (seems to depend on the the coil density but it may also be that the best total length is 1/3 wavelength for this design (17.3+5.7 = 23cm which is about 1/3 of 69.2cm) again, no idea why... you can bend the long wire and force it into a box 
+![](http://oakeley.com/wiki/bent.JPG)
+or for a longer range. Melt a small hole in the box using a soldering iron and have the copper stick out (much better range)
+![](http://oakeley.com/wiki/longaerial.JPG)
+
 Does it work? Yes!
-![](http://oakeley.com/wiki/pair.JPG)
+![](http://oakeley.com/wiki/works26.JPG)
 
 ## 2) ADD A WIRELESS CHARGING LOOP
 If you look on the underside of the RL, you will see two holes (labelled "Alt.PWR" on the top side of the RL). These can be used for direct charging of the RL battery. Note carefully the + and -.
