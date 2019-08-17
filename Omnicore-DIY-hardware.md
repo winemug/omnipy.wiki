@@ -115,6 +115,7 @@ Next you need to remove the plastic insulation. The easiest method I found was t
 ![](http://oakeley.com/wiki/wirestrip2.JPG)
 
 ![](http://oakeley.com/wiki/screws.JPG)
+
 Measure 2cm from the end of the wire and put a mark with a pen. Measure an additional 17.3cm from the mark and put another mark, wrap the the wire tightly around the thread of a 5x90 screw. You then need to squash the loops together to make them effective (I don't know why) but it also takes up less space if you do this.
 ![](http://oakeley.com/wiki/withscrew.JPG)
 
