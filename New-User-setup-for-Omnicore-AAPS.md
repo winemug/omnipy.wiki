@@ -1,12 +1,16 @@
+# New User Setup
+## Pre-Req's for installing Omnicore and AAPS
 
-	1. Install Dexcom G6 patched or xDrip+ for CGM Data import 
-		a. https://github.com/dexcomapp/dexcomapp 
-		b. https://jamorham.github.io/#xdrip-plus
-	2. Setup and Configure Nightscout
-		a. http://www.nightscout.info/wiki/welcome
-		b. Link xDrip+ or Dexcom patched app to send data to NightScout
-	3. Download and Compile AAPS for Omnicore https://github.com/winemug/AndroidAPS/tree/omnicore_dev
-	To open up the correct commit these are the specific steps to open up the proper APK package
+1. Install Dexcom G6 patched or xDrip+ for CGM Data import 
+	a. https://github.com/dexcomapp/dexcomapp 
+	b. https://jamorham.github.io/#xdrip-plus
+2. Setup and Configure Nightscout
+	a. http://www.nightscout.info/wiki/welcome
+	b. Link xDrip+ or Dexcom patched app to send data to NightScout
+3. Download and Compile AAPS for Omnicore https://github.com/winemug/AndroidAPS/tree/omnicore_dev
+
+
+## To open up the correct commit these are the specific steps to open up the proper APK package
 
 Open up Android Studio leveraging the GIT Project Control
 https://imgur.com/I3PKBnu
