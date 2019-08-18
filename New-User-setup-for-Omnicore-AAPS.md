@@ -16,7 +16,7 @@
 6. https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Sample-Setup.html
 
 
-## To open up the correct commit these are the specific steps to open up the proper APK package
+## To open up the correct commit follow these steps:
 
 Open up Android Studio leveraging the GIT Project Control
 https://imgur.com/I3PKBnu
