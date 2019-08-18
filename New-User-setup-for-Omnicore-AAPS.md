@@ -9,6 +9,12 @@
 	b. Link xDrip+ or Dexcom patched app to send data to NightScout
 3. Download and Compile AAPS for Omnicore https://github.com/winemug/AndroidAPS/tree/omnicore_dev
 
+4.  Download OmniCore and install APK https://install.appcenter.ms/users/winemug/apps/omnicore/distribution_groups/alpha%20testing
+
+5. Configure AAPS per the guide https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html
+
+6. https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Sample-Setup.html
+
 
 ## To open up the correct commit these are the specific steps to open up the proper APK package
 
@@ -40,10 +46,6 @@ https://imgur.com/n4mDNCj
 Build the APK per these instructions:
 https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html
 
-	4.  Download OmniCore and install APK https://install.appcenter.ms/users/winemug/apps/omnicore/distribution_groups/alpha%20testing
-
-	5. Configure AAPS per the guide https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html
-	6. https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Sample-Setup.html
-
+	
 
 
