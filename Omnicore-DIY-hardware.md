@@ -179,6 +179,6 @@ To waterproof "properly" paint all the electronics with epoxy. For a "good enoug
 
 [Omnicore Introduction](https://github.com/winemug/omnipy/wiki/Omnicore-Introduction)
 
-[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/New-User-setup-for-Omnicore-AAPS)
+[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/Omnicore-and-AAPS-setup)
 
 [Omnicore use and troubleshooting](https://github.com/winemug/omnipy/wiki/Omnicore-use-and-troubleshooting)
