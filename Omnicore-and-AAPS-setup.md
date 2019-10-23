@@ -32,7 +32,9 @@ c) On Unihertz Atom whitelist in Duraspeed AND set them to not optimized in syst
 	
 7.	Use repo https://github.com/winemug/AndroidAPS with omnicore_dev branch, and this commit: babca6e5b64897a3e2de5d95785811759476936b (note: an alternative commit is b7e62807e34db19ceed35e52bfd73ed36eb71d61 which provides a button on the AAPS home screen to link to Omnicore, although some people have found this slightly less stable).
 
-To do this in Android Studio, first open the correct repo - https://imgur.com/KRmbYhv and https://imgur.com/BcokOJg
+To do this in Android Studio, first open the correct repo
+
+See https://imgur.com/KRmbYhv and https://imgur.com/BcokOJg
 
 Then go to the git link at the bottom right, and check you see the omnicore_dev branch. Then go to version control, and log. Search for the specific commit hash above. Then right click the correct commit, and select "Checkout Tag or Revision". (Note that this step is necessary as latest versions of omnicore_dev branch are not working with the alpha version of Omnicore which is available).  See https://imgur.com/oMmD1fs and https://imgur.com/n4mDNCj
 
