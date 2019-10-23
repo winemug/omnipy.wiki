@@ -23,7 +23,7 @@ Here is how to put RileyLink (433) in a Samsung S7 battery case. It allows for u
 
 _RileyLink with power wires and socket covers removed_
 
-4 c. Desolder antenna, replace it with 18cm piece of solid core wire (see below re tweaking the length). 
+4 c. Desolder antenna, replace it with 18cm piece of solid core wire (see below re tweaking the length). Alternatively, you are likely to get better results by using Edward’s custom antenna – see next section below.
 
 4 d. I also used a silicone conformal coating to waterproof the RL - I was trying to get a silicone spray one but couldn't get it so used this one instead which you apply like nail varnish to both sides - https://rover.ebay.com/rover/0/0/0?mpre=https%3A%2F%2Fwww.ebay.co.uk%2Fulk%2Fitm%2F171365019664 . I made sure to mask the switch & USB connector so not to gum them up.
 
@@ -75,7 +75,7 @@ _Location of antenna along edge (these photos were actually taken after completi
 
 In summary this is RL in a phone battery case, sharing the battery with phone backup battery; a wire antenna - up the side of the case (with about 12mm clearance from side of battery) and around the top; an accessible switch for RL.
 
-On the question of transmission range - the case does not allow for as good a range as the RL in native case, but it is very much adequate. I found the RL in native case had a maximum range to pod of about 11m, although it was quite directional. This setup, with the wire antenna, has a shorter range (around 4m) but much less directiònal which is quite helpful for normal use. It works fine for phone in pocket during the day (regardless of pod location) and on bed headboard at night.
+On the question of transmission range - the case does not allow for as good a range as the RL in native case, but it is very much adequate. I found the RL in native case had a maximum range to pod of about 11m, although it was quite directional. This setup, with the wire antenna, has a shorter range (around 4m) but much less directional which is quite helpful for normal use. It works fine for phone in pocket during the day (regardless of pod location) and on bed headboard at night.
 
 ## RileyLink attached to back of phone using 3d printed case (Stephane Achkar)
 
@@ -174,3 +174,11 @@ This is what it looks like for real:
 It was printed in "Standard PETG (FDM)", Colour: White, 20% infill, 100μm
 
 To waterproof "properly" paint all the electronics with epoxy. For a "good enough effort", paint the entire box inside and out with acetone (nail varnish remover). When it is dry put the electronics inside and epoxy the lid shut.
+
+## Other Omnicore wiki pages 
+
+[Omnicore Introduction](https://github.com/winemug/omnipy/wiki/Omnicore-Introduction)
+
+[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/New-User-setup-for-Omnicore-AAPS)
+
+[Omnicore use and troubleshooting](https://github.com/winemug/omnipy/wiki/Omnicore-use-and-troubleshooting)
