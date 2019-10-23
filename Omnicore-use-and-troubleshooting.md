@@ -79,6 +79,6 @@ Please join the slack channel (omnicore channel) – there may be folk that can 
 
 [Omnicore Introduction](https://github.com/winemug/omnipy/wiki/Omnicore-Introduction)
 
-[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/New-User-setup-for-Omnicore-AAPS)
+[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/Omnicore-and-AAPS-setup)
 
 [Omnicore DIY hardware](https://github.com/winemug/omnipy/wiki/Omnicore-DIY-hardware)
