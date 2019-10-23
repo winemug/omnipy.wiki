@@ -29,7 +29,11 @@ c) Erase the Omnicore database. To do this, go into settings, and press ‘erase
 
 6. Go to settings (three lines top left) and turn off the slider next to ‘accept AndroidAPS commands’. This stops AndroidAPS trying to send commands and mess things up during pod setup.
 
-7. Fill pod with insulin to get the two beeps. Go to maintenance screen, and press ‘activate pod’. Switch back to the conversations screen to see progress. Be patient! It may appear nothing has happened for 10+ seconds. Things are going well if: you see ‘searching for RileyLink’ in the upper section; the green RileyLink light comes on; then you see in the main conversation section ‘assign address’; followed by ‘update status’; ‘configure alerts’; ‘set delivery flags’; and finally ‘update status’. Don’t be too alarmed if you see a ‘CommunicationInterrupted’ before that successful sequence begins (just wait a while). But if you see ‘RadioDisconnectPrematurely’ or ‘RadioRecvTimeout’, chances are it didn’t work. If so, go back to stage (2) (ie kill OC, consider powercycling RL, cycle BT) and then try ‘activate pod’ again.
+7. Fill pod with insulin to get the two beeps. Go to maintenance screen, and press ‘activate pod’. Agree the message. Switch back to the conversations screen to see progress. 
+
+Be patient! It may appear nothing has happened for 10+ seconds. Things are going well if: you see ‘searching for RileyLink’ in the upper section; the green RileyLink light comes on; then you see in the main conversation section ‘assign address’; followed by ‘update status’; ‘configure alerts’; ‘set delivery flags’; and finally ‘update status’. Don’t be too alarmed if you see a ‘CommunicationInterrupted’ before that successful sequence begins (just wait a while). 
+
+But if you see ‘RadioDisconnectPrematurely’ or ‘RadioRecvTimeout’, chances are it didn’t work. You have not lost a new pod. But you will need to go back to stage (2) (ie kill OC, consider powercycling RL, cycle BT) and then try ‘activate pod’ again. 
 
 8. Assuming pod has primed OK, put the pod on your body.
 
@@ -41,7 +45,7 @@ c) Erase the Omnicore database. To do this, go into settings, and press ‘erase
 
 12. Assuming all is well, you will see two green bars at the top of the AndroidAPS home screen – one saying it is connected to Omnicore; the other to say that basal rate has been updated.
 
-13. At this point, I tend to issue a small (0.05u) bolus from AndroidAPS to check that all is working well. I also tend to set a CarePortal reminder of a cannula change; and also set a calendar reminder on my phone for the next pod change in 3 days time.
+13. At this point, I tend to issue a small (0.05u) bolus from AndroidAPS to check that all is working well. I also tend to set a CarePortal reminder of a cannula change; and also set a calendar reminder on my phone for the next pod change in 3 days time. (Latter is sensible as Omnicore doesn't do an automatic notification of necessary / imminent pod change).
 
 14. AAPS should now be running happily with Omnicore and the pod, including to set [temp] basals, and to bolus (and SMB).
 
@@ -65,15 +69,15 @@ If AndroidAPS reports it is “not connected to omnicore”, this can be resolve
 
 ## Screamer pods and examining database
 
-They do happen, although not too frequently. To minimise them, ensure your RileyLink antenna is as good as it can be (see [Omnicore DIY hardware wiki](https://github.com/winemug/omnipy/wiki/Omnicore-DIY-hardware)).
+Screamers do happen, although not too frequently. To minimise them, ensure your RileyLink antenna is as good as it can be (see [Omnicore DIY hardware wiki](https://github.com/winemug/omnipy/wiki/Omnicore-DIY-hardware)).
 
 If you get a screamer, disable the pod on the maintenance screen; back up the database and setup a new pod.
 
-If you want to find details of the pod error, you’ll need to examine the database. To do this use an SQL database tool such as https://sqliteonline.com/ . Use the SQL code 'SELECT * FROM ErosFault;' and ‘run’ it. The fault code can then be seen in the Faultcode field, and the number can be compared with the list at https://github.com/openaps/openomni/wiki/Fault-event-codes.
+If you want to find details of the pod error, you’ll need to examine the database. To do this use an SQL database tool such as https://sqliteonline.com/ . Use the SQL code ``SELECT * FROM ErosFault;``  and ‘run’ it. The fault code can then be seen in the Faultcode field, and the number can be compared with the list at https://github.com/openaps/openomni/wiki/Fault-event-codes.
 
 ## Help and support
 
-Please join the slack channel (omnicore channel) – there may be folk that can assist. But please remember that this is only alpha code, not formally a ‘release’ version.
+Please join the [slack channel](https://join.slack.com/t/omnicore-pdm/shared_invite/enQtNTk2MzYxOTAwNDUyLWNkZTBlYjk0ZWU1YTA1ZjA4OGVlOWQ3YWZkNmNkNzk0YjdhMWM0NmQ3ZTRiM) (omnicore channel) – there may be folk that can assist. But please remember that this is only alpha code, not formally a ‘release’ version.
 
 ## Other Omnicore wiki pages 
 
