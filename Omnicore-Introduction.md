@@ -15,7 +15,7 @@ Check the [phones compatibility list](https://docs.google.com/spreadsheets/d/1kQ
 
 ## Omnicore wiki pages 
 
-[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/New-User-setup-for-Omnicore-AAPS) – explains prerequisites, how to setup the Omnicore app, how to compile and setup AAPS and edit the code to overcome bugs affecting the basal rates.
+[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/Omnicore-and-AAPS-setup) – explains prerequisites, how to setup the Omnicore app, how to compile and setup AAPS and edit the code to overcome bugs affecting the basal rates.
 
 [Omnicore use and troubleshooting](https://github.com/winemug/omnipy/wiki/Omnicore-use-and-troubleshooting) – explains how to start a pod with Omnicore, and describes some common troubleshooting.
 
