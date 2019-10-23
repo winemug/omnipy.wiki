@@ -36,3 +36,18 @@
 9. [Support](https://github.com/winemug/omnipy/wiki/Support) 
 
 10. [Tips & Tricks](https://github.com/winemug/omnipy/wiki/Tips-and-Tricks)
+
+---
+
+OMNICORE PAGES:
+
+[Omnicore Introduction](https://github.com/winemug/omnipy/wiki/Omnicore-Introduction)
+
+[Omnicore and AAPS setup](https://github.com/winemug/omnipy/wiki/Omnicore-and-AAPS-setup)
+
+[Omnicore use and troubleshooting](https://github.com/winemug/omnipy/wiki/Omnicore-use-and-troubleshooting)
+
+[Omnicore DIY hardware](https://github.com/winemug/omnipy/wiki/Omnicore-DIY-hardware)
+
+
+
