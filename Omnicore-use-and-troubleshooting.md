@@ -29,11 +29,11 @@ c) Erase the Omnicore database. To do this, go into settings, and press ‘erase
 
 6. Go to settings (three lines top left) and turn off the slider next to ‘accept AndroidAPS commands’. This stops AndroidAPS trying to send commands and mess things up during pod setup.
 
-7. Fill pod with insulin to get the two beeps. Go to maintenance screen, and press ‘activate pod’. Agree the message. Switch back to the conversations screen to see progress. 
+7. Fill pod with insulin to get the two beeps. Go to maintenance screen, and press ‘activate pod’. Agree the message to activate the pod. Switch back to the conversations screen to see progress. 
 
 Be patient! It may appear nothing has happened for 10+ seconds. Things are going well if: you see ‘searching for RileyLink’ in the upper section; the green RileyLink light comes on; then you see in the main conversation section ‘assign address’; followed by ‘update status’; ‘configure alerts’; ‘set delivery flags’; and finally ‘update status’. Don’t be too alarmed if you see a ‘CommunicationInterrupted’ before that successful sequence begins (just wait a while). 
 
-But if you see ‘RadioDisconnectPrematurely’ or ‘RadioRecvTimeout’, chances are it didn’t work. You have not lost a new pod. But you will need to go back to stage (2) (ie kill OC, consider powercycling RL, cycle BT) and then try ‘activate pod’ again. 
+But if you see an 'activate pod failed' popup, or messages in the onversations tab saying ‘RadioDisconnectPrematurely’ or ‘RadioRecvTimeout’, chances are it didn’t work. You have not lost a new pod. But you will need to go back to stage (2) (ie kill OC, consider powercycling RL, cycle BT) and then try ‘activate pod’ again. 
 
 8. Assuming pod has primed OK, put the pod on your body.
 
