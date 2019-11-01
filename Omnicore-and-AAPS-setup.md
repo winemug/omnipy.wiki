@@ -30,17 +30,29 @@ c) On Unihertz Atom whitelist in Duraspeed AND set them to not optimized in syst
 	
 6.	Open up Android Studio leveraging the GIT Project Control https://imgur.com/I3PKBnu
 	
-7.	Use repo https://github.com/winemug/AndroidAPS with omnicore_dev branch, and this commit: babca6e5b64897a3e2de5d95785811759476936b (note: an alternative commit is b7e62807e34db19ceed35e52bfd73ed36eb71d61 which provides a button on the AAPS home screen to link to Omnicore, although some people have found this slightly less stable).
+7.	Select the specific repo for an AAPS version of omnicore. There are a few choices here:
 
-To do this in Android Studio, first open the correct repo
+a) The latest (at 1/11/19) AAPS version 2.5.1, which includes an omnicore button on the AAPS home screen and includes tempoary basal rate fix (see below for what this means). Repo for this is `https://github.com/jhaydraude/AndroidAPS/` with branch `AAPS_Omnicore_JHD`.
+
+b) The older AAPS version 2.3, which excludes the omnicore button, and excludes the tempoary basal rate fix. Repo for this is `https://github.com/winemug/AndroidAPS` with branch `omnicore_dev`, and this commit: `babca6e5b64897a3e2de5d95785811759476936b` 
+
+c) As (b) but with the omnicore button. Repo for this is `https://github.com/winemug/AndroidAPS` with branch `omnicore_dev`, and this commit: `b7e62807e34db19ceed35e52bfd73ed36eb71d61`.
+
+In general, (a) is the recommended choice. (b) and (c) have been kept for those that wish to use earlier versions, although note that these will 'time out' with AAPS functionality reducing after 30/60/90 days from the 2.5 release (late Oct 2019). Some have found (c) less stable than (b).
+
+8. Once you have chosen your repo, go to Android Studio, first open the correct repo
 
 See https://imgur.com/KRmbYhv and https://imgur.com/BcokOJg
 
-Then go to the git link at the bottom right, and check you see the omnicore_dev branch. Then go to version control, and log. Search for the specific commit hash above. Then right click the correct commit, and select "Checkout Tag or Revision". (Note that this step is necessary as latest versions of omnicore_dev branch are not working with the alpha version of Omnicore which is available).  See https://imgur.com/oMmD1fs and https://imgur.com/n4mDNCj
+Then go to the git link at the bottom right, and check you see the correct branch. 
 
-8.	The version of AAPS you’ve just got on Android Studio has a bug that must be fixed, or it will likely deliver the wrong temp basal rates. Without this fix, temp basals will not be accounted for correctly in loop calculations and will not show correctly on the AAPS home screen.
+In cases (b) or (c) (where you are selecting a specific commit hash) go to version control, and log. Search for the specific commit hash above. Then right click the correct commit, and select "Checkout Tag or Revision".  See https://imgur.com/oMmD1fs and https://imgur.com/n4mDNCj
+
+8.	If you chose repos (b) or (c), these have a bug that must be fixed, or it will likely deliver the wrong temp basal rates. Without this fix, temp basals will not be accounted for correctly in loop calculations and will not show correctly on the AAPS home screen.
 
 To do this, edit the file:  app/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/OmnipodPdm.java in AndroidAPS (omnicore_dev branch) at lines 473, 484, 502, 521 (or somewhere close to it depending on the version of AAPS you're compiling) you'll see the line " .source(Source.PUMP);" Change that to ".source(Source.USER);"  (there should be 4 changes). 
+
+Note that this step is not necessary if you chose repo (a).
 
 9.	Then build your APK as per the standard AAPS instructions (linked above) and install it on phone. 
 
