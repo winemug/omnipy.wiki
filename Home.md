@@ -1,7 +1,7 @@
 # Introduction
 ## What is Omnipy?
 
-_**(Nb. If you are looking for Omnicore instead, see [seperate wiki pages](https://github.com/winemug/omnicore/wiki/)).**_
+_**(Nb. If you are looking for Omnicore instead, see [separate wiki pages](https://github.com/winemug/omnicore/wiki/)).**_
 
 The Omnipy system allows AndroidAPS to be used with the original Omnipod ('Eros' pods and not Omnipod Dash). The system [requires](Requirements) a Raspberry Pi, a RileyLink, Omnipy software running on the Pi, an Android device and a [special version](https://github.com/winemug/AndroidAPS) of AndroidAPS. 
 
